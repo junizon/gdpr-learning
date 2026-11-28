@@ -76,6 +76,55 @@ def refs(items):
         s=COURSE['sources'][r['source']]
         st.markdown(f"[{s['title']}]({s['url']}) — {r['location']}  \n*{s['type']}*")
 
+@st.cache_data(ttl=86400, show_spinner=False)
+def cached_legal_document(source):
+    from legal_text import fetch_document
+    return fetch_document(source)
+
+def show_original_legal_text(items, key):
+    # Load only when requested, not on every quiz answer or page visit.
+    state_key='legal_text_open_'+key
+    if st.button('Read original legal text', key='legal_text_button_'+key,
+                 use_container_width=True, on_click=lambda: st.session_state.__setitem__(state_key, True)):
+        pass
+    if not st.session_state.get(state_key):
+        return
+    try:
+        from legal_text import citation_targets, excerpt, DOCUMENTS, EURLEX
+    except ImportError:
+        st.info('The legal-text reader is not available yet. Use the source links above.')
+        return
+    seen=set()
+    with st.container(border=True):
+        st.markdown('**Original legal wording**')
+        st.caption('Official EU text, with whitespace normalized. Paragraphs are shown when reliably identifiable; otherwise the full provision is shown. Sources without an extract remain linked.')
+        for item in items:
+            targets=citation_targets(item['source'], item['location'])
+            if not targets:
+                st.caption('Open the source link above for '+item['location']+'. Inline extraction is not yet available for this source.')
+                continue
+            for source,kind,number,paragraphs in targets:
+                identity=(source,kind,number,paragraphs)
+                if identity in seen:
+                    continue
+                seen.add(identity)
+                celex, name=DOCUMENTS[source]
+                try:
+                    with st.spinner('Retrieving official legal text…'):
+                        doc=cached_legal_document(source)
+                    label, body=excerpt(doc,kind,number,paragraphs)
+                    if not body:
+                        raise ValueError('Provision not identified')
+                    st.markdown('**'+label+'**')
+                    st.caption(name)
+                    # Write as literal plain text, never execute source HTML.
+                    for block in body.split('\n\n'):
+                        st.markdown(block.replace('\\','\\\\').replace('<','&lt;').replace('>','&gt;'), unsafe_allow_html=False)
+                    st.markdown('[Open official document]('+EURLEX+celex+')')
+                except Exception:
+                    st.caption(kind.capitalize()+' '+number+' could not be retrieved reliably.')
+                    st.markdown('[Read the official document]('+EURLEX+celex+')')
+
 def launch(ids):
     ids=list(dict.fromkeys(ids)); random.SystemRandom().shuffle(ids)
     st.session_state.quiz={'ids':ids,'idx':0,'result':None,'score':0,'missed':[],'nonce':random.randrange(10**12)}
@@ -296,6 +345,7 @@ elif page=='Quiz':
             result=quiz['result']; msg=f"{'Correct' if result['ok'] else 'Incorrect'} — {'True' if q['answer'] else 'False'}"
             (st.success if result['ok'] else st.error)(msg)
             st.write(q['explanation']); refs(q['references'])
+            show_original_legal_text(q['references'], tag)
             if st.button('Next question' if quiz['idx']+1<len(quiz['ids']) else 'See results',type='primary',use_container_width=True):
                 quiz['idx']+=1; quiz['result']=None; st.rerun()
         if st.button('Exit quiz'): st.session_state.quiz=None; goto('Home')
