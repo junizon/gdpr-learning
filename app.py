@@ -95,6 +95,7 @@ def show_original_legal_text(items, key):
         st.info('The legal-text reader is not available yet. Use the source links above.')
         return
     seen=set()
+    documents={}
     with st.container(border=True):
         st.markdown('**Original legal wording**')
         st.caption('Official EU text, with whitespace normalized. Paragraphs are shown when reliably identifiable; otherwise the full provision is shown. Sources without an extract remain linked.')
@@ -110,16 +111,21 @@ def show_original_legal_text(items, key):
                 seen.add(identity)
                 celex, name=DOCUMENTS[source]
                 try:
-                    with st.spinner('Retrieving official legal text…'):
-                        doc=cached_legal_document(source)
-                    label, body=excerpt(doc,kind,number,paragraphs)
+                    if source not in documents:
+                        try:
+                            with st.spinner('Retrieving official legal text…'):
+                                documents[source]=cached_legal_document(source)
+                        except Exception:
+                            documents[source]=None
+                    if documents[source] is None:
+                        raise ValueError('Document unavailable')
+                    label, body=excerpt(documents[source],kind,number,paragraphs)
                     if not body:
                         raise ValueError('Provision not identified')
                     st.markdown('**'+label+'**')
                     st.caption(name)
                     # Write as literal plain text, never execute source HTML.
-                    for block in body.split('\n\n'):
-                        st.markdown(block.replace('\\','\\\\').replace('<','&lt;').replace('>','&gt;'), unsafe_allow_html=False)
+                    st.text(body)
                     st.markdown('[Open official document]('+EURLEX+celex+')')
                 except Exception:
                     st.caption(kind.capitalize()+' '+number+' could not be retrieved reliably.')
@@ -246,8 +252,12 @@ if page in ('Learn','Quiz','Legal library'):
     }
     [data-testid="stMarkdownContainer"] strong,
     [data-testid="stMarkdownContainer"] em { font-size: inherit !important; }
+    [data-testid="stText"], [data-testid="stText"] pre, [data-testid="stText"] code {
+        white-space: pre-wrap !important; overflow-wrap: anywhere;
+        font-family: inherit !important; font-size: %dpx !important; line-height: 1.65 !important;
+    }
     </style>
-    """ % size, unsafe_allow_html=True)
+    """ % (size, size), unsafe_allow_html=True)
     minus,plus,status=st.columns([1,1,2])
     minus.button('A−',key='reading_smaller',help='Decrease reading text size',disabled=size<=18,on_click=adjust_reading_size,args=(-2,),use_container_width=True)
     plus.button('A+',key='reading_larger',help='Increase reading text size',disabled=size>=32,on_click=adjust_reading_size,args=(2,),use_container_width=True)
