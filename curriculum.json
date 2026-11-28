@@ -1,5 +1,5 @@
 {
-  "version": "1.3",
+  "version": "1.4",
   "reviewed": "2026-11-28",
   "sources": {
     "gdpr": {
@@ -91,6 +91,21 @@
       "title": "EDPB Guidelines 1/2026 — Scientific research",
       "url": "https://www.edpb.europa.eu/documents/guideline/guidelines-12026-on-processing-of-personal-data-for-scientific-research_en",
       "type": "Version 1; consultation closed, not labeled final on 28 November 2026"
+    },
+    "ehds": {
+      "title": "European Health Data Space — Regulation (EU) 2025/327",
+      "url": "https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng",
+      "type": "Binding EU law; staged application under Article 105"
+    },
+    "ehds_commission": {
+      "title": "European Commission — EHDS implementation",
+      "url": "https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en",
+      "type": "Official explanatory guidance"
+    },
+    "ehds_nl": {
+      "title": "Dutch Ministry of Health — European Health Data Space",
+      "url": "https://www.datavoorgezondheid.nl/onderwerpen/e/european-health-data-space/veelgestelde-vragen",
+      "type": "Dutch implementation information; subject to change"
     }
   },
   "modules": [
@@ -118,6 +133,11 @@
       "id": "operations",
       "title": "Operations",
       "description": "Staff, suppliers and organizational accountability."
+    },
+    {
+      "id": "ehds",
+      "title": "European Health Data Space (EHDS)",
+      "description": "Health data access and reuse, research permits, safeguards and Dutch implementation."
     }
   ],
   "lessons": [
@@ -3807,6 +3827,653 @@
             {
               "source": "gdpr",
               "location": "Art. 34"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h01",
+      "module": "ehds",
+      "title": "EHDS scope, primary and secondary use",
+      "level": "Professional foundations",
+      "objective": "Distinguish the EHDS from GDPR and identify when its provisions become applicable.",
+      "concepts": [
+        "**Two distinct uses.** Primary use concerns health data for the provision of care to an individual. Secondary use concerns other authorized purposes, such as health research. The regulation also establishes requirements for electronic health record systems. A university research group requesting hospital records for an algorithm study is generally concerned with secondary use, not direct patient treatment.",
+        "**Relationship with GDPR.** EHDS establishes sector-specific rules, not a replacement for GDPR. Personal data remain subject to data protection law, including safeguards, purpose limitation and rights. A research team must understand the applicable EHDS route as well as the legal framework for its processing.",
+        "**Dates matter.** The regulation entered into force on 26 March 2025. General application starts on 26 March 2027, but Chapter IV secondary use generally applies from 26 March 2029. Specific preparatory provisions apply in 2027, and certain data categories follow in 2031. Third-country participation under Article 75(5) follows in 2035. Until applicable, existing GDPR and national-law routes continue to matter.",
+        "**Dutch context.** The Netherlands is preparing a Health Data Access Body (HDAB). The Dutch government describes implementation as phased. Researchers should not assume that a planned portal or implementing measure is already operational or that national choices are settled."
+      ],
+      "example": "A neuroscience team wants to obtain hospital imaging data in 2026 for a collaborative study. The fact that EHDS is in force does not mean the future Chapter IV permit route is already generally available. The team must examine current lawful access arrangements and prepare for the future framework.",
+      "nuance": "Do not confuse EHDS with Dutch electronic exchange legislation (Wegiz), which addresses a different set of obligations. Nor does EHDS mean that a university may freely browse patient records.",
+      "terms": {
+        "primair gebruik": "primary use",
+        "secundair gebruik": "secondary use",
+        "gezondheidsgegevens": "health data"
+      },
+      "references": [
+        {
+          "source": "ehds",
+          "location": "Art. 1–2, 105; Recitals 53–54"
+        },
+        {
+          "source": "gdpr",
+          "location": "Art. 5, 6, 9"
+        },
+        {
+          "source": "ehds_nl",
+          "location": "Implementation and HDAB"
+        },
+        {
+          "source": "ehds_commission",
+          "location": "Implementation timeline"
+        }
+      ],
+      "questions": [
+        {
+          "id": "h01-1",
+          "statement": "Health research on existing hospital records is generally a secondary-use activity rather than direct patient care.",
+          "answer": true,
+          "explanation": "The purpose distinguishes primary use from secondary use.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 2, 53"
+            }
+          ]
+        },
+        {
+          "id": "h01-2",
+          "statement": "The EHDS replaces GDPR for all personal health data.",
+          "answer": false,
+          "explanation": "EHDS creates additional sector-specific rules while GDPR continues to apply.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 1"
+            }
+          ]
+        },
+        {
+          "id": "h01-3",
+          "statement": "The EHDS entered into force before its main secondary-use rules generally become applicable.",
+          "answer": true,
+          "explanation": "Entry into force in 2025 is distinct from general Chapter IV application in 2029.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 105"
+            }
+          ]
+        },
+        {
+          "id": "h01-4",
+          "statement": "All Article 51 data categories must become available for secondary use in March 2027.",
+          "answer": false,
+          "explanation": "Chapter IV generally applies from 2029 and specified categories from 2031.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 105"
+            }
+          ]
+        },
+        {
+          "id": "h01-5",
+          "statement": "A research team must consider existing access law when seeking records in November 2026.",
+          "answer": true,
+          "explanation": "The general secondary-use regime is not yet applicable.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 105"
+            }
+          ]
+        },
+        {
+          "id": "h01-6",
+          "statement": "A planned Dutch HDAB automatically establishes an operational permit service today.",
+          "answer": false,
+          "explanation": "Implementation preparations and operational availability are distinct.",
+          "references": [
+            {
+              "source": "ehds_nl",
+              "location": "HDAB implementation"
+            }
+          ]
+        },
+        {
+          "id": "h01-7",
+          "statement": "EHDS includes requirements for electronic health record systems as well as data reuse.",
+          "answer": true,
+          "explanation": "The regulation covers primary use, secondary use and EHR systems.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 1"
+            }
+          ]
+        },
+        {
+          "id": "h01-8",
+          "statement": "All electronic health data are automatically non-personal because they are part of a data space.",
+          "answer": false,
+          "explanation": "Electronic health data can be personal or non-personal; GDPR remains relevant for personal data.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 2; Recital 54"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h02",
+      "module": "ehds",
+      "title": "Eligible health data and permitted purposes",
+      "level": "Professional foundations",
+      "objective": "Identify covered categories and distinguish permitted research from prohibited secondary use.",
+      "concepts": [
+        "**Categories and scope.** Article 51 identifies categories of electronic health data that must be made available under the secondary-use framework, subject to the applicable rules and timing. These include records derived from healthcare, research and other specified sources. Article 50 addresses applicability to holders. Not every record at a university necessarily falls within scope.",
+        "**Permitted purposes.** Article 53 permits access only where necessary for a specified purpose. Health-related teaching at higher-education level and qualifying scientific research are included. Research may involve development of products and evaluation of algorithms, including AI. Certain public-interest, policy and official-statistics purposes are reserved for public bodies or entities acting on their behalf.",
+        "**Prohibited purposes.** Article 54 prevents using data obtained through EHDS for specified harmful decisions, discriminatory uses, advertising and other prohibited activities. An approved research purpose does not authorize later marketing or insurance selection.",
+        "**Purpose specificity.** A proposal to train a health AI model needs to state the health research objective, expected benefit and actual need for the requested categories. Commercial involvement is not itself a universal bar, but a commercial aim does not excuse a prohibited purpose or dispense with the permit conditions."
+      ],
+      "example": "A university and a company propose to develop an algorithm identifying early signs of neurological disease. Compare this with a company seeking the same dataset to target insurance premiums. The first purpose may qualify subject to requirements; the second raises the explicit prohibited-use rules.",
+      "nuance": "Health-sector teaching is listed separately from research. The availability of a category under Article 51 does not itself establish that an applicant needs that category or may use it for any purpose.",
+      "terms": {
+        "gegevenscategorieën": "data categories",
+        "toegestaan doel": "permitted purpose",
+        "verboden gebruik": "prohibited use"
+      },
+      "references": [
+        {
+          "source": "ehds",
+          "location": "Art. 50–54; Recital 53"
+        }
+      ],
+      "questions": [
+        {
+          "id": "h02-1",
+          "statement": "Training and evaluation of health-related AI algorithms can qualify under the scientific research purpose.",
+          "answer": true,
+          "explanation": "Article 53(1)(e) includes algorithm development and evaluation within its qualifying research purposes.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 53(1)(e)"
+            }
+          ]
+        },
+        {
+          "id": "h02-2",
+          "statement": "A research permit allows the recipient to reuse the records for targeted advertising.",
+          "answer": false,
+          "explanation": "Advertising is expressly prohibited under Article 54.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 54"
+            }
+          ]
+        },
+        {
+          "id": "h02-3",
+          "statement": "Higher-education teaching in health or care is a listed secondary-use purpose.",
+          "answer": true,
+          "explanation": "Article 53(1)(d) lists this purpose.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 53(1)(d)"
+            }
+          ]
+        },
+        {
+          "id": "h02-4",
+          "statement": "A commercial partner is automatically entitled to access for any business objective.",
+          "answer": false,
+          "explanation": "A qualifying purpose, necessity and applicable access approval are required.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 53–54"
+            }
+          ]
+        },
+        {
+          "id": "h02-5",
+          "statement": "A data category being listed in Article 51 removes the need to justify access to that category.",
+          "answer": false,
+          "explanation": "The requested data must be necessary for the approved purpose.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 51, 66"
+            }
+          ]
+        },
+        {
+          "id": "h02-6",
+          "statement": "Certain official statistics purposes are reserved for designated public actors or processing on their behalf.",
+          "answer": true,
+          "explanation": "Article 53(2) restricts the purposes in Article 53(1)(a)–(c).",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 53(2)"
+            }
+          ]
+        },
+        {
+          "id": "h02-7",
+          "statement": "Using EHDS data to discriminate in employment decisions can be prohibited.",
+          "answer": true,
+          "explanation": "Article 54 expressly addresses such uses.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 54"
+            }
+          ]
+        },
+        {
+          "id": "h02-8",
+          "statement": "Calling an advertising project scientific research makes the advertising use permissible.",
+          "answer": false,
+          "explanation": "The real intended use must comply with Article 54.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 54"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h03",
+      "module": "ehds",
+      "title": "Access applications, permits and controller roles",
+      "level": "Professional foundations",
+      "objective": "Understand how universities apply for data and distinguish holders, access bodies and users.",
+      "concepts": [
+        "**Three actors.** A health data holder makes qualifying data available under the applicable framework. A health data access body (HDAB) evaluates applications and provides controlled access. A health data user processes data for an approved purpose. Universities can be applicants, and depending on their activities and the law may also be holders.",
+        "**Two access routes.** Article 67 addresses access applications; Article 68 governs permits. Article 69 provides a distinct route to request anonymized statistical answers rather than direct access to underlying data. Decide which route is proportionate to the research question. Article 62 allows fees under its conditions.",
+        "**GDPR roles.** Article 74 expressly allocates controllership for different activities. The holder is controller when making the requested personal data available to the access body. The HDAB is controller for its statutory tasks, but acts as processor for a health data user acting as controller when providing the relevant secure processing service or generating an approved response. The role changes with the activity.",
+        "**Cross-border research.** HealthData@EU under Article 75 supports secondary use across participating countries. It is not unrestricted data exchange. Examine the relevant route, authorized actors, roles, data permit and any applicable transfer requirements."
+      ],
+      "example": "A Dutch university wants a cross-country estimate of disease prevalence by age band. It could compare a request for anonymized aggregate results with a permit to analyze coded individual-level data. A justified need for the latter should be established rather than assumed.",
+      "nuance": "An ethics review and an EHDS permit are distinct. Follow relevant research ethics and institutional requirements as well as the statutory access conditions. National arrangements may develop further before implementation.",
+      "terms": {
+        "gegevenshouder": "data holder",
+        "gegevensgebruiker": "data user",
+        "datavergunning": "data permit"
+      },
+      "references": [
+        {
+          "source": "ehds",
+          "location": "Art. 55, 57, 60–62, 67–69, 74–75"
+        },
+        {
+          "source": "ehds_nl",
+          "location": "Health Data Access Body"
+        }
+      ],
+      "questions": [
+        {
+          "id": "h03-1",
+          "statement": "A university may be a health data user when it receives approved access for qualifying research.",
+          "answer": true,
+          "explanation": "The role follows the actual use and access arrangement.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 2, 67–68"
+            }
+          ]
+        },
+        {
+          "id": "h03-2",
+          "statement": "Article 69 provides a route for requesting anonymized statistical answers.",
+          "answer": true,
+          "explanation": "This route is distinct from a permit to access data for analysis.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 69"
+            }
+          ]
+        },
+        {
+          "id": "h03-3",
+          "statement": "An HDAB always acts as a controller for every activity regardless of Article 74.",
+          "answer": false,
+          "explanation": "Article 74 assigns processor status for specified services on behalf of the user.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 74"
+            }
+          ]
+        },
+        {
+          "id": "h03-4",
+          "statement": "The health data holder is deemed controller for making requested personal data available to the HDAB.",
+          "answer": true,
+          "explanation": "Article 74(1) sets this allocation explicitly.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 74(1)"
+            }
+          ]
+        },
+        {
+          "id": "h03-5",
+          "statement": "A data permit is a general authorization for any future project using the same dataset.",
+          "answer": false,
+          "explanation": "Use must stay within the authorized purposes and conditions.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 54, 68"
+            }
+          ]
+        },
+        {
+          "id": "h03-6",
+          "statement": "HealthData@EU removes all applicable rules on cross-border access.",
+          "answer": false,
+          "explanation": "It is a governed infrastructure, not unrestricted exchange.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 75, 90"
+            }
+          ]
+        },
+        {
+          "id": "h03-7",
+          "statement": "The EHDS framework can allow fees for making data available.",
+          "answer": true,
+          "explanation": "Article 62 provides for fees subject to its terms.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 62"
+            }
+          ]
+        },
+        {
+          "id": "h03-8",
+          "statement": "Ethics approval on its own replaces the applicable data access permit.",
+          "answer": false,
+          "explanation": "Ethics review and the statutory access procedure are distinct.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 67–68"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h04",
+      "module": "ehds",
+      "title": "Anonymization, secure processing and outputs",
+      "level": "Professional foundations",
+      "objective": "Apply the EHDS-specific safeguards to a university analysis workflow.",
+      "concepts": [
+        "**Anonymous first.** Article 66 requires data to be limited to what is necessary. Anonymized data must be provided when sufficient for the purpose. Pseudonymized data are provided when the user sufficiently demonstrates that anonymous data cannot achieve the purpose. The information needed to reverse pseudonymization is restricted to the HDAB or a legally recognized trusted third party.",
+        "**Secure processing environment.** Article 73 sets controls for authorized access, security and oversight. Researchers should not assume they can download the underlying individual-level data to their own computers. Output release is controlled and limited to non-personal electronic health data.",
+        "**No re-identification.** Article 61 prohibits re-identifying or attempting to re-identify individuals. The user must stay within the permit, restrict third-party access and fulfill applicable publication and attribution obligations. Consider whether model weights, detailed tables or rare subgroup results could disclose personal information before export.",
+        "**GDPR connection.** Pseudonymization is a safeguard, not automatic anonymization. A secure environment reduces access and disclosure risks but does not by itself establish the lawfulness or necessity of the research. The user's responsibilities remain relevant."
+      ],
+      "example": "A team needs repeated measurements to study disease progression. Aggregated statistics are insufficient for the planned method, but pseudonymized longitudinal records might suffice. The team should justify this and analyze data inside the secure environment, then submit non-personal outputs for review.",
+      "nuance": "An AI model is not necessarily safe to export just because it is not a spreadsheet. Evaluate whether outputs or learned parameters could reveal individuals. The applicable secure-environment rules and output review determine what can leave.",
+      "terms": {
+        "beveiligde verwerkingsomgeving": "secure processing environment",
+        "pseudonimisering": "pseudonymization"
+      },
+      "references": [
+        {
+          "source": "ehds",
+          "location": "Art. 61, 66, 73; Recitals 72, 76"
+        },
+        {
+          "source": "gdpr",
+          "location": "Art. 4(5), 5; Recital 26"
+        }
+      ],
+      "questions": [
+        {
+          "id": "h04-1",
+          "statement": "Anonymized data should be provided where they can achieve the approved purpose.",
+          "answer": true,
+          "explanation": "Article 66(2) establishes the anonymous-data route where sufficient.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 66(2); Recital 72"
+            }
+          ]
+        },
+        {
+          "id": "h04-2",
+          "statement": "A researcher can request pseudonymized data merely because they prefer more detail.",
+          "answer": false,
+          "explanation": "The inability to achieve the purpose with anonymized data must be sufficiently demonstrated.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 66(3)"
+            }
+          ]
+        },
+        {
+          "id": "h04-3",
+          "statement": "The researcher automatically receives the key needed to reverse pseudonymization.",
+          "answer": false,
+          "explanation": "Article 66(3) restricts access to the reversal information.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 66(3)"
+            }
+          ]
+        },
+        {
+          "id": "h04-4",
+          "statement": "Secure processing environments restrict access to authorized individuals.",
+          "answer": true,
+          "explanation": "This is a specific security requirement in Article 73.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 73; Recital 76"
+            }
+          ]
+        },
+        {
+          "id": "h04-5",
+          "statement": "An approved user may try to identify participants to check its dataset.",
+          "answer": false,
+          "explanation": "Article 61(3) prohibits re-identification attempts.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 61(3)"
+            }
+          ]
+        },
+        {
+          "id": "h04-6",
+          "statement": "Output release requires attention to whether results contain personal data.",
+          "answer": true,
+          "explanation": "Article 73 limits downloadable outputs to non-personal electronic health data.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 73; Recital 76"
+            }
+          ]
+        },
+        {
+          "id": "h04-7",
+          "statement": "Pseudonymization alone makes every coded record anonymous.",
+          "answer": false,
+          "explanation": "Identifiability remains relevant under GDPR.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(5); Recital 26"
+            }
+          ]
+        },
+        {
+          "id": "h04-8",
+          "statement": "A secure processing environment does not eliminate the need for purpose limitation.",
+          "answer": true,
+          "explanation": "Article 66 and the permitted-use rules remain applicable.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 54, 66"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h05",
+      "module": "ehds",
+      "title": "Opt-out, individual rights and Dutch implementation",
+      "level": "Professional foundations",
+      "objective": "Distinguish the EHDS opt-out from GDPR consent and evaluate its limits.",
+      "concepts": [
+        "**The secondary-use opt-out.** Article 71 establishes a reversible right to opt out without giving reasons. Member States must provide an accessible mechanism. Where the person's records can be identified, opting out generally prevents availability under permits or requests issued or approved after the opt-out. It does not automatically undo earlier permits or requests.",
+        "**National exception.** Article 71(4) allows Member States to legislate a narrow exception, subject to cumulative conditions. These concern qualifying public actors or entrusted entities, specified important public-interest purposes, the lack of timely and effective equivalent alternatives, justification and protective measures. Do not assume the Netherlands has enacted a particular exception without checking current legislation.",
+        "**Distinct from consent.** The EHDS opt-out is a statutory mechanism under this regulation. It is not identical to affirmative GDPR consent or withdrawal of consent under GDPR Article 7. Other applicable data protection rights and duties must be considered separately.",
+        "**Research design.** Opt-outs can affect representativeness and selection bias. A researcher should consider the methodological impact while respecting the legal mechanism. Statistical concerns alone do not authorize bypassing individual choices. Follow Dutch implementation developments and the phased dates."
+      ],
+      "example": "A university is planning a longitudinal epidemiology study under the future EHDS regime. A person opts out after a permit is issued. Analyze the timing of the permit, whether future requests are involved and whether any national exception actually applies. Avoid promising that opting out retroactively deletes all data.",
+      "nuance": "Article 71(8) also limits the requirement to obtain extra identifying information solely to comply with the opt-out where identification is no longer needed. Distinguish this mechanism from ordinary GDPR rights and existing Dutch medical-data law.",
+      "terms": {
+        "recht om bezwaar te maken": "right to object",
+        "opt-out": "opt-out",
+        "nationaal uitvoeringsrecht": "national implementing law"
+      },
+      "references": [
+        {
+          "source": "ehds",
+          "location": "Art. 71; Recital 54"
+        },
+        {
+          "source": "gdpr",
+          "location": "Art. 7, 21"
+        },
+        {
+          "source": "ehds_nl",
+          "location": "Dutch implementation and national choices"
+        }
+      ],
+      "questions": [
+        {
+          "id": "h05-1",
+          "statement": "The secondary-use opt-out is reversible and does not require the individual to give reasons.",
+          "answer": true,
+          "explanation": "Article 71(1) specifies both features.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 71(1); Recital 54"
+            }
+          ]
+        },
+        {
+          "id": "h05-2",
+          "statement": "Exercising the opt-out automatically invalidates every earlier EHDS data permit.",
+          "answer": false,
+          "explanation": "Article 71(3) preserves processing under previously issued permits or approved requests.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 71(3)"
+            }
+          ]
+        },
+        {
+          "id": "h05-3",
+          "statement": "The national exception in Article 71(4) requires legislation and specified conditions.",
+          "answer": true,
+          "explanation": "It is an optional national mechanism subject to cumulative safeguards.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 71(4)–(6)"
+            }
+          ]
+        },
+        {
+          "id": "h05-4",
+          "statement": "A university may bypass an opt-out whenever it considers a larger sample scientifically desirable.",
+          "answer": false,
+          "explanation": "Methodological preference alone does not satisfy the statutory exception.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 71(4)"
+            }
+          ]
+        },
+        {
+          "id": "h05-5",
+          "statement": "A Member State must provide an accessible and understandable opt-out mechanism.",
+          "answer": true,
+          "explanation": "Article 71(2) imposes this requirement.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 71(2); Recital 54"
+            }
+          ]
+        },
+        {
+          "id": "h05-6",
+          "statement": "The EHDS opt-out is legally identical to withdrawal of GDPR consent.",
+          "answer": false,
+          "explanation": "They are distinct mechanisms with different legal conditions and effects.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 71"
+            }
+          ]
+        },
+        {
+          "id": "h05-7",
+          "statement": "A data holder is always required to collect additional identifying information solely to apply an opt-out.",
+          "answer": false,
+          "explanation": "Article 71(8) sets a limit where identification is not or is no longer necessary.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 71(8)"
+            }
+          ]
+        },
+        {
+          "id": "h05-8",
+          "statement": "A Dutch researcher must check actual national legislation before relying on an Article 71(4) exception.",
+          "answer": true,
+          "explanation": "The exception depends on national enactment and statutory conditions.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 71(4)"
             }
           ]
         }
