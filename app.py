@@ -272,6 +272,7 @@ if page=='Home':
         'research': ('03', 'Applied study', '#f0e5f5', '#704583'),
         'education': ('04', 'Applied study', '#f7ebd8', '#805619'),
         'operations': ('05', 'Applied study', '#e4ebf1', '#425d72'),
+        'ehds': ('06', 'Sector legislation', '#e2eee2', '#376245'),
     }
     modules=COURSE['modules']
     for start in range(0,len(modules),2):
