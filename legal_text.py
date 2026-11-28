@@ -10,6 +10,7 @@ from bs4 import BeautifulSoup
 
 DOCUMENTS = {
     "gdpr": ("02016R0679-20160504", "GDPR — consolidated text, 4 May 2016"),
+    "ehds": ("32025R0327", "European Health Data Space — Official Journal, 5 March 2025"),
     "ai": ("02024R1689-20260727", "AI Act — consolidated text, 27 July 2026"),
     "omnibus": ("32026R1744", "Digital Omnibus on AI — amending regulation"),
 }
@@ -83,6 +84,8 @@ def fetch_document(source):
                 raise ValueError("GDPR article index incomplete")
             if source=="ai" and not all(str(n) in parsed["article"] for n in (2,3,4,5,6,25,27,50,113)):
                 raise ValueError("AI Act article index incomplete")
+            if source=="ehds" and not all(str(n) in parsed["article"] for n in (1,2,51,53,54,66,68,69,71,73,74,105)):
+                raise ValueError("EHDS article index incomplete")
             if not parsed["article"]:
                 raise ValueError("No legal articles identified")
             return parsed
