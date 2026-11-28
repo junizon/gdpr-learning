@@ -27,7 +27,7 @@ def clean_progress(p):
     out['last']=p.get('last') if p.get('last') in LESSONS else None
     for k,v in p.get('attempts',{}).items():
         if k not in QUESTIONS or not isinstance(v,dict): continue
-        out['attempts'][k]={'count':max(0,int(v['count'])),'correct':max(0,int(v['correct'])),'last_ok':bool(v['last_ok']), 'confidence':v.get('confidence','Not sure') if v.get('confidence') in ['Certain','Somewhat certain','Guessing','Not sure'] else 'Not sure', 'run':max(0,int(v.get('run',0))), 'due':date.fromisoformat(v['due']).isoformat()}
+        out['attempts'][k]={'count':max(0,int(v['count'])),'correct':max(0,int(v['correct'])),'last_ok':bool(v['last_ok']), 'confidence':v.get('confidence') if v.get('confidence') in ['Certain','Somewhat certain','Guessing'] else 'Guessing', 'run':max(0,int(v.get('run',0))), 'due':date.fromisoformat(v['due']).isoformat()}
     return out
 
 def load():
@@ -341,13 +341,15 @@ elif page=='Quiz':
         st.caption(l['title']); st.progress(quiz['idx']/len(quiz['ids']),text=f"Question {quiz['idx']+1} of {len(quiz['ids'])}")
         st.subheader(q['statement'])
         if quiz['result'] is None:
-            confidence=st.radio('How confident are you?',['Certain','Somewhat certain','Guessing','Not sure'],index=3,horizontal=True,key='confidence_'+tag)
+            confidence=st.radio('How confident are you?',['Certain','Somewhat certain','Guessing'],index=None,horizontal=True,key='confidence_'+tag)
+            if confidence is None: st.caption('Select your confidence, then answer True or False.')
             c1,c2=st.columns(2); choice=None
-            if c1.button('True',key='true_'+tag,use_container_width=True): choice=True
-            if c2.button('False',key='false_'+tag,use_container_width=True): choice=False
+            if c1.button('True',key='true_'+tag,use_container_width=True,disabled=confidence is None): choice=True
+            if c2.button('False',key='false_'+tag,use_container_width=True,disabled=confidence is None): choice=False
             if choice is not None:
-                ok=choice==q['answer']; old=p['attempts'].get(qid,{}); run=old.get('run',0)+1 if ok else 0
-                interval=([1,3,7,14,30][min(run-1,4)] if ok else 0)
+                ok=choice==q['answer']; old=p['attempts'].get(qid,{})
+                run=old.get('run',0)+1 if ok and confidence=='Certain' and old.get('confidence')=='Certain' and old.get('last_ok') else int(ok and confidence=='Certain')
+                interval=([1,3,7,14,30][min(run-1,4)] if run else (1 if ok and confidence=='Somewhat certain' else 0))
                 p['attempts'][qid]={'count':old.get('count',0)+1,'correct':old.get('correct',0)+int(ok),'last_ok':ok,'confidence':confidence,'run':run,'due':(date.fromisoformat(today())+timedelta(days=interval)).isoformat()}
                 quiz['result']={'ok':ok,'choice':choice}; quiz['score']+=int(ok)
                 if not ok: quiz['missed'].append(qid)
@@ -364,8 +366,9 @@ elif page=='Revision':
     st.header('Revision'); due=due_ids(p); unlocked=[q['id'] for l in LESSONS.values() if l['id'] in p['read'] for q in l['questions']]
     missed=[k for k in unlocked if k in p['attempts'] and not p['attempts'][k]['last_ok']]
     misconceptions=[k for k in missed if p['attempts'][k]['confidence']=='Certain']
-    st.write('Questions return after 1, 3, 7, 14 and 30 days of consecutive correct answers. Incorrect answers are due immediately.')
-    for label,ids,key in [('Due for review',due,'due'),('Incorrect answers',missed,'missed'),('Confident but incorrect',misconceptions,'mis'),('Mixed practice (up to 10)',random.sample(unlocked,min(10,len(unlocked))),'mix')]:
+    uncertain=[k for k in unlocked if k in p['attempts'] and p['attempts'][k]['last_ok'] and p['attempts'][k]['confidence']!='Certain']
+    st.write('Confident correct answers return after 1, 3, 7, 14 and 30 days. Somewhat certain correct answers return tomorrow. Guessed correct answers and incorrect answers are due immediately.')
+    for label,ids,key in [('Due for review',due,'due'),('Incorrect answers',missed,'missed'),('Confident but incorrect',misconceptions,'mis'),('Correct but uncertain',uncertain,'uncertain'),('Mixed practice (up to 10)',random.sample(unlocked,min(10,len(unlocked))),'mix')]:
         st.write(f'**{label}** · {len(ids)} questions')
         if st.button('Start',key='rev_'+key,disabled=not ids): launch(ids)
     st.caption('Only questions from lessons you have marked as read are included.')
