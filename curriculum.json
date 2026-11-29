@@ -1,6 +1,6 @@
 {
   "version": "1.4",
-  "reviewed": "2026-11-28",
+  "reviewed": "2026-11-29",
   "sources": {
     "gdpr": {
       "title": "GDPR — Regulation (EU) 2016/679",
@@ -2360,18 +2360,18 @@
       "module": "ai",
       "title": "Scope, roles and research exclusions",
       "level": "Foundation",
-      "objective": "Separate AI Act roles from GDPR roles.",
+      "objective": "Understand what the AI Act regulates, who is responsible for an AI system, and when research is excluded.",
       "concepts": [
-        "The AI Act regulates AI systems and certain models. It defines providers and deployers by their activities, not by GDPR classifications.",
-        "A university using an AI system under its authority can be a deployer. A university developing and putting its own AI system into service may be a provider.",
-        "Article 2(6) excludes systems/models and outputs specifically developed and put into service solely for scientific research and development. Article 2(8) separately addresses pre-market research, testing and development; real-world testing is not covered by that exclusion.",
-        "**Start with the AI system definition.** Article 3(1) describes a machine-based system with varying autonomy that infers outputs from inputs for objectives. Not every conventional deterministic software feature is necessarily an AI system. Assess actual functionality rather than a marketing label.",
-        "**Roles can accumulate.** The university may deploy a purchased AI service and separately provide an internally developed system under its own name. Article 25 addresses when actors may assume provider obligations for high-risk systems, such as substantial modification or changing intended purpose in specified circumstances.",
-        "**Research exclusion boundaries.** Article 2(6) concerns AI specifically developed and put into service solely for scientific R&D. Article 2(8) concerns pre-market research, testing and development, but not testing in real-world conditions. Using a commercially available chatbot to help write a research proposal is not the same as developing an AI system solely for scientific research.",
-        "**One scenario, two legal maps.** A university contracts for an AI application that analyzes personal data. Under GDPR the university may determine the processing purposes and the supplier may act on instructions; under the AI Act the supplier may be provider and the university deployer. If the university develops its own system and puts it into service under its name, its AI Act role may change. The two sets of definitions must be assessed independently. Even a system outside the AI Act's scientific research scope can involve regulated processing of personal data."
+        "**Why do we have an AI Act?** Imagine a university buys AI software to help select students. Even if the software works with little or no personal data, it could still affect people's opportunities. The AI Act addresses risks arising from AI itself. GDPR addresses the processing of personal data. Sometimes both laws apply, sometimes only one does.",
+        "**What counts as an AI system?** Article 3(1) describes a machine-based system that infers outputs from its inputs, with varying degrees of autonomy. Outputs may include predictions, recommendations, content or decisions. A chatbot is an obvious example. A spreadsheet that simply adds two numbers using a fixed formula is not necessarily AI.",
+        "**Provider and deployer.** A provider develops an AI system (or has it developed) and markets it or puts it into service under its own name. A deployer uses an AI system under its authority, other than for purely personal, non-professional activities. If a university buys an AI tool for its staff, the vendor is normally the provider and the university is the deployer. If the university develops and puts its own system into service under its name, it can also be a provider.",
+        "**Compare those roles with GDPR.** Suppose a university uses an external AI service to analyze interview transcripts. Under the AI Act, the university may be the deployer. Under GDPR, it may be the controller because it decides why and how the personal data are processed. The vendor may be a GDPR processor if it acts on the university's instructions. Being a deployer does not automatically make anyone a processor.",
+        "**Research exclusion 1: a system made only for science.** Article 2(6) excludes AI systems or models, including their outputs, specifically developed and put into service solely for scientific research and development. For example, a lab builds an experimental AI model specifically to investigate how people understand language. The exclusion is about the purpose of that system, not the fact that its owner is a university.",
+        "**Research exclusion 2: development before actual use.** Article 2(8) separately excludes research, testing and development before a system is marketed or put into service. Testing in real-world conditions is not covered by this exclusion. A prototype being evaluated in a lab is different from testing an admissions tool on real applicants. Other applicable laws still matter.",
+        "**When purposes change.** If the experimental language model is later used to assess students, reassess whether the research exclusion still applies. Under Article 25, certain changes to high-risk systems or their intended purpose can also make the organization making those changes responsible as a provider."
       ],
-      "example": "A lab develops a prototype to study language processing, then a faculty starts using it to evaluate student submissions. The original experimental purpose and later operational purpose must be analyzed separately. Check the AI Act roles, intended purpose, risk classification and GDPR processing independently.",
-      "nuance": "An AI Act research exclusion does not exempt personal-data processing from GDPR. Reassess when intended purpose changes.",
+      "example": "A university uses a commercial chatbot to summarize a collection of genuinely anonymous survey responses. The chatbot does not qualify for the research exclusion simply because researchers use it. The AI Act may apply. GDPR does not apply to the processing of genuinely anonymous information. If the responses instead contain identifiable information, assess GDPR separately.",
+      "nuance": "Ask two separate questions: Is the AI system covered by the AI Act? Are personal data being processed? An exclusion under one law does not automatically determine the answer under the other.",
       "terms": {
         "aanbieder": "provider",
         "gebruiksverantwoordelijke": "deployer"
@@ -2384,14 +2384,18 @@
         {
           "source": "omnibus",
           "location": "Art. 1 (amendments)"
+        },
+        {
+          "source": "gdpr",
+          "location": "Art. 2, 4(1), 4(7)–(8); Recital 26"
         }
       ],
       "questions": [
         {
           "id": "a01-1",
-          "statement": "An AI Act deployer is necessarily a GDPR processor.",
+          "statement": "A university that uses a supplier's AI tool is automatically a GDPR processor because it is an AI Act deployer.",
           "answer": false,
-          "explanation": "These are separate legal classifications based on different activities.",
+          "explanation": "The roles are separate. A university using AI to process personal data for its own research may be a deployer under the AI Act and a controller under GDPR.",
           "references": [
             {
               "source": "ai",
@@ -2399,31 +2403,31 @@
             },
             {
               "source": "gdpr",
-              "location": "Art. 4(8)"
+              "location": "Art. 4(7)–(8)"
             }
           ]
         },
         {
           "id": "a01-2",
-          "statement": "A university’s internal use of a commercial AI system can fall within the AI Act.",
+          "statement": "The AI Act can apply when university staff use a commercially available AI tool for their work.",
           "answer": true,
-          "explanation": "Organizational use under its authority can make it a deployer.",
+          "explanation": "The university can be a deployer when it uses AI under its authority. The tool does not have to be sold by the university.",
           "references": [
             {
               "source": "ai",
-              "location": "Art. 3(4)"
+              "location": "Art. 2(1), 3(4)"
             }
           ]
         },
         {
           "id": "a01-3",
-          "statement": "The AI Act scientific-research exclusion also removes GDPR obligations.",
+          "statement": "If an AI model qualifies for the scientific research exclusion, researchers no longer need to comply with GDPR when processing personal data.",
           "answer": false,
-          "explanation": "GDPR remains separately applicable to personal-data processing.",
+          "explanation": "The exclusion concerns the AI Act. GDPR still applies to personal-data processing within its own scope.",
           "references": [
             {
               "source": "ai",
-              "location": "Art. 2(7)"
+              "location": "Art. 2(6)–(7); Recital 25"
             },
             {
               "source": "gdpr",
@@ -2433,9 +2437,9 @@
         },
         {
           "id": "a01-4",
-          "statement": "A university may be a provider of one AI system and a deployer of another.",
+          "statement": "A university can use a vendor's AI system as a deployer and be the provider of another AI system it develops and puts into service under its own name.",
           "answer": true,
-          "explanation": "The roles follow the particular activity and system.",
+          "explanation": "Provider and deployer describe what the university does in relation to a particular system. One university can have both roles.",
           "references": [
             {
               "source": "ai",
@@ -2445,49 +2449,53 @@
         },
         {
           "id": "a01-5",
-          "statement": "The Article 2(8) pre-market development exclusion covers testing in real-world conditions.",
+          "statement": "The AI Act's exclusion for testing before a system is marketed or put into service also covers testing in real-world conditions.",
           "answer": false,
-          "explanation": "Real-world testing is expressly outside that exclusion.",
+          "explanation": "Article 2(8) specifically excludes real-world testing from this exemption. Testing a prototype in a laboratory differs from testing it on actual applicants.",
           "references": [
             {
               "source": "ai",
-              "location": "Art. 2(8)"
+              "location": "Art. 2(8); Recital 25"
             }
           ]
         },
         {
           "id": "a01-6",
-          "statement": "Changing the intended purpose of an existing system can in specified circumstances trigger provider obligations.",
+          "statement": "A university can take on provider responsibilities if it changes the intended use of an AI system in a way that makes it high-risk under the AI Act.",
           "answer": true,
-          "explanation": "Article 25 sets out when another actor becomes a provider of a high-risk system.",
+          "explanation": "Article 25 sets conditions under which an organization making such a change becomes the provider of the resulting high-risk system.",
           "references": [
             {
               "source": "ai",
-              "location": "Art. 25"
+              "location": "Art. 25(1)"
             }
           ]
         },
         {
           "id": "a01-7",
-          "statement": "An AI system can be outside an AI Act research exclusion but still process only anonymous data outside GDPR.",
+          "statement": "The AI Act can apply to an AI tool even if the tool processes only genuinely anonymous data.",
           "answer": true,
-          "explanation": "AI Act scope and GDPR identifiability are independent legal questions.",
+          "explanation": "The two laws ask different questions. GDPR does not apply to genuinely anonymous information, but the AI Act can still regulate the tool because its scope does not depend on processing personal data.",
           "references": [
             {
               "source": "ai",
               "location": "Art. 2"
+            },
+            {
+              "source": "gdpr",
+              "location": "Art. 2, 4(1); Recital 26"
             }
           ]
         },
         {
           "id": "a01-8",
-          "statement": "A university that deploys AI for a teaching task is exempt merely because the university also conducts scientific research.",
+          "statement": "All AI tools used by a university for teaching are exempt from the AI Act because the university also conducts research.",
           "answer": false,
-          "explanation": "The research exclusion concerns specified systems and purposes, not institutional identity.",
+          "explanation": "The research exclusions depend on the system's purpose or the stage and nature of its development, not the type of organization using it.",
           "references": [
             {
               "source": "ai",
-              "location": "Art. 2(6), (8)"
+              "location": "Art. 2(6), (8); Recital 25"
             }
           ]
         }
@@ -2498,18 +2506,17 @@
       "module": "ai",
       "title": "AI literacy and prohibited practices",
       "level": "Intermediate",
-      "objective": "Understand already applicable duties and prohibitions.",
+      "objective": "Recognize what universities must do to support responsible AI use, which practices are prohibited, and when people must be informed.",
       "concepts": [
-        "Amended Article 4 requires providers and deployers to support AI literacy of staff and others operating or using AI on their behalf. Measures should reflect knowledge, context and affected persons.",
-        "The July 2026 amendment removed the original wording requiring a sufficient level; the obligation to take literacy measures remains.",
-        "Article 5 prohibits specified practices, including emotion inference in workplaces and educational institutions based on biometric data, subject to the medical or safety exception.",
-        "**Literacy is contextual.** Distinguish the amended legal requirement from the original text. Training should address the particular tools, people and use context rather than treating one general course as suitable for every task. A staff member summarizing public documents faces different risks from a person reviewing AI-generated exam flags.",
-        "**Prohibition is not the same as high risk.** Article 5 concerns prohibited practices, including specified manipulation, exploitative practices and social scoring under their statutory conditions. The workplace and education emotion-recognition prohibition has limited medical or safety exceptions. Examine the actual system and statutory definition; not all sentiment analysis is biometric emotion recognition.",
-        "**Transparency obligations.** Article 50 includes requirements concerning certain direct AI interactions and synthetic content. The applicable party, exceptions and specific duty differ. An internal note describing permitted AI use does not necessarily meet all relevant transparency requirements.",
-        "**Apply the current legal text.** The original AI Act and its July 2026 amendment must be read together. For a literacy exercise, distinguish obligations applicable to providers and deployers from voluntary institutional training practices. For a prohibited practice, read the exact definition and conditions before classifying it. For transparency, identify whether the duty is assigned to a provider, deployer or another actor. Do not assume that employee education alone satisfies a separate prohibition or transparency obligation."
+        "**Start with everyday use.** A colleague uses AI to draft an email. Another uses AI to review exam submissions. Both need to understand their tools, but the risks differ. AI literacy means having enough understanding to use AI appropriately, recognize limitations and understand possible harm.",
+        "**What Article 4 requires today.** The original AI Act introduced AI literacy obligations in February 2025. The July 2026 amendment changed the wording: providers and deployers must take measures to support AI literacy of staff and others using or operating AI on their behalf. The context of use and the people affected matter. There is no single mandatory course or certificate in Article 4.",
+        "**Some AI uses are prohibited.** Article 5 sets out practices that are not allowed under specified conditions. These include certain manipulative uses, exploitation of vulnerabilities and social scoring. This is different from high-risk AI: a high-risk tool can be used if the applicable requirements are met, whereas a prohibited practice cannot be used unless a legal exception applies.",
+        "**An example from education.** Imagine software analyzing students' facial movements to infer their emotions during lectures. Article 5(1)(f) prohibits emotion inference in workplaces and educational institutions within its scope, except for medical or safety reasons. Ordinary classroom engagement monitoring is not such an exception. Asking students for consent does not create an additional exception. The legal definition of emotion recognition involves biometric data; an ordinary written feedback survey is not automatically an emotion recognition system.",
+        "**Transparency means telling people what they need to know.** Under Article 50, providers of systems intended to interact directly with people generally need to ensure that people are informed they are interacting with AI, unless this is obvious in the circumstances or another applicable exception applies. Other parts of Article 50 address certain AI-generated or manipulated content and assign different duties to providers and deployers.",
+        "**Put the rules together.** Training staff is useful, but it does not make a prohibited practice legal. Equally, a tool does not have to be high-risk for an Article 50 transparency rule to apply. Check each requirement separately."
       ],
-      "example": "A university proposes a video system that infers student emotions from facial movements to assess classroom engagement. Compare a voluntary anonymous course feedback questionnaire. The proposed biometric inference is subject to Article 5 analysis, rather than merely being a question of consent or future high-risk compliance.",
-      "nuance": "Article 4 does not mandate one standard training course or certificate. High-risk systems can entail additional obligations.",
+      "example": "A university wants to offer an AI chatbot that answers students' administrative questions. Staff need appropriate AI literacy, and the chatbot's provider needs to assess the relevant transparency duty. Compare this with a proposed camera system that infers students' emotions for ordinary classroom monitoring: the first question for that system is whether the use is prohibited.",
+      "nuance": "The AI Act was amended in July 2026. Use the current Article 4 rather than relying on older training materials. See the Commission's AI literacy Q&A for the updated approach.",
       "terms": {
         "AI-geletterdheid": "AI literacy",
         "verboden AI-praktijken": "prohibited AI practices"
@@ -2535,9 +2542,9 @@
       "questions": [
         {
           "id": "a02-1",
-          "statement": "The 2026 amendment removed every obligation for deployers to support AI literacy.",
+          "statement": "The July 2026 amendment abolished all AI literacy duties for organizations that use AI.",
           "answer": false,
-          "explanation": "The amended Article 4 retains the duty to take measures to support literacy.",
+          "explanation": "The amended Article 4 still requires measures to support the AI literacy of relevant staff and other people acting on behalf of providers or deployers.",
           "references": [
             {
               "source": "omnibus",
@@ -2547,9 +2554,9 @@
         },
         {
           "id": "a02-2",
-          "statement": "AI literacy measures should reflect how AI is used and who is affected.",
+          "statement": "A university should take account of how staff use AI and who could be affected when deciding on AI literacy measures.",
           "answer": true,
-          "explanation": "The amended text expressly includes context and affected people.",
+          "explanation": "A tool used to summarize public documents and a tool used to assess students present different challenges. Article 4 requires attention to the context and affected people.",
           "references": [
             {
               "source": "omnibus",
@@ -2559,9 +2566,9 @@
         },
         {
           "id": "a02-3",
-          "statement": "A university may infer student emotions from biometric data for ordinary classroom engagement monitoring without considering Article 5.",
+          "statement": "A university can use cameras to infer students' emotions for ordinary classroom engagement monitoring without checking the AI Act's prohibition.",
           "answer": false,
-          "explanation": "The educational emotion-inference prohibition is directly relevant; ordinary engagement is not the medical/safety exception.",
+          "explanation": "Emotion inference based on biometric data in education is within the scope of the Article 5 prohibition. Ordinary engagement monitoring is not the medical or safety exception.",
           "references": [
             {
               "source": "ai",
@@ -2571,9 +2578,9 @@
         },
         {
           "id": "a02-4",
-          "statement": "A literacy program should distinguish the different contexts in which staff use AI.",
+          "statement": "AI literacy measures can differ for staff who draft emails and staff who use AI to assess students.",
           "answer": true,
-          "explanation": "Article 4 as amended retains a context-sensitive approach.",
+          "explanation": "The appropriate measures depend on the knowledge of users, the context and the people affected by the system.",
           "references": [
             {
               "source": "omnibus",
@@ -2583,9 +2590,9 @@
         },
         {
           "id": "a02-5",
-          "statement": "Consent by a student is a general exception to the Article 5 educational emotion-recognition prohibition.",
+          "statement": "Student consent by itself creates an exception to the AI Act's ban on biometric emotion inference in educational institutions.",
           "answer": false,
-          "explanation": "The provision identifies medical or safety reasons, not a general consent exception.",
+          "explanation": "Article 5(1)(f) provides exceptions for medical or safety reasons. Consent alone is not an exception.",
           "references": [
             {
               "source": "ai",
@@ -2595,9 +2602,9 @@
         },
         {
           "id": "a02-6",
-          "statement": "A system may have an Article 50 transparency obligation without being classified as high-risk.",
+          "statement": "A chatbot can be subject to AI Act transparency requirements even if it is not a high-risk system.",
           "answer": true,
-          "explanation": "Article 50 has its own scope.",
+          "explanation": "Article 50 has its own conditions. Transparency does not depend entirely on the high-risk classification.",
           "references": [
             {
               "source": "ai",
@@ -2607,9 +2614,9 @@
         },
         {
           "id": "a02-7",
-          "statement": "AI literacy measures can make a prohibited AI practice permissible without meeting an exception in Article 5.",
+          "statement": "Training staff in AI literacy makes an otherwise prohibited AI practice legal.",
           "answer": false,
-          "explanation": "Literacy and the prohibition are separate requirements.",
+          "explanation": "Training does not override Article 5. A prohibited practice remains prohibited unless an applicable legal exception is met.",
           "references": [
             {
               "source": "ai",
@@ -2619,9 +2626,9 @@
         },
         {
           "id": "a02-8",
-          "statement": "An AI system intended to interact directly with people may trigger Article 50 information duties, subject to its conditions and exceptions.",
+          "statement": "A provider of a chatbot intended to talk directly with people may have to inform them that they are interacting with AI.",
           "answer": true,
-          "explanation": "Article 50(1) sets a specific direct-interaction transparency rule.",
+          "explanation": "Article 50(1) establishes this obligation, with exceptions including where the AI interaction is obvious in the circumstances.",
           "references": [
             {
               "source": "ai",
@@ -2636,18 +2643,18 @@
       "module": "ai",
       "title": "High-risk AI and the implementation calendar",
       "level": "Intermediate",
-      "objective": "Recognize intended-purpose classification and distinguish future rules from current duties.",
+      "objective": "Understand which AI uses may be high-risk, who has responsibilities, and when the main requirements apply.",
       "concepts": [
-        "Annex III lists education and employment use cases. Article 6 governs classification, including a limited exception for systems that do not pose a significant risk, subject to conditions; profiling of natural persons defeats that exception.",
-        "High-risk requirements include risk management, data governance and human oversight. Provider and deployer duties differ.",
-        "The 2026 Digital Omnibus postpones Annex III high-risk rules to 2 December 2027 and relevant Annex I product rules to 2 August 2028. The general application date was 2 August 2026; prohibitions and literacy started in February 2025. Transitional rules matter.",
-        "**Classify by intended purpose.** Article 6 and Annexes I and III govern different classification routes. Annex III includes certain admission, learning-outcome evaluation and exam-monitoring systems. The Article 6(3) exception is conditional, not a blanket exemption for human-reviewed software; profiling of natural persons defeats it.",
-        "**Separate responsibilities.** Providers prepare the system and associated conformity and risk controls under applicable rules. Deployers use it according to instructions, assign appropriate oversight and comply with relevant monitoring duties. Some deployers must conduct an Article 27 fundamental rights impact assessment. Check the amended text and scope.",
-        "**Two clocks.** The July 2026 amendment changed high-risk application dates. Earlier obligations, including prohibitions, already apply. Transitional rules for existing systems may differ. GDPR duties are not postponed by the AI Act schedule. Consider classification during procurement, not only on the date a rule becomes applicable.",
-        "**Interpret obligations by role and date.** Before assuming a requirement applies, identify whether the system is covered, which actor has the obligation, whether the relevant provision has become applicable and whether a transitional rule changes the position. For a high-risk admissions system, provider obligations concerning design and documentation differ from deployer obligations concerning operational use and oversight. A university may need to coordinate these with GDPR assessments and procurement documentation without treating the instruments as interchangeable."
+        "**What does high-risk mean?** An AI tool that ranks applicants for university admission could affect who gets a place. A spelling checker generally does not have the same effect. The AI Act uses legal criteria to identify high-risk systems. High-risk is not the same as prohibited: high-risk AI may be used if the applicable requirements are satisfied.",
+        "**How to classify a system.** Article 6 provides two main routes. Annex I covers certain AI systems that are products or safety components of regulated products and meet the relevant conformity assessment conditions. Annex III lists specified uses in areas such as education and employment. For universities, examples include determining admission, evaluating learning outcomes and detecting prohibited student behavior during tests.",
+        "**There is a limited exception.** Some Annex III systems can be treated as not high-risk under Article 6(3) if they do not pose a significant risk, including by not materially influencing a decision, and satisfy a listed condition. For example, AI that only performs a narrow preparatory task may qualify. The fact that a human checks the result does not by itself establish the exception. An Annex III system that profiles people is always high-risk under Article 6(3). Profiling involves automated use of personal data to evaluate aspects of an individual.",
+        "**Who does what?** The provider has duties relating to design, risk management, data governance, documentation and human oversight. The deployer has duties relating to its actual use of the tool, including following instructions, assigning human oversight and monitoring operation as applicable. A university buying a high-risk tool needs to know which responsibilities belong to it and which belong to the supplier.",
+        "**Impact assessments.** Article 27 requires certain deployers, including bodies governed by public law in applicable cases, to assess effects on fundamental rights before deploying specified high-risk AI systems. This is a fundamental rights impact assessment (FRIA). A GDPR data protection impact assessment (DPIA) assesses risks from personal-data processing. Where both are required, they can complement each other; one does not automatically replace the other.",
+        "**When do the rules apply?** The AI Act's prohibitions and literacy rules started on 2 February 2025. The general application date was 2 August 2026. Following the July 2026 Digital Omnibus amendment, the main Chapter III high-risk rules for Annex III systems apply from 2 December 2027, and those for Annex I systems from 2 August 2028. Check transitional rules for existing systems and the specific provision involved. GDPR requirements continue to apply independently.",
+        "**In practice.** Before a university buys an AI admissions tool, ask: What is its intended purpose? Is it high-risk? Who is the provider and who is the deployer? Which requirements apply now or later? Will it process personal data? These questions help identify the right specialists and assessments."
       ],
-      "example": "A vendor markets a tool that ranks admissions applicants. A second tool only formats text without influencing selection. Compare the intended purposes, possible Article 6(3) conditions, profiling, human oversight and the date on which the relevant high-risk provisions apply.",
-      "nuance": "High-risk does not mean prohibited. Classification depends on intended purpose and the applicable legal conditions. Dates should be rechecked before practical reliance.",
+      "example": "Two tools are being considered by an admissions office. Tool A ranks applicants using their academic records. Tool B formats documents without assessing applicants. Tool A is intended for admissions decisions; assess it under Article 6 and Annex III. For Tool B, first establish whether it is AI at all and whether it falls within a listed use. Do not assume both tools have the same risk classification.",
+      "nuance": "Classification depends on the system's intended purpose and the statutory conditions, not simply the type of institution. The high-risk timetable has changed, but existing GDPR duties have not been postponed.",
       "terms": {
         "AI-systemen met een hoog risico": "high-risk AI systems",
         "menselijk toezicht": "human oversight"
@@ -2664,14 +2671,22 @@
         {
           "source": "timeline",
           "location": "Current application timeline"
+        },
+        {
+          "source": "ai",
+          "location": "Art. 27"
+        },
+        {
+          "source": "gdpr",
+          "location": "Art. 35; Recital 90"
         }
       ],
       "questions": [
         {
           "id": "a03-1",
-          "statement": "Every AI tool used at a university is high-risk solely because its user is a university.",
+          "statement": "Every AI tool used by a university is classified as high-risk.",
           "answer": false,
-          "explanation": "The specific intended purpose and Article 6 classification criteria matter.",
+          "explanation": "The intended use and legal criteria determine classification. A chatbot drafting ordinary emails is not automatically high-risk just because a university uses it.",
           "references": [
             {
               "source": "ai",
@@ -2681,9 +2696,9 @@
         },
         {
           "id": "a03-2",
-          "statement": "An Annex III admissions system can be high-risk even though its vendor is not a university.",
+          "statement": "AI software made by a commercial vendor can be high-risk when it is intended to determine university admission.",
           "answer": true,
-          "explanation": "The intended admissions use, not the vendor’s institutional identity, drives classification.",
+          "explanation": "Annex III includes specified admissions uses. The vendor does not need to be an educational institution.",
           "references": [
             {
               "source": "ai",
@@ -2693,9 +2708,9 @@
         },
         {
           "id": "a03-3",
-          "statement": "The general Annex III high-risk application date is 2 December 2027 under the July 2026 amendments.",
+          "statement": "Under the July 2026 amendment, the main high-risk rules for Annex III AI systems generally start on 2 December 2027.",
           "answer": true,
-          "explanation": "The amendment extends this deadline; other duties may already apply.",
+          "explanation": "The amendment changed the high-risk timetable. Other AI Act provisions may already apply.",
           "references": [
             {
               "source": "omnibus",
@@ -2709,9 +2724,9 @@
         },
         {
           "id": "a03-4",
-          "statement": "Article 6(3) can exempt certain Annex III systems only if its conditions are met.",
+          "statement": "An AI system listed in Annex III can be treated as not high-risk only if the conditions for the Article 6(3) exception are met.",
           "answer": true,
-          "explanation": "The exception is conditional and profiling excludes its use.",
+          "explanation": "Check whether the system poses a significant risk and satisfies a listed condition. Profiling individuals prevents use of the exception.",
           "references": [
             {
               "source": "ai",
@@ -2721,21 +2736,25 @@
         },
         {
           "id": "a03-5",
-          "statement": "An AI Act fundamental rights impact assessment automatically replaces a required GDPR DPIA.",
+          "statement": "A fundamental rights impact assessment under the AI Act automatically replaces a required GDPR data protection impact assessment.",
           "answer": false,
-          "explanation": "The assessments have distinct legal bases and can complement one another.",
+          "explanation": "A FRIA considers fundamental rights risks under the AI Act. A DPIA considers risks arising from personal-data processing under GDPR. Both may be needed.",
           "references": [
             {
               "source": "ai",
-              "location": "Art. 27"
+              "location": "Art. 27(4)"
+            },
+            {
+              "source": "gdpr",
+              "location": "Art. 35"
             }
           ]
         },
         {
           "id": "a03-6",
-          "statement": "The delayed high-risk application date does not suspend GDPR requirements for AI processing.",
+          "statement": "Universities must continue complying with GDPR when using personal data in AI systems, even before the main high-risk AI rules start.",
           "answer": true,
-          "explanation": "The AI Act does not displace applicable data protection law.",
+          "explanation": "The delayed high-risk timetable does not postpone GDPR.",
           "references": [
             {
               "source": "ai",
@@ -2745,9 +2764,9 @@
         },
         {
           "id": "a03-7",
-          "statement": "A system that profiles natural persons cannot use the Article 6(3) exception for Annex III systems.",
+          "statement": "An Annex III AI system that profiles individuals cannot use the Article 6(3) exception to avoid high-risk classification.",
           "answer": true,
-          "explanation": "Article 6(3) expressly treats such profiling systems as high-risk.",
+          "explanation": "Article 6(3) specifically states that Annex III systems performing profiling of natural persons are high-risk.",
           "references": [
             {
               "source": "ai",
@@ -2757,9 +2776,9 @@
         },
         {
           "id": "a03-8",
-          "statement": "An application date for Annex III systems establishes the same application date for all prohibited practices.",
+          "statement": "The AI Act's prohibited practices only become applicable when the Annex III high-risk rules start.",
           "answer": false,
-          "explanation": "The AI Act has distinct dates for its different provisions.",
+          "explanation": "The prohibitions began in February 2025. The main Annex III high-risk requirements have a later application date.",
           "references": [
             {
               "source": "omnibus",
