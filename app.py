@@ -164,8 +164,35 @@ if not st.session_state.get('authenticated'):
     st.stop()
 if 'progress' not in st.session_state:
     try: st.session_state.progress=load()
-    except Exception:
-        st.error('Could not load saved progress. Check storage configuration before continuing.'); st.stop()
+    except Exception as exc:
+        # Only display fixed diagnostic labels, never raw connection errors,
+        # credentials, hostnames, or connection strings.
+        message=str(exc).lower()
+        sqlstate=getattr(exc,'sqlstate',None)
+        if isinstance(exc, ImportError):
+            detail='Database driver is missing.'
+        elif 'tenant or user not found' in message:
+            detail='Pooler could not find the project or database user. Check the original Session pooler URI.'
+        elif sqlstate=='28P01' or 'password authentication failed' in message or 'wrong password' in message:
+            detail='Database password authentication failed.'
+        elif 'invalid percent-encoded' in message or 'invalid connection' in message or 'missing "=" after' in message or 'invalid uri' in message or 'invalid integer value' in message:
+            detail='Connection string format is invalid.'
+        elif 'could not translate host name' in message or 'name or service not known' in message or 'name resolution' in message:
+            detail='Database hostname could not be resolved.'
+        elif 'certificate' in message or 'ssl' in message or 'tls' in message:
+            detail='Encrypted database connection failed.'
+        elif 'timeout' in message or 'timed out' in message or 'network is unreachable' in message or 'connection refused' in message:
+            detail='Database server could not be reached.'
+        elif sqlstate=='42501' or 'permission denied' in message:
+            detail='Database user does not have the required table permissions.'
+        elif isinstance(exc, ValueError):
+            detail='Saved progress or database configuration has an invalid format.'
+        elif sqlstate and sqlstate.startswith('28'):
+            detail='Database authentication failed.'
+        else:
+            detail='Database operation failed (cause not classified).'
+        st.error('Could not load saved progress. '+detail)
+        st.stop()
 p=st.session_state.progress
 if 'nav' not in st.session_state: st.session_state.nav='Home'
 if 'lesson' not in st.session_state: st.session_state.lesson=next(iter(LESSONS))
