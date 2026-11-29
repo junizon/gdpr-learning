@@ -1964,7 +1964,7 @@
         "Article 28 requires sufficient processor guarantees and a binding agreement containing the prescribed terms.",
         "**Map the activity, not the organization.** Identify who decides why personal data are processed and the essential aspects of how. A supplier can choose minor technical details while acting as processor. The same supplier may be a separate controller for a different use, such as training its own models for its own purposes.",
         "**Joint controllers.** Two partners may jointly decide why and how a particular activity takes place, even if their responsibilities or access differ. Joining a consortium or receiving the same data does not automatically make them joint controllers. Look separately at recruitment, collection, analysis and later reuse.",
-        "**The legal arrangements differ.** Article 26 calls for a transparent allocation of joint-controller responsibilities, with the essence available to individuals. Article 28 requires a binding processor arrangement with specified terms. Independent-controller disclosures require their own a lawful basis and safeguards; a DPA is not the appropriate instrument just because data are exchanged.",
+        "**The legal arrangements differ.** Article 26 calls for a transparent allocation of joint-controller responsibilities, with the essence available to individuals. Article 28 requires a binding processor arrangement with specified terms. Independent-controller disclosures require their own lawful basis and safeguards; a DPA is not the appropriate instrument just because data are exchanged.",
         "**Look at the real work, not the contract title.** Who decides why the data are used and the essential details of how? Are two partners making those decisions together? Or does one simply follow the other's instructions? A university may be a controller for its own recruitment and a processor for a separate commissioned service. Different parts of a consortium project can have different roles. The agreement must reflect what each partner actually does."
       ],
       "example": "Two universities jointly choose a cohort, research questions and data collection protocol. A hosting provider stores coded records on their instructions, but also wishes to train its own commercial model. Determine the roles for the study, hosting and proposed model training separately.",
@@ -2303,7 +2303,7 @@
         },
         {
           "id": "g05-5",
-          "statement": "An Article 30 processing record is substitutes for each other with a DPIA.",
+          "statement": "An Article 30 processing record can take the place of a DPIA.",
           "answer": false,
           "explanation": "The record and impact assessment have different required content and purposes.",
           "references": [
