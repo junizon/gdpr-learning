@@ -239,12 +239,12 @@ if page=='Home':
     if p['last'] and st.button('Resume last lesson',use_container_width=True): open_lesson(p['last'])
     st.subheader('Your learning path')
     module_style = {
-        'gdpr': ('01', 'Foundation', '#dcecea', '#205c55'),
-        'ai': ('02', 'Foundation', '#e3e8f7', '#3d508e'),
-        'research': ('03', 'Applied study', '#f0e5f5', '#704583'),
-        'education': ('04', 'Applied study', '#f7ebd8', '#805619'),
-        'operations': ('05', 'Applied study', '#e4ebf1', '#425d72'),
-        'ehds': ('06', 'Sector legislation', '#e2eee2', '#376245'),
+        'gdpr': ('01', 'Course', '#dcecea', '#205c55'),
+        'ai': ('02', 'Course', '#e3e8f7', '#3d508e'),
+        'research': ('04', 'Applied study', '#f0e5f5', '#704583'),
+        'education': ('05', 'Applied study', '#f7ebd8', '#805619'),
+        'operations': ('06', 'Applied study', '#e4ebf1', '#425d72'),
+        'ehds': ('03', 'Course', '#e2eee2', '#376245'),
     }
     modules=COURSE['modules']
     for start in range(0,len(modules),2):
@@ -279,8 +279,9 @@ elif page=='Learn':
     for item in l['concepts']: st.markdown('- '+item)
     st.markdown('**University example (fictional)**'); st.write(l['example'])
     st.markdown('**Important nuance**'); st.write(l['nuance'])
-    with st.expander('Dutch terminology'):
-        for k,v in l['terms'].items(): st.markdown(f'**{k}** — {v}')
+    if l.get('terms'):
+        with st.expander('Dutch terminology'):
+            for k,v in l['terms'].items(): st.markdown(f'**{k}** — {v}')
     with st.expander('Articles, recitals and legal sources',expanded=True): refs(l['references'])
     col1,col2=st.columns(2)
     if col1.button('Remove bookmark' if lid in p['bookmarks'] else 'Bookmark',use_container_width=True):
@@ -301,6 +302,16 @@ elif page=='Quiz':
         else:
             lid=st.selectbox('Choose a completed lesson',[l['id'] for l in eligible],format_func=lambda k:LESSONS[k]['title'])
             if st.button('Start quiz',type='primary'): launch(q['id'] for q in LESSONS[lid]['questions'])
+            st.divider()
+            st.subheader('Mixed course practice')
+            available={m['id']:m for m in COURSE['modules'] if any(l['module']==m['id'] for l in eligible)}
+            mid=st.selectbox('Choose a course or applied module',list(available),format_func=lambda k:available[k]['title'],key='mixed_course')
+            pool=[q['id'] for l in eligible if l['module']==mid for q in l['questions']]
+            total_lessons=sum(l['module']==mid for l in LESSONS.values())
+            read_lessons=sum(l['module']==mid for l in eligible)
+            n=min(20,len(pool))
+            st.caption(f'{read_lessons} of {total_lessons} lessons read. Practice uses only questions from lessons you have read.')
+            if st.button(f'Start mixed practice ({n} questions)',key='course_practice',use_container_width=True): launch(random.sample(pool,n))
     elif quiz['idx']>=len(quiz['ids']):
         st.header('Quiz complete'); st.metric('Score',f"{quiz['score']} / {len(quiz['ids'])}")
         if quiz['missed']:
