@@ -142,7 +142,7 @@
     {
       "id": "ehds",
       "title": "European Health Data Space (EHDS)",
-      "description": "Health data access and reuse, research permits, safeguards and Dutch implementation."
+      "description": "Full learning pathway covering patient rights, EHR systems, data access, research permits, safeguards and Dutch implementation."
     }
   ],
   "lessons": [
@@ -7625,6 +7625,716 @@
             {
               "source": "gdpr",
               "location": "Art. 82"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h06",
+      "module": "ehds",
+      "title": "Patient access to electronic health records",
+      "level": "Professional study",
+      "objective": "Understand primary-use rights and how patients access their data.",
+      "concepts": [
+        "Primary use means using electronic health data for healthcare. EHDS gives individuals additional rights to access priority categories of their own electronic health data through health data access services, subject to the applicable rules and timing.",
+        "People or their representatives can download an electronic copy of at least the priority categories free of charge. Access services must support the rights established by the regulation. Applicable limitations and national arrangements still matter.",
+        "The priority categories include patient summaries, electronic prescriptions and dispensations, imaging and reports, test results and related reports, and discharge reports. The first three categories follow in 2029 and the other three in 2031 under the staged rules."
+      ],
+      "example": "A patient wants to take an electronic prescription and a patient summary to a doctor in another EU country. Identify the primary-use rights and applicable dates.",
+      "nuance": "The right concerns electronic health data and does not imply that every paper record is immediately available through an EHDS portal.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ehds",
+          "location": "Art. 3–4, 14, 105"
+        }
+      ],
+      "questions": [
+        {
+          "id": "h06-1",
+          "statement": "A patient accessing their own record for treatment is concerned with primary use.",
+          "answer": true,
+          "explanation": "Primary use relates to healthcare.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 2–3"
+            }
+          ]
+        },
+        {
+          "id": "h06-2",
+          "statement": "All priority health data categories must be available under the new rights from March 2027.",
+          "answer": false,
+          "explanation": "Article 105 establishes staged application in 2029 and 2031.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 14, 105"
+            }
+          ]
+        },
+        {
+          "id": "h06-3",
+          "statement": "EHDS includes a right to download a copy of at least priority categories free of charge.",
+          "answer": true,
+          "explanation": "Article 3(2) provides this right.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 3(2)"
+            }
+          ]
+        },
+        {
+          "id": "h06-4",
+          "statement": "A patient accessing their own electronic record must obtain a secondary-use research permit.",
+          "answer": false,
+          "explanation": "Patient access is a primary-use right, not the research permit route.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 3, 68"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h07",
+      "module": "ehds",
+      "title": "Control over primary-use health data",
+      "level": "Professional study",
+      "objective": "Distinguish correction, sharing, restriction and opt-out rights.",
+      "concepts": [
+        "EHDS adds ways for people to manage electronic health information. Depending on the applicable provision, people can add information, request correction, share records, restrict access and obtain information about who accessed their records.",
+        "An individual's addition to a record must be distinguishable from information entered by a health professional. A request to correct an error is different from editing a professional's medical entry directly.",
+        "Article 10 allows member states to provide for a primary-use opt-out under its conditions. This is different from the secondary-use opt-out in Article 71. Emergency access and other legal limitations need specific assessment."
+      ],
+      "example": "A patient sees an incorrect entry and wants to restrict a provider's access to another entry. Examine the relevant rights separately rather than treating them as one deletion request.",
+      "nuance": "National implementation choices and staged application determine how these rights operate in practice.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ehds",
+          "location": "Art. 5–10"
+        }
+      ],
+      "questions": [
+        {
+          "id": "h07-1",
+          "statement": "EHDS allows people to request corrections to electronic health data.",
+          "answer": true,
+          "explanation": "The primary-use provisions include rectification.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 6"
+            }
+          ]
+        },
+        {
+          "id": "h07-2",
+          "statement": "Adding patient-supplied information means it can always be presented as if a doctor entered it.",
+          "answer": false,
+          "explanation": "Article 5 distinguishes information added by individuals.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 5"
+            }
+          ]
+        },
+        {
+          "id": "h07-3",
+          "statement": "Restrictions on access and information about access are distinct rights.",
+          "answer": true,
+          "explanation": "Articles 8 and 9 deal with different controls.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 8–9"
+            }
+          ]
+        },
+        {
+          "id": "h07-4",
+          "statement": "Every member state must offer exactly the same primary-use opt-out as the secondary-use opt-out.",
+          "answer": false,
+          "explanation": "Article 10 leaves a primary-use opt-out choice to member states under its conditions.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 10, 71"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h08",
+      "module": "ehds",
+      "title": "Interoperability and MyHealth@EU",
+      "level": "Professional study",
+      "objective": "Understand cross-border healthcare data exchange and common formats.",
+      "concepts": [
+        "Interoperability means that different systems can exchange information and make meaningful use of it. A common format makes it easier for a doctor in another country to understand a patient's records.",
+        "Article 15 establishes a European electronic health record exchange format. MyHealth@EU is the cross-border infrastructure supporting primary use, including exchange of relevant records for care.",
+        "MyHealth@EU is not the same as HealthData@EU, which supports secondary use. The infrastructures have distinct purposes and access rules. Priority data categories and implementation dates are phased."
+      ],
+      "example": "A Dutch resident receives care in Spain. A doctor needs a patient summary, while a researcher wants population-level statistics. Identify which infrastructure relates to each activity.",
+      "nuance": "Technical interoperability does not authorize unlimited access; the purpose, rights and applicable access conditions still matter.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ehds",
+          "location": "Art. 14–15, 23, 105"
+        }
+      ],
+      "questions": [
+        {
+          "id": "h08-1",
+          "statement": "MyHealth@EU supports cross-border healthcare data exchange.",
+          "answer": true,
+          "explanation": "Article 23 concerns the primary-use infrastructure.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 23"
+            }
+          ]
+        },
+        {
+          "id": "h08-2",
+          "statement": "HealthData@EU and MyHealth@EU have the same purpose.",
+          "answer": false,
+          "explanation": "They support secondary and primary use respectively.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 23, 75"
+            }
+          ]
+        },
+        {
+          "id": "h08-3",
+          "statement": "A European exchange format supports interoperability.",
+          "answer": true,
+          "explanation": "Article 15 establishes that format.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 15"
+            }
+          ]
+        },
+        {
+          "id": "h08-4",
+          "statement": "Interoperability gives every researcher unrestricted access to individual patient records.",
+          "answer": false,
+          "explanation": "Secondary use has separate purposes and access requirements.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 53, 67–69"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h09",
+      "module": "ehds",
+      "title": "Electronic health record systems",
+      "level": "Professional study",
+      "objective": "Understand what EHDS requires from EHR systems.",
+      "concepts": [
+        "An electronic health record (EHR) system is used to handle electronic health records. EHDS Chapter III introduces requirements for EHR systems, including interoperability and logging components within its scope.",
+        "Common technical requirements support the exchange of records and accountability for access. Manufacturers and other relevant economic operators have obligations under the applicable rules.",
+        "A health organization procuring software should identify whether it falls within the EHR system rules, which requirements apply and what evidence the supplier provides. Requirements become applicable in stages."
+      ],
+      "example": "A university hospital buys a new EHR system. Check applicable interoperability and logging requirements alongside GDPR security and processor arrangements.",
+      "nuance": "This is an introduction to EHR product obligations, not a technical conformity assessment manual.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ehds",
+          "location": "Chapter III; Art. 1, 105"
+        }
+      ],
+      "questions": [
+        {
+          "id": "h09-1",
+          "statement": "EHDS regulates only data access and never health record software.",
+          "answer": false,
+          "explanation": "Chapter III addresses EHR systems.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Chapter III; Art. 1"
+            }
+          ]
+        },
+        {
+          "id": "h09-2",
+          "statement": "Interoperability and logging are part of the EHR framework.",
+          "answer": true,
+          "explanation": "These are central components of the harmonized requirements.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Chapter III"
+            }
+          ]
+        },
+        {
+          "id": "h09-3",
+          "statement": "A health organization should distinguish EHR requirements from its GDPR duties.",
+          "answer": true,
+          "explanation": "EHDS does not replace GDPR.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 1; Chapter III"
+            }
+          ]
+        },
+        {
+          "id": "h09-4",
+          "statement": "Every requirement became applicable on the day EHDS entered into force.",
+          "answer": false,
+          "explanation": "Article 105 provides a staged application timetable.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 105"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h10",
+      "module": "ehds",
+      "title": "Health data holder responsibilities",
+      "level": "Professional study",
+      "objective": "Understand when an organization must make data available.",
+      "concepts": [
+        "A health data holder is defined in Article 2. Check the actual role and categories of data, including the conditions and exclusions in Articles 50 and 51. A university can qualify for some datasets but not automatically for all of them.",
+        "Article 60 requires holders to make relevant data available to the access body when requested under the applicable permit or approved request. This is not a duty to publish identifiable records openly.",
+        "Holders must provide dataset descriptions for the catalogue and support verification where a data quality and utility label accompanies the dataset. Accurate descriptions help researchers decide whether a dataset meets their needs."
+      ],
+      "example": "A university maintains a health research cohort and a separate administrative employee database. Map the data, roles and categories before deciding which may fall within the holder obligations.",
+      "nuance": "Check the dates for the relevant categories, including research cohorts that are covered in the later phase.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ehds",
+          "location": "Art. 2(2)(t), 50–51, 60, 77–78; Recital 58"
+        }
+      ],
+      "questions": [
+        {
+          "id": "h10-1",
+          "statement": "Being a university automatically makes every dataset subject to EHDS holder duties.",
+          "answer": false,
+          "explanation": "The definition, scope and data categories matter.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 2(2)(t), 50–51"
+            }
+          ]
+        },
+        {
+          "id": "h10-2",
+          "statement": "A holder can be required to supply relevant data to the HDAB under an approved access route.",
+          "answer": true,
+          "explanation": "Article 60 sets out that duty.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 60(1)"
+            }
+          ]
+        },
+        {
+          "id": "h10-3",
+          "statement": "Dataset descriptions are relevant to holder responsibilities.",
+          "answer": true,
+          "explanation": "Article 60 refers to the catalogue under Article 77.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 60(3), 77"
+            }
+          ]
+        },
+        {
+          "id": "h10-4",
+          "statement": "Making data available under a permit means publishing the identifiable dataset on the open internet.",
+          "answer": false,
+          "explanation": "The framework provides controlled access with safeguards.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 60, 68, 73"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h11",
+      "module": "ehds",
+      "title": "Discovering datasets and assessing data quality",
+      "level": "Professional study",
+      "objective": "Use catalogues and quality information before requesting records.",
+      "concepts": [
+        "A dataset catalogue describes what data exist. It helps applicants find relevant data without first gaining access to individual-level records.",
+        "A data quality and utility label provides structured information about features of a dataset under Article 78. A useful description can help researchers judge completeness, reliability and suitability.",
+        "A catalogue entry does not guarantee that data fit a research question or that access will be approved. Check definitions, missingness, coverage and how the variables were collected."
+      ],
+      "example": "A researcher finds a dataset of diabetes records but needs repeated observations over five years. Check whether its coverage and documentation support the proposed analysis before applying.",
+      "nuance": "A quality label is information for assessing suitability, not proof that the data will produce valid results for every study.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ehds",
+          "location": "Art. 77–78; Recital 58"
+        }
+      ],
+      "questions": [
+        {
+          "id": "h11-1",
+          "statement": "A catalogue can help researchers discover available datasets before receiving access.",
+          "answer": true,
+          "explanation": "Article 77 provides for dataset catalogues.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 77"
+            }
+          ]
+        },
+        {
+          "id": "h11-2",
+          "statement": "Finding a dataset in the catalogue automatically grants access to the records.",
+          "answer": false,
+          "explanation": "An applicable permit or approved request is still required.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 67–69, 77"
+            }
+          ]
+        },
+        {
+          "id": "h11-3",
+          "statement": "EHDS provides for data quality and utility labels.",
+          "answer": true,
+          "explanation": "Article 78 addresses these labels.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 78"
+            }
+          ]
+        },
+        {
+          "id": "h11-4",
+          "statement": "A quality label guarantees a dataset is suitable for every scientific question.",
+          "answer": false,
+          "explanation": "Researchers still need to assess suitability for their specific purpose.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 53, 66, 78"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h12",
+      "module": "ehds",
+      "title": "Writing an EHDS access application",
+      "level": "Professional study",
+      "objective": "Prepare a specific and proportionate research request.",
+      "concepts": [
+        "An access application explains the applicant, the intended purpose, the requested data and the planned processing. Article 67 also requires information on how the processing would comply with the relevant GDPR lawful-basis requirements.",
+        "Justify why the requested data are needed and why anonymous data would not be sufficient if requesting pseudonymized records. Describe the relevant users, safeguards and requested duration as required.",
+        "The HDAB evaluates the request under Article 68. Article 70 provides for common templates. The applicant should not assume that a permit will be issued simply because the project is described as research."
+      ],
+      "example": "A research team wants individual longitudinal imaging records. Explain the scientific question, which variables and dates are necessary, why aggregate statistics cannot answer it and how access will be controlled.",
+      "nuance": "Check the actual application templates and national process when the permit route becomes applicable.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ehds",
+          "location": "Art. 53, 66–68, 70"
+        }
+      ],
+      "questions": [
+        {
+          "id": "h12-1",
+          "statement": "An application should describe the purpose and the data requested.",
+          "answer": true,
+          "explanation": "Article 67 sets application information requirements.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 67"
+            }
+          ]
+        },
+        {
+          "id": "h12-2",
+          "statement": "A researcher can omit the lawful-basis reasoning because the HDAB will decide everything.",
+          "answer": false,
+          "explanation": "Article 67 requires relevant information on compliance with Article 6(1) GDPR.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 67"
+            }
+          ]
+        },
+        {
+          "id": "h12-3",
+          "statement": "A need for pseudonymized rather than anonymous data should be justified.",
+          "answer": true,
+          "explanation": "Article 66 requires this justification.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 66(3)"
+            }
+          ]
+        },
+        {
+          "id": "h12-4",
+          "statement": "A research label by itself guarantees a permit.",
+          "answer": false,
+          "explanation": "Article 68 sets criteria for issuing permits.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 68"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h13",
+      "module": "ehds",
+      "title": "After approval: permit limits and user duties",
+      "level": "Professional study",
+      "objective": "Follow the permitted purpose, access conditions and publication obligations.",
+      "concepts": [
+        "A data permit specifies the permitted processing, access conditions and duration. The health data user must act within it. A new research purpose or changed access need may require further approval.",
+        "Article 61 prohibits attempts to re-identify individuals and restricts making the data available to others. Users must fulfill relevant obligations relating to publication of results and acknowledgment of the EHDS source.",
+        "A significant finding about an individual's health may trigger the reporting route in Article 61(5). Do not try to identify or contact the individual yourself simply because a finding appears clinically relevant."
+      ],
+      "example": "A team completes one permitted study and wants another lab to reuse the dataset for a new question. Check the permit and application route rather than forwarding the data.",
+      "nuance": "Output release and publication duties must be planned alongside the secure environment's checks.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ehds",
+          "location": "Art. 61, 68–69, 73"
+        }
+      ],
+      "questions": [
+        {
+          "id": "h13-1",
+          "statement": "A user can share the underlying records with any collaborator after obtaining a permit.",
+          "answer": false,
+          "explanation": "Access is limited by the permit and Article 61 duties.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 61, 68"
+            }
+          ]
+        },
+        {
+          "id": "h13-2",
+          "statement": "Users have duties concerning publication and acknowledgment of data sources.",
+          "answer": true,
+          "explanation": "Article 61 addresses these duties.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 61(4)"
+            }
+          ]
+        },
+        {
+          "id": "h13-3",
+          "statement": "A significant health finding may need to be reported through the designated route.",
+          "answer": true,
+          "explanation": "Article 61(5) provides for this.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 61(5)"
+            }
+          ]
+        },
+        {
+          "id": "h13-4",
+          "statement": "A finding about an individual gives a researcher permission to try to identify them.",
+          "answer": false,
+          "explanation": "Article 61(3) prohibits re-identification attempts.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 61(3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h14",
+      "module": "ehds",
+      "title": "Trade secrets, intellectual property and access fees",
+      "level": "Professional study",
+      "objective": "Distinguish protected interests from automatic denial or unrestricted access.",
+      "concepts": [
+        "Health research data may contain intellectual property, trade secrets or material subject to regulatory data protection. Article 52 establishes rules for protecting these interests when data are made available for secondary use.",
+        "The HDAB can impose legal, organizational or technical safeguards, including conditions in a permit or relevant contractual arrangements. Where serious risks cannot be satisfactorily addressed, the applicable legal conditions for refusal need to be considered.",
+        "Article 62 permits fees for making data available under its conditions. Researchers should plan for possible access-related costs rather than assuming every use will be free."
+      ],
+      "example": "A pharmaceutical research dataset includes confidential technical information. Explore whether restricted outputs or other safeguards could protect it while allowing a permitted scientific use.",
+      "nuance": "Neither the existence of intellectual property nor a willingness to pay automatically decides the access application.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ehds",
+          "location": "Art. 52, 62; Recital 60"
+        }
+      ],
+      "questions": [
+        {
+          "id": "h14-1",
+          "statement": "Trade secrets automatically make every dataset outside EHDS.",
+          "answer": false,
+          "explanation": "Article 52 provides a protection framework rather than an automatic blanket exclusion.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 52; Recital 60"
+            }
+          ]
+        },
+        {
+          "id": "h14-2",
+          "statement": "A permit can include safeguards for trade secrets.",
+          "answer": true,
+          "explanation": "Article 52 allows appropriate access conditions.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 52"
+            }
+          ]
+        },
+        {
+          "id": "h14-3",
+          "statement": "Fees can apply under the secondary-use framework.",
+          "answer": true,
+          "explanation": "Article 62 sets rules for fees.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 62"
+            }
+          ]
+        },
+        {
+          "id": "h14-4",
+          "statement": "Paying an access fee gives the user permission to pursue any purpose.",
+          "answer": false,
+          "explanation": "The permitted-purpose rules and access conditions still apply.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 53–54, 68"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h15",
+      "module": "ehds",
+      "title": "HealthData@EU, governance and the GDPR connection",
+      "level": "Professional study",
+      "objective": "Understand cross-border secondary use and prepare for Dutch implementation.",
+      "concepts": [
+        "HealthData@EU connects authorized participants to support secondary use across countries. It does not remove access-body decisions, permit limits or security safeguards. Article 75 establishes the infrastructure.",
+        "Health data access bodies have defined tasks, including evaluating applications and arranging controlled access. The EHDS also has EU-level governance arrangements. GDPR supervisory authorities remain relevant to the personal-data issues within their remit.",
+        "For Dutch research, identify whether the institution is a holder, user or both. Follow the national implementation process, check applicable dates and plan how the project will address GDPR and EHDS together. Third-country participation under Article 75(5) follows in 2035."
+      ],
+      "example": "A consortium wants to compare health data from several EU countries. Map each access route, responsible actor, data need and secure analysis environment, then check national and EU arrangements.",
+      "nuance": "Existing routes for health research remain relevant before the applicable EHDS rules take effect. Recheck national law and implementation guidance before relying on a new procedure.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ehds",
+          "location": "Art. 55, 57, 67, 74–75, 105"
+        }
+      ],
+      "questions": [
+        {
+          "id": "h15-1",
+          "statement": "HealthData@EU supports cross-border secondary use.",
+          "answer": true,
+          "explanation": "Article 75 establishes this infrastructure.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 75"
+            }
+          ]
+        },
+        {
+          "id": "h15-2",
+          "statement": "A cross-border EHDS request removes all GDPR obligations.",
+          "answer": false,
+          "explanation": "EHDS and GDPR operate together.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 1, 74"
+            }
+          ]
+        },
+        {
+          "id": "h15-3",
+          "statement": "The HDAB has specified legal tasks in handling access.",
+          "answer": true,
+          "explanation": "Article 57 sets out its tasks.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 57"
+            }
+          ]
+        },
+        {
+          "id": "h15-4",
+          "statement": "Third-country participation under Article 75(5) starts in March 2029.",
+          "answer": false,
+          "explanation": "Article 105 sets 26 March 2035 for this provision.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 75(5), 105"
             }
           ]
         }
