@@ -116,6 +116,11 @@
       "title": "EDPB Opinion 28/2024 — Personal data and AI models",
       "url": "https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-282024-on-certain-data-protection-aspects-related-to_en",
       "type": "Regulatory opinion"
+    },
+    "ap_edu": {
+      "title": "Dutch Data Protection Authority — Education and GDPR",
+      "url": "https://autoriteitpersoonsgegevens.nl/themas/onderwijs",
+      "type": "Dutch supervisory authority guidance"
     }
   },
   "modules": [
@@ -142,7 +147,7 @@
     {
       "id": "education",
       "title": "Education",
-      "description": "Teaching, learning, assessment and student rights."
+      "description": "Practical student privacy, examinations, accommodations, learning analytics, AI and educational software cases."
     },
     {
       "id": "operations",
@@ -9385,6 +9390,914 @@
           "statement": "A coordinator must personally accept all remaining institutional privacy risks.",
           "answer": false,
           "explanation": "The controller remains accountable; internal responsibilities must be respected.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 24, 38–39"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e04",
+      "module": "education",
+      "title": "Student administration and access permissions",
+      "level": "Applied professional study",
+      "objective": "Identify necessary student records and who should see them.",
+      "concepts": [
+        "Enrollment, tuition, academic progress and alumni communications serve different purposes. Identify the legal basis and required information for each.",
+        "Give staff access according to their actual responsibilities. An administrator may need enrollment status but not counseling notes.",
+        "Review access when staff change roles or leave. Explain processing to students and keep records only as long as needed."
+      ],
+      "example": "A new administrator asks for access to all faculty student files because it would be convenient. Compare this with permissions limited to their assigned program.",
+      "nuance": "A university's educational mission is not unlimited authority to collect or share data.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5, 6, 25, 32; Recitals 39, 78"
+        },
+        {
+          "source": "whw",
+          "location": "Art. 1.3"
+        },
+        {
+          "source": "ap_edu",
+          "location": "Use of personal data in education"
+        }
+      ],
+      "questions": [
+        {
+          "id": "e04-1",
+          "statement": "Enrollment and alumni marketing can have different lawful bases.",
+          "answer": true,
+          "explanation": "Each purpose needs its own assessment.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 6"
+            }
+          ]
+        },
+        {
+          "id": "e04-2",
+          "statement": "Every administrator needs access to counseling notes.",
+          "answer": false,
+          "explanation": "Access must be necessary for the task.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c), 25(2)"
+            }
+          ]
+        },
+        {
+          "id": "e04-3",
+          "statement": "A staff role change can justify reviewing access rights.",
+          "answer": true,
+          "explanation": "Permissions should reflect current duties.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 25, 32"
+            }
+          ]
+        },
+        {
+          "id": "e04-4",
+          "statement": "A statutory educational task automatically authorizes unrelated marketing.",
+          "answer": false,
+          "explanation": "The new purpose needs its own legal assessment.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(b), 6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e05",
+      "module": "education",
+      "title": "Examination boards and evidence sharing",
+      "level": "Applied professional study",
+      "objective": "Determine what evidence the board needs for its assigned decision.",
+      "concepts": [
+        "Examination boards have legal responsibilities relating to examinations and degrees. Start with the actual decision and relevant evidence.",
+        "Separate evidence of performance or misconduct from unrelated personal circumstances. If sensitive data are necessary, check Article 9 conditions as well.",
+        "Use an appropriate secure route and restrict recipients. The board decides the academic matter; privacy specialists advise on processing questions."
+      ],
+      "example": "A teacher forwards an entire counseling file as evidence in a suspected cheating case. Ask what information the board actually needs.",
+      "nuance": "The existence of a statutory role does not create unlimited access.",
+      "terms": {},
+      "references": [
+        {
+          "source": "whw",
+          "location": "Art. 7.12–7.12b"
+        },
+        {
+          "source": "gdpr",
+          "location": "Art. 5, 6, 9; Recital 39"
+        }
+      ],
+      "questions": [
+        {
+          "id": "e05-1",
+          "statement": "A board's legal role is relevant to assessing necessary access.",
+          "answer": true,
+          "explanation": "Connect the task to the information needed.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 6(1)(c), (e), 6(3)"
+            }
+          ]
+        },
+        {
+          "id": "e05-2",
+          "statement": "All sensitive student information must be sent to the board whenever misconduct is suspected.",
+          "answer": false,
+          "explanation": "Only necessary information may be shared and Article 9 may apply.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c), 9"
+            }
+          ]
+        },
+        {
+          "id": "e05-3",
+          "statement": "A summary of relevant evidence may be preferable to an entire file.",
+          "answer": true,
+          "explanation": "Consider less intrusive means.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c)"
+            }
+          ]
+        },
+        {
+          "id": "e05-4",
+          "statement": "The board's academic decision replaces GDPR compliance.",
+          "answer": false,
+          "explanation": "The obligations remain distinct.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5–6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e06",
+      "module": "education",
+      "title": "Examination scripts, grades and retention",
+      "level": "Applied professional study",
+      "objective": "Distinguish official decisions from working files and temporary recordings.",
+      "concepts": [
+        "Exam scripts, grades, examiner notes and surveillance footage need not have identical retention periods. Determine what each is used for and which rules apply.",
+        "A student may request access to personal data in an exam script or assessment comments. Protect other people's rights while providing meaningful access.",
+        "Use the applicable institutional schedule and consider appeals or legal retention needs. Document when temporary copies can be removed."
+      ],
+      "example": "An exam board must preserve a decision, but the platform also holds recordings and multiple working copies. Check necessity for each.",
+      "nuance": "Do not invent a universal exam retention period from GDPR.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5(1)(d)–(e), 15–17; Recitals 39, 63, 65"
+        },
+        {
+          "source": "whw",
+          "location": "Art. 7.12–7.12b"
+        }
+      ],
+      "questions": [
+        {
+          "id": "e06-1",
+          "statement": "GDPR gives every examination record the same retention period.",
+          "answer": false,
+          "explanation": "Retention depends on purpose and applicable obligations.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(e)"
+            }
+          ]
+        },
+        {
+          "id": "e06-2",
+          "statement": "Exam answers and examiner comments may contain a student's personal data.",
+          "answer": true,
+          "explanation": "They may relate to an identifiable student.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(1), 15"
+            }
+          ]
+        },
+        {
+          "id": "e06-3",
+          "statement": "A duty to keep a final grade does not automatically justify keeping all video footage.",
+          "answer": true,
+          "explanation": "Different records serve different purposes.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c), (e)"
+            }
+          ]
+        },
+        {
+          "id": "e06-4",
+          "statement": "An access request always requires immediate deletion of the records.",
+          "answer": false,
+          "explanation": "Access and erasure are distinct rights.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 15, 17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e07",
+      "module": "education",
+      "title": "Student accommodations and health information",
+      "level": "Applied professional study",
+      "objective": "Share necessary adjustments without unnecessary medical disclosure.",
+      "concepts": [
+        "A diagnosis or disability record can reveal health data. Establish a lawful basis and Article 9 condition before processing it.",
+        "An examiner often needs to know the approved adjustment, such as extra time, rather than the diagnosis itself. Restrict access to medical evidence.",
+        "Check who assesses accommodation requests and who implements the decision. Avoid including diagnoses in general timetables, emails or spreadsheets."
+      ],
+      "example": "A student is granted extra exam time. The scheduler needs the adjustment; a designated specialist may need the medical evidence.",
+      "nuance": "Do not assume that telling someone only the accommodation makes all health information anonymous.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5, 6, 9, 25; Recital 51"
+        },
+        {
+          "source": "uavg",
+          "location": "Art. 30; applicable health-data exceptions"
+        }
+      ],
+      "questions": [
+        {
+          "id": "e07-1",
+          "statement": "A disability diagnosis can be special-category data.",
+          "answer": true,
+          "explanation": "It can reveal health information.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 9(1)"
+            }
+          ]
+        },
+        {
+          "id": "e07-2",
+          "statement": "Every lecturer needs the diagnosis supporting extra time.",
+          "answer": false,
+          "explanation": "The adjustment may be sufficient for the task.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c), 25"
+            }
+          ]
+        },
+        {
+          "id": "e07-3",
+          "statement": "Access to medical evidence should be limited to people with a justified need.",
+          "answer": true,
+          "explanation": "Necessity and security apply.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c), 32"
+            }
+          ]
+        },
+        {
+          "id": "e07-4",
+          "statement": "An Article 6 basis alone is enough for all health-data processing.",
+          "answer": false,
+          "explanation": "An applicable Article 9 exception is also needed.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 6, 9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e08",
+      "module": "education",
+      "title": "Student counseling and confidential information",
+      "level": "Applied professional study",
+      "objective": "Distinguish support needs, confidentiality and disclosure.",
+      "concepts": [
+        "A student may disclose family, financial or health problems when seeking advice. Record only what is needed for the support purpose and explain who can see it.",
+        "Do not automatically share full notes with lecturers or other services. Identify the recipient's need, the basis for disclosure and any applicable confidentiality duties.",
+        "In an urgent situation, escalate through the designated support or emergency route. Vital interests may be relevant under specific conditions; they are not a routine basis for sharing counseling records."
+      ],
+      "example": "A lecturer asks a study advisor for detailed information about a student's mental health. Consider whether a limited message about approved support is enough.",
+      "nuance": "Confidentiality rules and GDPR are related but not identical. Seek specialist advice for exceptional disclosures.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5–6, 9, 13, 32; Recitals 39, 46, 75"
+        }
+      ],
+      "questions": [
+        {
+          "id": "e08-1",
+          "statement": "A counseling note may contain special-category data.",
+          "answer": true,
+          "explanation": "Information revealing health is covered by Article 9.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 9"
+            }
+          ]
+        },
+        {
+          "id": "e08-2",
+          "statement": "A request from a colleague is itself a lawful basis for disclosure.",
+          "answer": false,
+          "explanation": "Establish an applicable basis and necessity.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5–6"
+            }
+          ]
+        },
+        {
+          "id": "e08-3",
+          "statement": "A limited support-related message may reduce privacy risk.",
+          "answer": true,
+          "explanation": "Share only what the recipient needs.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c)"
+            }
+          ]
+        },
+        {
+          "id": "e08-4",
+          "statement": "Vital interests is a routine basis for all counseling data sharing.",
+          "answer": false,
+          "explanation": "It concerns protection of vital interests in qualifying circumstances.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 6(1)(d); Recital 46"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e09",
+      "module": "education",
+      "title": "Learning analytics and student profiling",
+      "level": "Applied professional study",
+      "objective": "Evaluate predictions and interventions separately.",
+      "concepts": [
+        "Learning platforms collect activity data for different purposes. Reusing these data to predict student performance is a separate processing question.",
+        "A prediction may be wrong even if the original logs are accurate. Consider the consequences for students, whether the prediction can be challenged and how teachers use it.",
+        "Assess alternatives and likely high risk. If AI is used, examine its intended purpose and the AI Act classification separately."
+      ],
+      "example": "A dashboard predicts dropout risk using login frequency. Some students study offline. Consider whether a voluntary support service could meet the goal more fairly.",
+      "nuance": "A supportive intervention and an automatic decision excluding a student are different uses.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 4(4), 5, 6, 22, 35; Recitals 71, 75, 91"
+        },
+        {
+          "source": "ai_current",
+          "location": "Art. 6; Annex III(3)"
+        }
+      ],
+      "questions": [
+        {
+          "id": "e09-1",
+          "statement": "Accurate log data guarantee accurate predictions about students.",
+          "answer": false,
+          "explanation": "The inference can still be wrong.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(d)"
+            }
+          ]
+        },
+        {
+          "id": "e09-2",
+          "statement": "A new analytics purpose can require a further-use assessment.",
+          "answer": true,
+          "explanation": "The new purpose and lawful basis must be examined.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(b), 6(4)"
+            }
+          ]
+        },
+        {
+          "id": "e09-3",
+          "statement": "Profiling can occur without a final automated decision.",
+          "answer": true,
+          "explanation": "Article 4(4) and Article 22 have distinct conditions.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(4), 22"
+            }
+          ]
+        },
+        {
+          "id": "e09-4",
+          "statement": "A supportive intention removes the need to examine privacy risks.",
+          "answer": false,
+          "explanation": "Necessity and risk still matter.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5, 35"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e10",
+      "module": "education",
+      "title": "Online examinations and remote proctoring",
+      "level": "Applied professional study",
+      "objective": "Assess alternatives, monitoring and the actual decision process.",
+      "concepts": [
+        "Define the exam-integrity problem before selecting a tool. Compare alternative exam formats and less intrusive monitoring.",
+        "A camera or screen recording may capture a student's home, family or disability-related behavior. Assess collection, access, retention, false flags and alternatives.",
+        "A flag should not automatically become a finding of misconduct. Check human review, Article 22 and whether the system falls under the AI Act's listed high-risk use."
+      ],
+      "example": "A tool flags students who look away from the screen. A student with a disability is repeatedly flagged. Examine both the tool and the examiner's review process.",
+      "nuance": "A mandatory consent box does not establish a freely given choice.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5, 6–7, 22, 35; Recitals 43, 71, 91"
+        },
+        {
+          "source": "ai_current",
+          "location": "Art. 6; Annex III(3)(d)"
+        },
+        {
+          "source": "ap_edu",
+          "location": "Online proctoring and education"
+        }
+      ],
+      "questions": [
+        {
+          "id": "e10-1",
+          "statement": "Remote proctoring requires an assessment of necessity and alternatives.",
+          "answer": true,
+          "explanation": "Monitoring must be justified and proportionate.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c), 35(7)"
+            }
+          ]
+        },
+        {
+          "id": "e10-2",
+          "statement": "A mandatory checkbox always creates valid consent.",
+          "answer": false,
+          "explanation": "Refusal must be genuinely possible when relying on consent.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 7; Recital 43"
+            }
+          ]
+        },
+        {
+          "id": "e10-3",
+          "statement": "AI intended to detect prohibited exam behavior is listed in Annex III.",
+          "answer": true,
+          "explanation": "Article 6 classification still needs consideration.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Annex III(3)(d); Art. 6"
+            }
+          ]
+        },
+        {
+          "id": "e10-4",
+          "statement": "An automated flag by itself proves misconduct.",
+          "answer": false,
+          "explanation": "Accuracy, fairness and meaningful decision-making need assessment.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(a), (d), 22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e11",
+      "module": "education",
+      "title": "AI in teaching and course materials",
+      "level": "Applied professional study",
+      "objective": "Distinguish ordinary teaching support from consequential AI use.",
+      "concepts": [
+        "Using AI to brainstorm lecture examples is different from using it to evaluate a student's work. Check whether personal data are involved and whether the tool is approved for the purpose.",
+        "AI-generated course content needs human review for errors and suitability. AI literacy measures should reflect how staff and students use AI and who may be affected.",
+        "Check transparency duties where relevant and explain permitted AI use to students. A local course policy can set expectations but does not replace applicable law."
+      ],
+      "example": "A lecturer uses AI to draft practice questions from public materials, then wants to upload identifiable student essays for feedback. Assess these uses separately.",
+      "nuance": "Do not assume that all teaching AI is high-risk, or that all teaching AI is exempt.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5, 6, 25, 28"
+        },
+        {
+          "source": "ai_current",
+          "location": "Art. 2, 4, 6, 50; Annex III(3)"
+        }
+      ],
+      "questions": [
+        {
+          "id": "e11-1",
+          "statement": "Drafting teaching materials from non-personal public information and grading identifiable students can involve different legal issues.",
+          "answer": true,
+          "explanation": "The purpose and data determine the assessment.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 2, 5"
+            }
+          ]
+        },
+        {
+          "id": "e11-2",
+          "statement": "All AI used in teaching is automatically high-risk.",
+          "answer": false,
+          "explanation": "The actual intended purpose and Article 6 criteria matter.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 6; Annex III(3)"
+            }
+          ]
+        },
+        {
+          "id": "e11-3",
+          "statement": "Staff AI literacy should reflect the intended use.",
+          "answer": true,
+          "explanation": "The amended Article 4 requires contextual measures.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 4"
+            }
+          ]
+        },
+        {
+          "id": "e11-4",
+          "statement": "An internal course policy automatically authorizes every external AI upload.",
+          "answer": false,
+          "explanation": "Actual processing and supplier arrangements still need assessment.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5–6, 28"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e12",
+      "module": "education",
+      "title": "AI-assisted feedback, grading and admissions",
+      "level": "Applied professional study",
+      "objective": "Check consequential decisions and meaningful oversight.",
+      "concepts": [
+        "Distinguish formative feedback from a score used to determine a grade or admission. Assess how strongly the AI output affects the result.",
+        "For meaningful human involvement, a reviewer needs information, competence, time and authority to disagree. A nominal approval step may leave a decision effectively automated.",
+        "Assess Article 22 separately from the AI Act high-risk rules. Where applicable, plan the DPIA, fundamental rights assessment and oversight with the appropriate specialists."
+      ],
+      "example": "An admissions officer sees only an AI score and usually clicks approve. Compare with a trained reviewer who reads the application and can change the outcome.",
+      "nuance": "Human review does not automatically remove an AI system from Annex III classification.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5, 22, 35; Recital 71"
+        },
+        {
+          "source": "ai_current",
+          "location": "Art. 6, 14, 26–27; Annex III(3)"
+        },
+        {
+          "source": "schufa",
+          "location": "Operative part"
+        }
+      ],
+      "questions": [
+        {
+          "id": "e12-1",
+          "statement": "An AI recommendation may effectively determine a decision.",
+          "answer": true,
+          "explanation": "The actual role of the score matters.",
+          "references": [
+            {
+              "source": "schufa",
+              "location": "Operative part"
+            }
+          ]
+        },
+        {
+          "id": "e12-2",
+          "statement": "A human approval button always removes Article 22 concerns.",
+          "answer": false,
+          "explanation": "Actual meaningful review matters.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 22"
+            }
+          ]
+        },
+        {
+          "id": "e12-3",
+          "statement": "The AI Act high-risk assessment is separate from GDPR Article 22.",
+          "answer": true,
+          "explanation": "The legal tests differ.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 2(7), 6"
+            }
+          ]
+        },
+        {
+          "id": "e12-4",
+          "statement": "A required FRIA automatically substitutes for every GDPR DPIA.",
+          "answer": false,
+          "explanation": "They have separate requirements and can complement each other.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 27(4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e13",
+      "module": "education",
+      "title": "Digital learning tools and external suppliers",
+      "level": "Applied professional study",
+      "objective": "Assess educational software before it receives student data.",
+      "concepts": [
+        "List the data sent to the supplier, its purposes, access, hosting, support, retention and any use for product improvement or AI training.",
+        "Check an existing institutional contract and approved configuration before creating a new arrangement. If the supplier uses data independently, assess that purpose and role separately.",
+        "Consider whether a tool is genuinely needed and whether students have reasonable alternatives. Involve procurement, information management, privacy and security according to their roles."
+      ],
+      "example": "A teacher asks an entire class to create accounts with a free learning app. The supplier collects analytics and may use data for model training.",
+      "nuance": "A free or popular tool is not automatically suitable for university processing.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5, 25, 28, 32, 44; Recitals 78, 81"
+        },
+        {
+          "source": "ap_edu",
+          "location": "Digital learning tools and privacy"
+        }
+      ],
+      "questions": [
+        {
+          "id": "e13-1",
+          "statement": "A free app can still process personal data.",
+          "answer": true,
+          "explanation": "Payment is irrelevant to whether personal data are processed.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(1)–(2)"
+            }
+          ]
+        },
+        {
+          "id": "e13-2",
+          "statement": "A vendor's privacy policy is always a substitute for an Article 28 agreement.",
+          "answer": false,
+          "explanation": "Processor terms must satisfy Article 28 where applicable.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28(3)"
+            }
+          ]
+        },
+        {
+          "id": "e13-3",
+          "statement": "An existing agreement should be checked against a new AI feature.",
+          "answer": true,
+          "explanation": "Actual purposes and processing may change.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28, 35(11)"
+            }
+          ]
+        },
+        {
+          "id": "e13-4",
+          "statement": "EU hosting guarantees all remote support is within the EEA.",
+          "answer": false,
+          "explanation": "Check actual recipients and access routes.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 44"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e14",
+      "module": "education",
+      "title": "Student rights requests and academic complaints",
+      "level": "Applied professional study",
+      "objective": "Route academic disputes and privacy requests without confusing them.",
+      "concepts": [
+        "A grade appeal concerns the academic decision. A GDPR access request concerns personal data and processing information. A student may raise both in one email.",
+        "Identify each request, preserve relevant evidence, involve the responsible teams and track applicable deadlines. Protect other people's rights when providing copies.",
+        "Erasure or correction requests have their own conditions. Do not promise deletion before checking legal obligations and the need to preserve evidence."
+      ],
+      "example": "A student disputes a grade and asks for the AI score, examiner notes and recipient information. Treat the academic and privacy issues separately.",
+      "nuance": "An internal complaint process does not suspend GDPR response deadlines.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 12, 15–18, 21, 77; Recitals 59, 63, 65"
+        },
+        {
+          "source": "whw",
+          "location": "Art. 7.12–7.12b"
+        }
+      ],
+      "questions": [
+        {
+          "id": "e14-1",
+          "statement": "A student may raise an academic appeal and an access request together.",
+          "answer": true,
+          "explanation": "The two procedures can coexist.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 15"
+            }
+          ]
+        },
+        {
+          "id": "e14-2",
+          "statement": "An academic appeal automatically removes the right of access.",
+          "answer": false,
+          "explanation": "GDPR rights must be assessed separately.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 15"
+            }
+          ]
+        },
+        {
+          "id": "e14-3",
+          "statement": "A justified extension of an access-request deadline requires timely notice and reasons.",
+          "answer": true,
+          "explanation": "Article 12(3) sets this requirement.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 12(3)"
+            }
+          ]
+        },
+        {
+          "id": "e14-4",
+          "statement": "All relevant exam evidence must be deleted as soon as erasure is requested.",
+          "answer": false,
+          "explanation": "Article 17 has conditions and exceptions.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e15",
+      "module": "education",
+      "title": "Capstone: a new AI-enabled learning platform",
+      "level": "Applied case study",
+      "objective": "Integrate educational responsibilities, privacy, procurement and AI risk.",
+      "concepts": [
+        "**Case facts.** A faculty wants a platform that records lectures, predicts disengagement, flags exam behavior and offers AI grading. A supplier stores data in Europe but uses external support and proposes model improvement.",
+        "**Separate the functions.** Determine the purpose, data, legal basis, recipients, actual supplier use, retention and necessary safeguards for each. Check prohibited practices and high-risk classification; consider Article 22 and likely high-risk GDPR processing.",
+        "**Assign decisions.** The educational process owner explains the need, procurement and legal examine terms, privacy and security specialists assess their areas, and the controller decides through its governance route. Keep exam-board responsibilities separate."
+      ],
+      "example": "A supplier offers all features as one package. Identify which features can be enabled now, which need further assessment and which should be disabled unless justified.",
+      "nuance": "Approval of one feature does not automatically approve the entire platform.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5–6, 9, 22, 25, 28, 35, 44; Recitals 75, 78, 90"
+        },
+        {
+          "source": "ai_current",
+          "location": "Art. 5–6, 26–27, 50; Annex III(3)"
+        }
+      ],
+      "questions": [
+        {
+          "id": "e15-1",
+          "statement": "Every feature in the same platform can be assumed to have the same purpose.",
+          "answer": false,
+          "explanation": "Assess the actual processing and use of each feature.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(b), 6"
+            }
+          ]
+        },
+        {
+          "id": "e15-2",
+          "statement": "A monitoring feature can require a DPIA even if another feature is low risk.",
+          "answer": true,
+          "explanation": "Likely high risk is assessed for the relevant processing.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 35"
+            }
+          ]
+        },
+        {
+          "id": "e15-3",
+          "statement": "A supplier's proposed model training may require separate role and purpose analysis.",
+          "answer": true,
+          "explanation": "Independent use is not automatically processing on instructions.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(7)–(8), 28(10)"
+            }
+          ]
+        },
+        {
+          "id": "e15-4",
+          "statement": "A data representative should personally take over all exam, legal and security decisions.",
+          "answer": false,
+          "explanation": "The controller and designated decision-makers retain their responsibilities.",
           "references": [
             {
               "source": "gdpr",
