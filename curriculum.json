@@ -1,5 +1,5 @@
 {
-  "version": "1.6",
+  "version": "1.7",
   "reviewed": "2026-11-30",
   "sources": {
     "gdpr": {
@@ -111,6 +111,11 @@
       "title": "AI Act — consolidated text, 27 July 2026",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
       "type": "Consolidated legal text; original acts remain authoritative"
+    },
+    "ai_models": {
+      "title": "EDPB Opinion 28/2024 — Personal data and AI models",
+      "url": "https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-282024-on-certain-data-protection-aspects-related-to_en",
+      "type": "Regulatory opinion"
     }
   },
   "modules": [
@@ -132,7 +137,7 @@
     {
       "id": "research",
       "title": "Research",
-      "description": "Scientific research, data reuse and AI development."
+      "description": "Practical research cases from recruitment and data management to collaboration, AI, EHDS and publication."
     },
     {
       "id": "education",
@@ -8500,6 +8505,890 @@
             {
               "source": "gdpr",
               "location": "Recital 85 (interpretive context)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r04",
+      "module": "research",
+      "title": "Planning a study: the data lifecycle",
+      "level": "Applied professional study",
+      "objective": "Turn a research plan into a practical data management and privacy plan.",
+      "concepts": [
+        "**Start before collection.** Describe the research question, participants, data, collection methods, purpose and lawful basis. Identify who will use the data and which organization decides how they are processed.",
+        "**Follow the data through the study.** Plan collection, storage, analysis, sharing, publication, archiving and disposal. A data management plan (DMP) helps make these decisions visible. Check the university's actual DMP and research integrity requirements.",
+        "**Who does what?** The research team supplies the facts and methodology. The process owner coordinates decisions. Privacy and security specialists advise within their responsibilities. A DMP does not replace a required DPIA or agreement."
+      ],
+      "example": "A study will record interviews, transcribe them using an external service and publish a dataset. Before recruitment, identify each copy, access route, recipient, retention period and safeguard.",
+      "nuance": "GDPR does not prescribe a document named DMP. Institutional requirements may do so.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5, 6, 25, 30, 32, 89; Recitals 78, 156"
+        }
+      ],
+      "questions": [
+        {
+          "id": "r04-1",
+          "statement": "A DMP can be useful before participants are recruited.",
+          "answer": true,
+          "explanation": "Early planning makes it possible to choose lawful and less intrusive methods.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 25(1); Recital 78"
+            }
+          ]
+        },
+        {
+          "id": "r04-2",
+          "statement": "A completed DMP automatically replaces a required DPIA.",
+          "answer": false,
+          "explanation": "The DPIA has its own legal trigger and contents.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 35"
+            }
+          ]
+        },
+        {
+          "id": "r04-3",
+          "statement": "An external transcription step should appear in the data flow.",
+          "answer": true,
+          "explanation": "It introduces processing and potentially a recipient or processor.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28, 30"
+            }
+          ]
+        },
+        {
+          "id": "r04-4",
+          "statement": "The person coordinating a DMP automatically becomes the legal controller.",
+          "answer": false,
+          "explanation": "The controller is determined by the actual purposes and means.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(7), 24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r05",
+      "module": "research",
+      "title": "Recruiting participants without pressure",
+      "level": "Applied professional study",
+      "objective": "Recognize dependency, fair recruitment and informed choices.",
+      "concepts": [
+        "**A genuine choice.** A student may feel unable to refuse a lecturer who grades them. A staff member may feel pressure from their manager. Consider independent recruitment and an equivalent alternative where appropriate.",
+        "**Explain the actual study.** Tell participants what taking part involves, what data are collected, what happens if they refuse or stop, and how information is handled. Keep ethical participation consent distinct from the GDPR basis.",
+        "**Avoid unnecessary disclosure.** A student list may be needed for invitations but not for analysis. Limit who sees participation decisions; do not make a teacher aware of refusals without a justified need."
+      ],
+      "example": "A lecturer offers course credit for a study. Students can earn the same credit through an accessible alternative, and an independent colleague handles recruitment.",
+      "nuance": "Whether consent is freely given depends on the real choices and consequences, not simply the presence of a signature.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5(1)(a), 6–7, 9; Recitals 42–43"
+        },
+        {
+          "source": "consent",
+          "location": "Freely given consent; imbalance of power"
+        }
+      ],
+      "questions": [
+        {
+          "id": "r05-1",
+          "statement": "A signed form alone proves students were free to refuse their lecturer.",
+          "answer": false,
+          "explanation": "The relationship and practical consequences matter.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 7; Recital 43"
+            }
+          ]
+        },
+        {
+          "id": "r05-2",
+          "statement": "An equivalent alternative can help reduce pressure.",
+          "answer": true,
+          "explanation": "It supports a genuine choice, depending on the facts.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(11), 7; Recital 42"
+            }
+          ]
+        },
+        {
+          "id": "r05-3",
+          "statement": "The lecturer must automatically receive a list of students who refused.",
+          "answer": false,
+          "explanation": "Access must be necessary for a defined purpose.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c)"
+            }
+          ]
+        },
+        {
+          "id": "r05-4",
+          "statement": "Voluntary participation does not require GDPR consent to be the lawful basis in every study.",
+          "answer": true,
+          "explanation": "Ethical consent and GDPR lawfulness are separate.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 6–7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r06",
+      "module": "research",
+      "title": "Health data and Dutch research exceptions",
+      "level": "Applied professional study",
+      "objective": "Apply the two-layer test for special-category research data.",
+      "concepts": [
+        "**Two tests.** A study involving diagnoses, disability or genetic data needs an Article 6 lawful basis and a relevant Article 9 exception. Coded diagnoses remain health data if participants can be identified.",
+        "**Dutch research route.** UAVG Article 24 provides a conditional research or statistics exception. Check all conditions: necessity, public interest, impossibility or disproportionate effort of requesting explicit consent, and safeguards against disproportionate interference with privacy.",
+        "**Make the need concrete.** Explain why the health variable matters to the research question. Consider whether coded data or less revealing categories are sufficient. Ethics approval and scientific value alone do not satisfy the legal conditions."
+      ],
+      "example": "A team requests medical diagnoses for a study of learning disabilities using existing records. Ask why each variable is needed and whether the applicable Article 9 route is established.",
+      "nuance": "Do not assume that EHDS access rules are already applicable; distinguish the current access route from the future regime.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 6, 9(2)(a), 9(2)(j), 89; Recitals 51, 53, 156"
+        },
+        {
+          "source": "uavg",
+          "location": "Art. 24"
+        }
+      ],
+      "questions": [
+        {
+          "id": "r06-1",
+          "statement": "A coded diagnosis can still be special-category data.",
+          "answer": true,
+          "explanation": "Coding does not automatically anonymize the record.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(5), 9; Recital 26"
+            }
+          ]
+        },
+        {
+          "id": "r06-2",
+          "statement": "The Dutch research exception applies whenever a project has ethics approval.",
+          "answer": false,
+          "explanation": "Article 24 UAVG has additional legal conditions.",
+          "references": [
+            {
+              "source": "uavg",
+              "location": "Art. 24"
+            }
+          ]
+        },
+        {
+          "id": "r06-3",
+          "statement": "A study needs an Article 6 basis alongside its Article 9 exception.",
+          "answer": true,
+          "explanation": "Both legal requirements apply.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 6, 9"
+            }
+          ]
+        },
+        {
+          "id": "r06-4",
+          "statement": "A research exception permits collection of unrelated medical history.",
+          "answer": false,
+          "explanation": "Data minimization and necessity continue to apply.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c), 89"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r07",
+      "module": "research",
+      "title": "Interviews, audio, video and transcription",
+      "level": "Applied professional study",
+      "objective": "Assess recording and transcription from collection to publication.",
+      "concepts": [
+        "**Why record?** Ask whether notes, audio or video are needed for the research method. A voice, face or distinctive story may identify a participant even if the filename contains only a study code.",
+        "**Transcription is processing.** Identify who receives recordings, whether a vendor stores them or trains its own model on them, which subprocessors are involved and whether access occurs outside the EEA.",
+        "**Plan deletion and publication.** Separate the code key from transcripts, limit access to raw recordings and check when they can be deleted. Review quotes and transcripts for identifying details before sharing."
+      ],
+      "example": "A researcher wants to upload interviews about workplace experiences to a free AI transcription website. Check the approved purpose, supplier terms, roles, transfers and security before uploading.",
+      "nuance": "Audio is not automatically special-category biometric data; unique-identification processing and other revealed sensitive information need separate assessment.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5, 6, 9, 25, 28, 32; Recital 26"
+        }
+      ],
+      "questions": [
+        {
+          "id": "r07-1",
+          "statement": "Removing names from a transcript always makes it anonymous.",
+          "answer": false,
+          "explanation": "Distinctive events or roles can identify people.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(1); Recital 26"
+            }
+          ]
+        },
+        {
+          "id": "r07-2",
+          "statement": "A transcription provider receiving interview recordings may be a processor.",
+          "answer": true,
+          "explanation": "Its role depends on whether it processes on the controller's behalf.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(8), 28"
+            }
+          ]
+        },
+        {
+          "id": "r07-3",
+          "statement": "A free service is automatically safe if the researcher uses no payment details.",
+          "answer": false,
+          "explanation": "Data use, access and safeguards matter regardless of price.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 25, 28, 32"
+            }
+          ]
+        },
+        {
+          "id": "r07-4",
+          "statement": "The need to retain transcripts does not automatically justify keeping all raw recordings.",
+          "answer": true,
+          "explanation": "Assess necessity and retention separately for each category.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c), (e)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r08",
+      "module": "research",
+      "title": "Pseudonymization and disclosure checks",
+      "level": "Applied professional study",
+      "objective": "Choose practical safeguards for identifiable research data.",
+      "concepts": [
+        "**Separate identities from analysis.** Replace direct identifiers with study codes and protect the information that links the codes to people. Give access to the key only to those who need it.",
+        "**Check indirect identification.** A rare diagnosis, unusual job title, exact dates or a distinctive quotation can identify someone. Consider what a recipient knows or could reasonably obtain.",
+        "**Anonymous release is a separate test.** Before public release, assess whether people can be singled out or records linked. Use grouping, suppression or other appropriate methods while preserving research value."
+      ],
+      "example": "A dataset from a small department contains job titles, age bands and detailed interview quotes. Removing names is only the first step; consider who could recognize each participant.",
+      "nuance": "Anonymity depends on realistic identification possibilities, including the context of release. Do not equate encryption or coding with anonymity.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 4(1), (5), 5, 25, 89; Recitals 26, 28–29, 156"
+        }
+      ],
+      "questions": [
+        {
+          "id": "r08-1",
+          "statement": "Keeping the code key separate is a useful safeguard.",
+          "answer": true,
+          "explanation": "It reduces access to identifying information.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(5), 25"
+            }
+          ]
+        },
+        {
+          "id": "r08-2",
+          "statement": "A coded dataset is always anonymous for its controller.",
+          "answer": false,
+          "explanation": "The controller may still identify people.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(5); Recital 26"
+            }
+          ]
+        },
+        {
+          "id": "r08-3",
+          "statement": "A rare combination of attributes can identify someone without their name.",
+          "answer": true,
+          "explanation": "Indirect identification is relevant.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(1); Recital 26"
+            }
+          ]
+        },
+        {
+          "id": "r08-4",
+          "statement": "Public release requires no further check if data were pseudonymized.",
+          "answer": false,
+          "explanation": "Pseudonymization is not proof of anonymity.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 89; Recital 26"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r09",
+      "module": "research",
+      "title": "Retention, archiving and research integrity",
+      "level": "Applied professional study",
+      "objective": "Separate research retention rules from GDPR storage limitation.",
+      "concepts": [
+        "**Different files, different needs.** Consent records, raw recordings, analysis code and anonymous results serve different purposes. Determine what must be kept, why, for how long and in which approved storage environment.",
+        "**Research retention is not unlimited.** GDPR allows longer storage solely for qualifying research, archiving or statistical purposes with Article 89 safeguards. It does not impose a universal ten-year period. Check institutional and funder rules separately.",
+        "**Keep access controlled.** Archiving does not mean everyone may continue using records. Plan access reviews, deletion or anonymization after expiry, and how backups are handled."
+      ],
+      "example": "A completed project has audio files, coded transcripts and final tables. The applicable university retention requirement may cover some materials but not every temporary copy.",
+      "nuance": "Retain the evidence necessary for research integrity while separately justifying retention of identifiable data.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5(1)(e), 13(2)(a), 17(3)(d), 89; Recitals 39, 156–158"
+        }
+      ],
+      "questions": [
+        {
+          "id": "r09-1",
+          "statement": "GDPR itself requires every research file to be kept for ten years.",
+          "answer": false,
+          "explanation": "Institutional and funder rules may set periods, but GDPR does not impose that universal rule.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(e)"
+            }
+          ]
+        },
+        {
+          "id": "r09-2",
+          "statement": "An archive may still contain personal data subject to GDPR.",
+          "answer": true,
+          "explanation": "Archiving does not remove identifiability or safeguards.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(e), 89"
+            }
+          ]
+        },
+        {
+          "id": "r09-3",
+          "statement": "Different parts of a research dataset can have different justified retention periods.",
+          "answer": true,
+          "explanation": "Necessity depends on each purpose and applicable rules.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(e)"
+            }
+          ]
+        },
+        {
+          "id": "r09-4",
+          "statement": "Moving a record into an archive automatically permits indefinite operational reuse.",
+          "answer": false,
+          "explanation": "Further use and continued storage require their own justification.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(b), (e)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "module": "research",
+      "title": "Open science and controlled data sharing",
+      "level": "Applied professional study",
+      "objective": "Design a responsible way to share research outputs.",
+      "concepts": [
+        "**Open when possible, protected when needed.** Anonymous results, code and metadata can often be shared more widely than identifiable participant records. Assess each output separately.",
+        "**Controlled access.** When detailed records are necessary for reuse, consider a reviewed application, defined purpose, restricted workspace, limited access and output checks. A data-use agreement can record conditions.",
+        "**The recipient matters.** Determine whether the recipient acts as an independent controller, joint controller or processor. Check the basis for disclosure and receipt, security and transfers."
+      ],
+      "example": "A journal requests an open dataset. The research team discovers that some quotes reveal participants' identities. Explore redacted or anonymous outputs and a controlled-access route for justified reuse.",
+      "nuance": "Open science expectations do not override GDPR. A repository being technically available does not make it appropriate for personal data.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5, 6, 9, 25, 89; Recitals 26, 156"
+        }
+      ],
+      "questions": [
+        {
+          "id": "r10-1",
+          "statement": "A journal's open-data request overrides GDPR.",
+          "answer": false,
+          "explanation": "Publication requirements cannot replace a lawful basis and safeguards.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5–6, 89"
+            }
+          ]
+        },
+        {
+          "id": "r10-2",
+          "statement": "Anonymous analysis code and aggregate results may be shared differently from identifiable raw data.",
+          "answer": true,
+          "explanation": "Different outputs have different disclosure risks and legal status.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(1); Recital 26"
+            }
+          ]
+        },
+        {
+          "id": "r10-3",
+          "statement": "A controlled-access agreement automatically supplies a lawful basis for every recipient.",
+          "answer": false,
+          "explanation": "Each processing activity still needs a valid basis.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 6, 9"
+            }
+          ]
+        },
+        {
+          "id": "r10-4",
+          "statement": "Checking whether a proposed output could reveal participants is relevant to publication planning.",
+          "answer": true,
+          "explanation": "Minimization and research safeguards apply.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5, 89"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r11",
+      "module": "research",
+      "title": "Consortium agreements and data roles",
+      "level": "Applied professional study",
+      "objective": "Map research partner responsibilities before drafting agreements.",
+      "concepts": [
+        "**Start with the collaboration, not the document.** Identify who decides the research purpose, participant recruitment, collection methods and analysis. Partners may jointly determine some activities and act independently in others.",
+        "**Choose the matching arrangement.** Joint controllers need an Article 26 arrangement. Processors need a binding Article 28 agreement. Independent-controller sharing requires its own lawful basis and safeguards; a DPA is not automatically the right instrument.",
+        "**Check what already exists.** A consortium agreement may contain the necessary terms. Compare it with the actual data flow before requesting another agreement. Review changes in partners, access, purposes or retention."
+      ],
+      "example": "Two universities jointly design a study, a third independently reuses the data, and a hosting company follows instructions. Determine the roles for each activity rather than assigning one role to every partner.",
+      "nuance": "The legal and privacy specialists should assess uncertain roles and terms; a coordinator gathers facts and ensures the issue reaches the appropriate decision-maker.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 4(7)–(8), 26, 28, 44; Recitals 79, 81"
+        }
+      ],
+      "questions": [
+        {
+          "id": "r11-1",
+          "statement": "All consortium members automatically become joint controllers.",
+          "answer": false,
+          "explanation": "Joint control depends on actual joint decisions about purposes and means.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 26"
+            }
+          ]
+        },
+        {
+          "id": "r11-2",
+          "statement": "An existing agreement can meet Article 26 if it covers the actual responsibilities.",
+          "answer": true,
+          "explanation": "The legal substance matters more than a separate document title.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 26(1)–(2)"
+            }
+          ]
+        },
+        {
+          "id": "r11-3",
+          "statement": "A hosting supplier acting only on instructions may be a processor.",
+          "answer": true,
+          "explanation": "That relationship fits the processor definition, subject to the facts.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(8), 28"
+            }
+          ]
+        },
+        {
+          "id": "r11-4",
+          "statement": "An agreement label can override a partner's actual independent use of the data.",
+          "answer": false,
+          "explanation": "Roles follow actual processing.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(7)–(8), 28(10)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r12",
+      "module": "research",
+      "title": "International fieldwork and remote access",
+      "level": "Applied professional study",
+      "objective": "Recognize transfer issues in research collaborations and fieldwork.",
+      "concepts": [
+        "**Identify the recipient.** A separate partner outside the EEA accessing records on an EU server may receive a transfer. An employee of the same controller traveling abroad is not necessarily a separate importer, but access still needs security assessment.",
+        "**Check the transfer route.** Consider adequacy, Article 46 safeguards such as SCCs, and any required assessment of local law and supplementary measures. Article 49 exceptions are not a routine solution for recurring transfers.",
+        "**Plan fieldwork access.** Establish where data are collected, where copies are stored, who can access them, and which local partners or services receive them. Restrict access to what is needed."
+      ],
+      "example": "A researcher travels to a non-EEA country while a local partner receives access to identifiable recordings. Analyze the researcher's own access and the partner's access separately.",
+      "nuance": "The existence of a research partnership does not itself establish a Chapter V mechanism.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 3, 32, 44–49; Recitals 101–108"
+        },
+        {
+          "source": "transfer",
+          "location": "Three criteria for a transfer"
+        }
+      ],
+      "questions": [
+        {
+          "id": "r12-1",
+          "statement": "Keeping the main server in the EU rules out every international transfer.",
+          "answer": false,
+          "explanation": "A distinct overseas recipient can access data remotely.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 44"
+            }
+          ]
+        },
+        {
+          "id": "r12-2",
+          "statement": "Access abroad by an employee of the same controller may still require security measures.",
+          "answer": true,
+          "explanation": "The security duty applies even where no separate importer exists.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 32"
+            }
+          ]
+        },
+        {
+          "id": "r12-3",
+          "statement": "A current adequacy decision must cover the actual destination or recipient.",
+          "answer": true,
+          "explanation": "Check its scope.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 45(1)"
+            }
+          ]
+        },
+        {
+          "id": "r12-4",
+          "statement": "Article 49 is the default for routine transfers to a regular collaborator.",
+          "answer": false,
+          "explanation": "Its derogations are limited exceptions.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 49"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r13",
+      "module": "research",
+      "title": "AI research, training data and model release",
+      "level": "Applied professional study",
+      "objective": "Assess personal data in AI development and research outputs.",
+      "concepts": [
+        "**Start with the inputs.** Publicly accessible text, recordings or images may contain personal data. Establish the purpose, basis, information duties and safeguards for training and evaluation.",
+        "**Check the model and outputs.** A trained model is not necessarily anonymous. Test whether reasonable means could extract information about individuals or reveal training data. Consider the risk before releasing model weights or offering public access.",
+        "**Separate AI Act scope.** An AI model developed solely for scientific R&D may fall within a research exclusion. Later operational use needs a fresh assessment. GDPR continues to apply to personal data within its scope."
+      ],
+      "example": "A language research team trains a model on identifiable speech and plans to publish it. Assess training-data lawfulness, model disclosure risks and the intended later use separately.",
+      "nuance": "An ethics approval, research exclusion or open-source license does not by itself make a model anonymous or its processing lawful.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5, 6, 9, 25, 89; Recital 26"
+        },
+        {
+          "source": "ai_current",
+          "location": "Art. 2(6), (8), 25"
+        },
+        {
+          "source": "ai_models",
+          "location": "Anonymity, lawfulness and development/deployment"
+        }
+      ],
+      "questions": [
+        {
+          "id": "r13-1",
+          "statement": "Publicly available personal data are automatically exempt from GDPR.",
+          "answer": false,
+          "explanation": "Public availability is not a general exemption.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5–6, 14"
+            }
+          ]
+        },
+        {
+          "id": "r13-2",
+          "statement": "The risk of extracting personal data from a model matters when judging anonymity.",
+          "answer": true,
+          "explanation": "The model must be assessed in context.",
+          "references": [
+            {
+              "source": "ai_models",
+              "location": "Section on model anonymity"
+            }
+          ]
+        },
+        {
+          "id": "r13-3",
+          "statement": "The AI Act research exclusion automatically removes GDPR requirements.",
+          "answer": false,
+          "explanation": "The two laws apply independently.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 2(7)"
+            }
+          ]
+        },
+        {
+          "id": "r13-4",
+          "statement": "A research model later used for student assessment should be reassessed.",
+          "answer": true,
+          "explanation": "The purpose and AI Act role or classification can change.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 2(6), 25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r14",
+      "module": "research",
+      "title": "EHDS access for health research",
+      "level": "Applied professional study",
+      "objective": "Plan a health-data request under the future secondary-use framework.",
+      "concepts": [
+        "**Choose the right route.** Most EHDS secondary-use rules begin in March 2029, with some data categories following in 2031. Before then, assess existing lawful access routes rather than assuming a permit service is available.",
+        "**Explain the data need.** A future applicant should identify a permitted purpose and justify the requested categories. Anonymous data should be used where sufficient; a statistical request may be enough instead of individual records.",
+        "**Plan secure analysis.** Consider opt-outs, permit conditions, controller roles, access to a secure environment and non-personal outputs. Check Dutch implementation before using the actual procedure."
+      ],
+      "example": "A team wants to study disease progression from hospital records across several EU countries. Decide whether statistical results suffice or whether coded longitudinal records are scientifically necessary.",
+      "nuance": "EHDS is an additional legal framework, not blanket permission for a university to access any hospital database.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ehds",
+          "location": "Art. 51, 53–54, 66–69, 71, 73–75, 105"
+        },
+        {
+          "source": "gdpr",
+          "location": "Art. 5, 6, 9"
+        }
+      ],
+      "questions": [
+        {
+          "id": "r14-1",
+          "statement": "An anonymous statistical answer may meet a research need without access to individual records.",
+          "answer": true,
+          "explanation": "Article 69 provides a distinct request route.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 69"
+            }
+          ]
+        },
+        {
+          "id": "r14-2",
+          "statement": "A research permit automatically allows downloading the underlying individual records.",
+          "answer": false,
+          "explanation": "Secure processing and output rules apply.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 73"
+            }
+          ]
+        },
+        {
+          "id": "r14-3",
+          "statement": "A future EHDS procedure must be distinguished from today's applicable access law.",
+          "answer": true,
+          "explanation": "Application is staged.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 105"
+            }
+          ]
+        },
+        {
+          "id": "r14-4",
+          "statement": "A health research label permits unrelated advertising using EHDS data.",
+          "answer": false,
+          "explanation": "Article 54 prohibits specified uses including advertising.",
+          "references": [
+            {
+              "source": "ehds",
+              "location": "Art. 54"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r15",
+      "module": "research",
+      "title": "Capstone: a multi-university sensitive-data study",
+      "level": "Applied case study",
+      "objective": "Combine legal basis, roles, agreements, safeguards and governance.",
+      "concepts": [
+        "**Case facts.** Two universities jointly design a study involving student mental-health interviews. A commercial transcription service is proposed, and a separate overseas partner wants access to coded transcripts. The project may later develop an AI tool.",
+        "**Build the decision record.** Separate participation consent, Article 6 and Article 9, Dutch research conditions, roles, actual supplier use, transfers, retention and publication. Screen for high risk and involve the responsible specialists. Assess the research AI exclusion separately.",
+        "**Find proportionate alternatives.** Consider local transcription, restricted access, removal of unnecessary details and anonymous publication. Reuse an accurate existing agreement if it covers the processing. Record unresolved questions and their owners before proceeding."
+      ],
+      "example": "The investigator asks whether one signature on a consortium agreement is enough to start. Identify what is established, what is missing and which decision belongs to the controller or its designated specialists.",
+      "nuance": "Your job in a coordination role is not to personally approve every technical or legal risk. Ensure the evidence, escalation and decision are documented.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5–6, 9, 26, 28, 35, 44, 89; Recitals 75, 90, 156"
+        },
+        {
+          "source": "uavg",
+          "location": "Art. 24"
+        },
+        {
+          "source": "ai_current",
+          "location": "Art. 2(6)–(8)"
+        }
+      ],
+      "questions": [
+        {
+          "id": "r15-1",
+          "statement": "Ethics approval settles the legal basis, transfer and supplier questions.",
+          "answer": false,
+          "explanation": "Each has separate conditions.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 6, 9, 28, 44"
+            }
+          ]
+        },
+        {
+          "id": "r15-2",
+          "statement": "A separate overseas partner's access should be assessed even if the transcripts are coded.",
+          "answer": true,
+          "explanation": "Coded records may remain personal data and a transfer can occur.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(5), 44"
+            }
+          ]
+        },
+        {
+          "id": "r15-3",
+          "statement": "A DPIA may be required based on the actual risk, scale and context.",
+          "answer": true,
+          "explanation": "Article 35 uses the likely-high-risk test.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 35; Recital 90"
+            }
+          ]
+        },
+        {
+          "id": "r15-4",
+          "statement": "A coordinator must personally accept all remaining institutional privacy risks.",
+          "answer": false,
+          "explanation": "The controller remains accountable; internal responsibilities must be respected.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 24, 38–39"
             }
           ]
         }
