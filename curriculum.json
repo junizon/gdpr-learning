@@ -121,6 +121,21 @@
       "title": "Dutch Data Protection Authority — Education and GDPR",
       "url": "https://autoriteitpersoonsgegevens.nl/themas/onderwijs",
       "type": "Dutch supervisory authority guidance"
+    },
+    "ap_employment": {
+      "title": "Dutch Data Protection Authority — Employee monitoring conditions",
+      "url": "https://autoriteitpersoonsgegevens.nl/themas/werk-en-uitkering/controle-van-werknemers/voorwaarden-voor-controle-werknemers",
+      "type": "Dutch supervisory authority guidance"
+    },
+    "ap_absence": {
+      "title": "Dutch Data Protection Authority — Rules for employers with sick employees",
+      "url": "https://autoriteitpersoonsgegevens.nl/themas/werk-en-uitkering/zieke-werknemers/regels-voor-werkgevers-bij-zieke-werknemers",
+      "type": "Dutch supervisory authority guidance"
+    },
+    "ap_or": {
+      "title": "Dutch Data Protection Authority — Works councils and employee monitoring systems",
+      "url": "https://autoriteitpersoonsgegevens.nl/themas/werk-en-uitkering/ondernemingsraad/de-or-en-personeelsvolgsystemen",
+      "type": "Dutch supervisory authority guidance"
     }
   },
   "modules": [
@@ -152,7 +167,7 @@
     {
       "id": "operations",
       "title": "Operations",
-      "description": "Staff, suppliers and organizational accountability."
+      "description": "Practical employee privacy, procurement, supplier changes, AI use, incident handling and organizational governance."
     }
   ],
   "lessons": [
@@ -7680,842 +7695,6 @@
       ]
     },
     {
-      "id": "e01",
-      "module": "education",
-      "title": "Student records, examinations and retention",
-      "level": "Intermediate",
-      "objective": "Connect GDPR principles with Dutch education responsibilities.",
-      "concepts": [
-        "To administer students and exams, a university needs a clear purpose, a lawful basis, limits on access and rules about how long to keep the data.",
-        "WHW Articles 7.12 and 7.12b establish the examination board and its responsibilities. This does not grant unrestricted access to every student record.",
-        "Erasure requests must be assessed against relevant legal obligations and other exceptions, rather than handled automatically.",
-        "**Distinguish educational records.** Enrollment information, formal grade decisions, examination scripts, misconduct allegations, accommodation information and platform logs have different purposes and sensitivity. Define which legal task or duty supports each processing operation, and restrict access accordingly.",
-        "**Examination governance.** The WHW assigns responsibilities to examination boards. That does not grant blanket access to all information held about students. The board may need evidence relevant to a decision, while a teacher or administrator needs a different subset. Consider the distinction between formal decisions and working materials.",
-        "**Retention and rights.** Identify legal requirements, applicable institutional retention rules, appeal procedures and the necessity of retaining particular categories. A student request for erasure or access must be evaluated under GDPR, including relevant exceptions and other individuals' rights.",
-        "**A grade appeal is not the same as a GDPR request.** A student may challenge an exam result and also ask for access to their personal data. The examination board handles the academic issue under the applicable rules. The controller must also assess the privacy request. Follow both routes, protect other people's data and check the actual retention rules. Do not dismiss one request just because the other is already being handled."
-      ],
-      "example": "A student challenges a grade and requests access to their exam and related records. The university holds their submitted answers, the examiner's notes, other students' results and an internal decision record. Consider which material contains the student's personal data, whether other people's data need protection, and how the academic appeal differs from GDPR rights.",
-      "nuance": "Retention periods for exam scripts may depend on institutional schedules and other rules. Do not infer a single period from GDPR or WHW.",
-      "terms": {
-        "examencommissie": "examination board",
-        "tentamen": "examination"
-      },
-      "references": [
-        {
-          "source": "gdpr",
-          "location": "Art. 5, 6, 17(3), 32"
-        },
-        {
-          "source": "whw",
-          "location": "Art. 7.12, 7.12b"
-        },
-        {
-          "source": "whw",
-          "location": "Art. 7.12–7.12b"
-        }
-      ],
-      "questions": [
-        {
-          "id": "e01-1",
-          "statement": "An examination board's legal duties mean it can see all students' health information without checking whether it needs those details.",
-          "answer": false,
-          "explanation": "Access must be necessary for the board's actual task. The board does not have unrestricted access.",
-          "references": [
-            {
-              "source": "whw",
-              "location": "Art. 7.12, 7.12b"
-            },
-            {
-              "source": "gdpr",
-              "location": "Art. 5(1)(c), 9"
-            }
-          ]
-        },
-        {
-          "id": "e01-2",
-          "statement": "A student’s erasure request can be limited by an applicable statutory retention obligation.",
-          "answer": true,
-          "explanation": "Article 17(3)(b) may apply where processing is necessary to comply with a legal obligation.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 17(3)(b)"
-            }
-          ]
-        },
-        {
-          "id": "e01-3",
-          "statement": "The examination board has a statutory role in determining whether degree requirements are met.",
-          "answer": true,
-          "explanation": "This follows from WHW Article 7.12(2).",
-          "references": [
-            {
-              "source": "whw",
-              "location": "Art. 7.12(2)"
-            }
-          ]
-        },
-        {
-          "id": "e01-4",
-          "statement": "Examination records and platform activity logs can require different retention assessments.",
-          "answer": true,
-          "explanation": "Purpose and necessity are category-specific.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 5(1)(e)"
-            }
-          ]
-        },
-        {
-          "id": "e01-5",
-          "statement": "An examination board's role automatically authorizes disclosure of unrelated medical details to all lecturers.",
-          "answer": false,
-          "explanation": "Access must be necessary for the purpose and special-category conditions must be satisfied.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 5(1)(c), 9"
-            }
-          ]
-        },
-        {
-          "id": "e01-6",
-          "statement": "An academic appeal and a GDPR access request are legally distinct procedures.",
-          "answer": true,
-          "explanation": "Academic review and Article 15 rights have different purposes.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 15"
-            }
-          ]
-        },
-        {
-          "id": "e01-7",
-          "statement": "An examination board should receive only the student data it needs for its assigned decision, even if more data are available.",
-          "answer": true,
-          "explanation": "Purpose limitation and minimization apply to the board's access.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 5(1)(c), 25"
-            }
-          ]
-        },
-        {
-          "id": "e01-8",
-          "statement": "A grade appeal automatically removes the student's GDPR access rights for the associated personal data.",
-          "answer": false,
-          "explanation": "The appeal and GDPR rights are distinct; applicable limitations need their own assessment.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 12, 15"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e02",
-      "module": "education",
-      "title": "Learning analytics, proctoring and accommodations",
-      "level": "Advanced",
-      "objective": "Assess monitoring and sensitive student data.",
-      "concepts": [
-        "Learning analytics uses data about learning to identify patterns or make predictions. Remote proctoring means monitoring exams remotely. Both can involve profiling or systematic monitoring. A data protection impact assessment (DPIA) may be required if the processing is likely to create high risk for people.",
-        "Information about disability or health is special-category data. An applicable Article 9 condition is required; access must be minimized.",
-        "AI intended to detect prohibited behavior during tests is listed in Annex III(3)(d); Article 6 classification and the updated implementation calendar matter.",
-        "**Monitoring and inference.** Learning analytics may transform ordinary log data into behavioral predictions. Examine whether the inference relates to an individual, how reliable it is, who receives it and whether it affects grades or access to support. False signals and people being discouraged from acting freely are relevant privacy harms.",
-        "**Proctoring.** Consider the purpose, necessity, less intrusive exam designs, extent of recording, retention, access and impact on the home environment. A mandatory checkbox is not automatically free consent. High-risk processing may require a DPIA under GDPR independently of the AI Act timetable.",
-        "**Accommodations.** Health information is subject to Article 9. Staff may need to know the adjustment (such as extra time) rather than the diagnosis. Identify the applicable legal condition, including Dutch provisions when relevant, and avoid unnecessary disclosure.",
-        "**What could happen to a student?** A learning analytics tool predicts that a student is disengaged. The prediction might be wrong and influence how teachers treat them. Can students understand or challenge it? Are the data accurate for this purpose? Does the tool use information that indirectly reveals sensitive characteristics? Could a less intrusive support service work? Restrict access to accommodation information. A DPIA helps assess these questions but cannot replace a lawful basis."
-      ],
-      "example": "A proctoring tool flags frequent eye movement as potential misconduct. Students with certain disabilities may be disproportionately flagged. Compare automated flagging with an examiner's contextual evaluation and alternative exam arrangements. Distinguish technical performance, necessity, fairness and the legal effect of any final decision.",
-      "nuance": "Consent may be difficult to establish as freely given when students lack a genuine choice. Assess alternatives rather than assuming consent resolves monitoring risks.",
-      "terms": {
-        "leeranalyses": "learning analytics",
-        "bijzondere persoonsgegevens": "special-category personal data"
-      },
-      "references": [
-        {
-          "source": "gdpr",
-          "location": "Art. 5, 7, 9, 35; Recitals 43, 75, 91"
-        },
-        {
-          "source": "ai",
-          "location": "Art. 6; Annex III(3)(d)"
-        },
-        {
-          "source": "omnibus",
-          "location": "Art. 1 (Art. 113 amendment)"
-        }
-      ],
-      "questions": [
-        {
-          "id": "e02-1",
-          "statement": "Student disability information can count as special-category health data.",
-          "answer": true,
-          "explanation": "Information revealing physical or mental health is covered by Article 9.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 4(15), 9(1)"
-            }
-          ]
-        },
-        {
-          "id": "e02-2",
-          "statement": "A mandatory proctoring checkbox necessarily establishes freely given GDPR consent.",
-          "answer": false,
-          "explanation": "A lack of real choice can undermine consent.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 4(11), 7; Recital 43"
-            }
-          ]
-        },
-        {
-          "id": "e02-3",
-          "statement": "AI intended to monitor prohibited behavior during examinations is explicitly listed in Annex III.",
-          "answer": true,
-          "explanation": "Annex III(3)(d) lists this use; Article 6 and transition dates still matter.",
-          "references": [
-            {
-              "source": "ai",
-              "location": "Annex III(3)(d); Art. 6"
-            },
-            {
-              "source": "omnibus",
-              "location": "Art. 1 (Art. 113 amendment)"
-            }
-          ]
-        },
-        {
-          "id": "e02-4",
-          "statement": "An instructor may need accommodation instructions without needing the underlying medical diagnosis.",
-          "answer": true,
-          "explanation": "Minimization requires limiting data to what the purpose needs.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 5(1)(c), 9"
-            }
-          ]
-        },
-        {
-          "id": "e02-5",
-          "statement": "If a proctoring system detects misconduct very accurately, that alone proves the monitoring is proportionate.",
-          "answer": false,
-          "explanation": "Accuracy is only one consideration. Assess necessity, alternatives and the impact on students.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 35(7)"
-            }
-          ]
-        },
-        {
-          "id": "e02-6",
-          "statement": "GDPR DPIA requirements can apply before AI Act high-risk obligations become applicable.",
-          "answer": true,
-          "explanation": "The statutes have separate triggers and dates.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 35"
-            }
-          ]
-        },
-        {
-          "id": "e02-7",
-          "statement": "An incorrect prediction about a student can harm them even if the activity logs used to make it are accurate.",
-          "answer": true,
-          "explanation": "Predictions and their effects must be checked separately from the accuracy of the original data.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 5(1)(a), (d)"
-            }
-          ]
-        },
-        {
-          "id": "e02-8",
-          "statement": "Completing a DPIA makes a monitoring activity lawful even if no valid Article 6 basis has been identified.",
-          "answer": false,
-          "explanation": "Risk assessment does not establish a lawful basis.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 6, 35"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e03",
-      "module": "education",
-      "title": "AI-assisted admissions and grading",
-      "level": "Advanced",
-      "objective": "Distinguish high-risk AI classification, human review and automated decisions.",
-      "concepts": [
-        "The AI Act lists certain education uses as potentially high-risk, including AI used to decide admission or evaluate learning outcomes (Annex III(3)). Article 6 sets the classification rules.",
-        "GDPR Article 22 applies to solely automated significant decisions, with specific exceptions and safeguards. A person who simply approves the AI result may not amount to genuine human involvement.",
-        "AI Act human oversight and GDPR automated-decision rules are separate requirements. High-risk application deadlines do not postpone GDPR.",
-        "**Assess the actual decision.** Identify whether AI produces advice, an intermediate score or a final outcome. Under GDPR Article 22, solely automated decisions with legal or similarly significant effects are subject to special restrictions and exceptions. Genuine human involvement requires actual authority and the ability to evaluate and change the outcome.",
-        "**Case law.** SCHUFA (C-634/21) demonstrates that an intermediate automated score can fall within Article 22 if it determines the subsequent decision in practice. The label 'recommendation' is not decisive. In education, assess how the examiner or admissions officer actually uses the result.",
-        "**High-risk classification is different.** Annex III(3) lists specified systems for educational access, learning outcomes, educational level and examination monitoring. Human review may reduce risks without automatically removing the system from Annex III. Check Article 6 and the amended dates.",
-        "**What makes human review meaningful?** A reviewer needs enough information and time to check the AI recommendation, spot errors and change the outcome. A signature is not enough if everyone simply accepts the result. Where Article 22 exceptions apply, further safeguards may be needed. Separately, assess whether the AI system is high-risk and when its obligations apply. Plan procurement and oversight with both laws in mind."
-      ],
-      "example": "A faculty uses an automated model to recommend admission decisions. Officers see scores but lack time or information to challenge them and almost always accept them. Compare a process where a trained officer independently assesses the evidence and can meaningfully change the recommendation. GDPR and AI Act assessments remain separate.",
-      "nuance": "Human review can matter for Article 22 but does not automatically remove an AI system from Annex III classification.",
-      "terms": {
-        "geautomatiseerde besluitvorming": "automated decision-making",
-        "menselijk toezicht": "human oversight"
-      },
-      "references": [
-        {
-          "source": "gdpr",
-          "location": "Art. 22; Recital 71"
-        },
-        {
-          "source": "ai",
-          "location": "Art. 6, 14, 26; Annex III(3)(a)–(b)"
-        },
-        {
-          "source": "omnibus",
-          "location": "Art. 1 (Art. 113 amendment)"
-        },
-        {
-          "source": "schufa",
-          "location": "Operative part"
-        }
-      ],
-      "questions": [
-        {
-          "id": "e03-1",
-          "statement": "Adding an examiner’s approval button automatically makes the decision non-automated under GDPR.",
-          "answer": false,
-          "explanation": "Actual meaningful involvement matters, not a nominal approval step.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 22(1); Recital 71"
-            }
-          ]
-        },
-        {
-          "id": "e03-2",
-          "statement": "An AI system evaluating learning outcomes can fall within Annex III even when an examiner reviews its output.",
-          "answer": true,
-          "explanation": "Human review does not itself settle Article 6 classification.",
-          "references": [
-            {
-              "source": "ai",
-              "location": "Art. 6; Annex III(3)(b)"
-            }
-          ]
-        },
-        {
-          "id": "e03-3",
-          "statement": "The delayed AI Act high-risk deadline suspends GDPR Article 22 for university grading.",
-          "answer": false,
-          "explanation": "GDPR applies independently.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 22"
-            },
-            {
-              "source": "omnibus",
-              "location": "Art. 1 (Art. 113 amendment)"
-            }
-          ]
-        },
-        {
-          "id": "e03-4",
-          "statement": "An automated score can fall under GDPR Article 22 if it effectively determines a significant final decision.",
-          "answer": true,
-          "explanation": "The SCHUFA judgment shows that a score can itself be an automated decision if it plays a determining role in the later decision.",
-          "references": [
-            {
-              "source": "schufa",
-              "location": "Operative part"
-            }
-          ]
-        },
-        {
-          "id": "e03-5",
-          "statement": "Meaningful human oversight is established solely by giving a staff member an approval button.",
-          "answer": false,
-          "explanation": "Actual ability and authority to assess and change the outcome matter.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 22"
-            }
-          ]
-        },
-        {
-          "id": "e03-6",
-          "statement": "A human-reviewed learning-outcome system can still fall within Annex III.",
-          "answer": true,
-          "explanation": "The listing and Article 6 conditions apply independently of human review.",
-          "references": [
-            {
-              "source": "ai",
-              "location": "Annex III(3), Art. 6"
-            }
-          ]
-        },
-        {
-          "id": "e03-7",
-          "statement": "An admissions officer's actual authority to reject an AI recommendation is relevant to assessing meaningful human involvement.",
-          "answer": true,
-          "explanation": "The practical role of the human decision-maker matters to whether the decision is solely automated.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 22"
-            }
-          ]
-        },
-        {
-          "id": "e03-8",
-          "statement": "Calling an AI grading tool's result a recommendation automatically takes the tool outside Annex III.",
-          "answer": false,
-          "explanation": "The actual intended purpose and Article 6 criteria matter, not the label 'advisory'.",
-          "references": [
-            {
-              "source": "ai",
-              "location": "Annex III(3), Art. 6"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "o01",
-      "module": "operations",
-      "title": "Procurement, cloud services and subprocessors",
-      "level": "Intermediate",
-      "objective": "Recognize controller duties and processor chains.",
-      "concepts": [
-        "When a supplier processes personal data on a controller's behalf, Article 28 requires a binding agreement. It covers instructions, confidentiality, security, assistance, and what happens to data at the end of the service.",
-        "A processor needs specific or general written authorization before engaging another processor. General authorization requires notice of intended changes and opportunity to object.",
-        "Where a supplier uses data for its own purposes, its role for that activity must be checked separately.",
-        "**Procurement starts with processing facts.** Identify data types, purposes, actual roles, hosting, remote support, subcontractors and deletion arrangements. Check whether the vendor uses inputs for its own training or product improvement. A contract label does not override actual activities.",
-        "**Article 28 contract contents.** Specify subject matter, duration, nature and purposes, data types, categories of people, instructions and applicable obligations. Check confidentiality, security, assistance with rights and breaches, audits, subprocessor authorization and end-of-service return or deletion. Subprocessor obligations must flow down.",
-        "**Verify changes.** Under general written authorization, the processor informs the controller of intended additions or replacements and allows objections. Determine whether new remote access or onward transfers require additional safeguards. Avoid signing redundant contracts when a valid arrangement already covers the actual processing, but reassess material changes.",
-        "**Check that the contract matches the service.** Compare the supplier's written obligations with actual security settings, retention, support access, subprocessors and new features. If the supplier uses data for its own purposes, assess that activity separately. A new AI feature may require changes to the agreement or risk assessment. The goal is a contract that accurately reflects what happens, not another signature for its own sake."
-      ],
-      "example": "A university procures cloud transcription. The vendor stores recordings in Europe, uses an overseas support firm and proposes using recordings to train its own model. Analyze hosting, remote support and model training separately. A processor agreement may cover transcription but cannot simply authorize the vendor's independent purpose as instructed processing.",
-      "nuance": "An EU server location is not proof that all processing, support or transfers stay within the EEA.",
-      "terms": {
-        "subverwerker": "subprocessor",
-        "verwerkersovereenkomst": "data processing agreement"
-      },
-      "references": [
-        {
-          "source": "gdpr",
-          "location": "Art. 28(2)–(4), 28(10), 32, 44; Recital 81"
-        },
-        {
-          "source": "transfer",
-          "location": "Remote access and separate importer criteria"
-        }
-      ],
-      "questions": [
-        {
-          "id": "o01-1",
-          "statement": "A processor can engage a subprocessor without any written authorization if it remains responsible for the service.",
-          "answer": false,
-          "explanation": "Article 28(2) requires specific or general written authorization.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 28(2)"
-            }
-          ]
-        },
-        {
-          "id": "o01-2",
-          "statement": "If a controller gives general written permission to use subprocessors, the processor must tell it about planned changes and give it a chance to object.",
-          "answer": true,
-          "explanation": "Article 28(2) requires notice of intended additions or replacements and an opportunity to object.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 28(2)"
-            }
-          ]
-        },
-        {
-          "id": "o01-3",
-          "statement": "An EU hosting address establishes that every remote support activity remains in the EEA.",
-          "answer": false,
-          "explanation": "Access arrangements and actual recipients must be checked separately.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 28, 44–49"
-            }
-          ]
-        },
-        {
-          "id": "o01-4",
-          "statement": "A processor must assist with individuals' rights as required under Article 28.",
-          "answer": true,
-          "explanation": "Article 28(3)(e) requires appropriate assistance.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 28(3)(e)"
-            }
-          ]
-        },
-        {
-          "id": "o01-5",
-          "statement": "A processor can retain all personal data for its own unrelated model training just because it has a DPA.",
-          "answer": false,
-          "explanation": "Own-purpose processing needs a separate role and lawfulness assessment.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 28(3), (10)"
-            }
-          ]
-        },
-        {
-          "id": "o01-6",
-          "statement": "Article 28 requires arrangements for return or deletion at the end of service, subject to applicable legal retention.",
-          "answer": true,
-          "explanation": "Article 28(3)(g) addresses this.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 28(3)(g)"
-            }
-          ]
-        },
-        {
-          "id": "o01-7",
-          "statement": "Under specific written authorization, adding a new subprocessor requires the applicable controller authorization.",
-          "answer": true,
-          "explanation": "Article 28(2) requires prior specific or general written authorization; specific authorization is not blanket permission.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 28(2)"
-            }
-          ]
-        },
-        {
-          "id": "o01-8",
-          "statement": "A processor agreement automatically makes a supplier's unrelated use of data for its own purposes part of the controller's instructions.",
-          "answer": false,
-          "explanation": "Assess the supplier's actual purpose separately. A contract label cannot make independent processing into instructed processing.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 28(10)"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "o02",
-      "module": "operations",
-      "title": "Staff monitoring, recruitment and health data",
-      "level": "Advanced",
-      "objective": "Apply GDPR and AI Act concepts to employment.",
-      "concepts": [
-        "Processing employee data needs a lawful basis and must be proportionate. Employees may feel unable to refuse a request from their employer, which can make freely given consent difficult.",
-        "Health and absence-related data may be special-category data; Dutch law contains limited exceptions. Do not infer unrestricted employer access.",
-        "AI for recruitment, selection or specified worker-management decisions is listed in Annex III(4); workplace emotion inference is generally prohibited subject to the medical/safety exception.",
-        "**Employment context.** Separate payroll, workplace safety, absence management, recruitment and monitoring. The legal basis depends on the purpose. Employment dependency may make consent unsuitable where refusal is not genuinely possible. A contract is not permission for unrelated tracking.",
-        "**Health data.** Employers need to distinguish necessary absence administration from medical diagnosis and treatment. Applicable Dutch rules restrict processing of health data; involve occupational health professionals where appropriate. UAVG Article 30 contains specific health-data exceptions, not unrestricted permission.",
-        "**AI employment systems.** Annex III(4) covers specified recruitment and worker-management uses, subject to Article 6. Biometric emotion inference at work is generally prohibited subject to the specified medical or safety exceptions. Dutch employment and participation rules can also be relevant; check the applicable process separately.",
-        "**Is employee monitoring really needed?** Compare team-level service statistics with continuous tracking of individual workers. Consider less intrusive alternatives, employee expectations, sensitive data, access, retention and possible mistakes. AI used in promotion or performance decisions may raise both GDPR and AI Act questions. Dutch employment and employee participation rules may also apply. A lawful basis for payroll does not automatically cover productivity tracking."
-      ],
-      "example": "A department proposes monitoring keystrokes to assess employee productivity and using an AI model to rank staff for promotion. Consider whether less intrusive evidence meets the purpose, the legal basis, fairness, transparency, the need for a DPIA and the AI Act classification. Distinguish the monitoring from ordinary payroll administration.",
-      "nuance": "High-risk obligations apply according to the updated calendar, while prohibited practices and GDPR already apply.",
-      "terms": {
-        "werknemersgegevens": "employee data",
-        "ziekteverzuim": "sickness absence"
-      },
-      "references": [
-        {
-          "source": "gdpr",
-          "location": "Art. 5–7, 9, 22, 35; Recital 43"
-        },
-        {
-          "source": "uavg",
-          "location": "Art. 30"
-        },
-        {
-          "source": "ai",
-          "location": "Art. 5(1)(f), 6; Annex III(4)"
-        },
-        {
-          "source": "omnibus",
-          "location": "Art. 1 (Art. 113 amendment)"
-        },
-        {
-          "source": "uavg",
-          "location": "Art. 30; applicable health-data conditions"
-        }
-      ],
-      "questions": [
-        {
-          "id": "o02-1",
-          "statement": "An employment contract makes any form of employee monitoring necessary for contract performance.",
-          "answer": false,
-          "explanation": "Necessity and proportionality must be established for the specific processing.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 5(1)(c), 6(1)(b)"
-            },
-            {
-              "source": "gdpr",
-              "location": "Recital 43 (interpretive context)"
-            }
-          ]
-        },
-        {
-          "id": "o02-2",
-          "statement": "AI intended to rank job applicants can be listed high-risk under the AI Act.",
-          "answer": true,
-          "explanation": "Recruitment and selection are included in Annex III(4)(a).",
-          "references": [
-            {
-              "source": "ai",
-              "location": "Art. 6; Annex III(4)(a)"
-            }
-          ]
-        },
-        {
-          "id": "o02-3",
-          "statement": "An employer’s legitimate interest alone is enough to process special-category health data.",
-          "answer": false,
-          "explanation": "An applicable Article 9 condition is also required.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 6, 9"
-            }
-          ]
-        },
-        {
-          "id": "o02-4",
-          "statement": "A lawful basis for processing employee payroll data does not automatically cover continuous monitoring of productivity.",
-          "answer": true,
-          "explanation": "The two activities have different purposes and need separate legal reasoning.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 5(1)(b), 6"
-            }
-          ]
-        },
-        {
-          "id": "o02-5",
-          "statement": "A staff member's signed consent automatically removes the employment power imbalance.",
-          "answer": false,
-          "explanation": "The actual conditions determine whether consent is freely given.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Recital 43, Art. 7"
-            }
-          ]
-        },
-        {
-          "id": "o02-6",
-          "statement": "AI intended for specified decisions about worker promotion can fall within Annex III(4).",
-          "answer": true,
-          "explanation": "Worker management uses are included in the annex, subject to classification rules.",
-          "references": [
-            {
-              "source": "ai",
-              "location": "Annex III(4), Art. 6"
-            },
-            {
-              "source": "gdpr",
-              "location": "Recital 43 (interpretive context)"
-            }
-          ]
-        },
-        {
-          "id": "o02-7",
-          "statement": "Team-level statistics that do not identify individual workers may be a less intrusive alternative to personal monitoring.",
-          "answer": true,
-          "explanation": "An effective non-identifying alternative is relevant to necessity and minimization.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 5(1)(c), 25"
-            }
-          ]
-        },
-        {
-          "id": "o02-8",
-          "statement": "An AI provider's claim of high accuracy alone establishes that a university may lawfully rank staff for promotion.",
-          "answer": false,
-          "explanation": "Lawfulness, necessity, fairness and applicable AI Act requirements must still be examined.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 5, 6, 35"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "o03",
-      "module": "operations",
-      "title": "Breaches, responsibilities and oversight",
-      "level": "Intermediate",
-      "objective": "Distinguish institutional accountability from specialist duties.",
-      "concepts": [
-        "A personal data breach can involve unauthorized access, unwanted changes or loss of access to data. Controllers must document breaches and notify the supervisory authority unless a risk to individuals is unlikely.",
-        "Where notification is required, the controller must notify without undue delay and, where feasible, within 72 hours after awareness. Processors notify controllers without undue delay.",
-        "The DPO advises and monitors independently. The controller remains accountable. A high-risk breach may also require communication to affected individuals.",
-        "**A breach is not just a cyberattack.** Misdirected emails, accidental deletion and unauthorized alteration can be breaches. Identify what happened, data categories, affected people, recipients, containment and potential consequences. Document facts and decisions even when authority notification is not required.",
-        "**Two thresholds.** Notify the supervisory authority unless a risk to individuals is unlikely; communicate to affected people when high risk is likely, subject to Article 34 exceptions. These are different thresholds. The controller should act without undue delay and, where feasible, within 72 hours after awareness for required authority notification; explain any delay.",
-        "**Responsibilities.** A processor informs the controller without undue delay after awareness. A DPO advises and monitors; the controller remains accountable. Internal staff should use the institutional reporting route promptly and not make legal notification decisions on their own outside their assigned responsibilities.",
-        "**What to do when a breach happens.** Contain it, preserve the relevant facts and report it promptly through the internal route. Find out whether personal data were involved, what happened and how people might be harmed. The controller assesses whether Articles 33 and 34 require reporting or communication. Article 33(4) allows information to be submitted in stages when necessary. Record what was known, what was done and why. Do not wait for perfect certainty before escalating."
-      ],
-      "example": "A staff member emails a spreadsheet with sensitive student accommodation details to an unintended external recipient. Contain the incident, assess whether the recipient accessed or deleted the file, identify affected people and possible consequences, and document the reasoning for notification and communication. A recipient's assurance is relevant but not automatically decisive.",
-      "nuance": "Not every security incident is a personal data breach, and not every breach requires notification. Internal reporting deadlines can be stricter.",
-      "terms": {
-        "datalek": "personal data breach",
-        "toezichthouder": "supervisory authority"
-      },
-      "references": [
-        {
-          "source": "gdpr",
-          "location": "Art. 4(12), 33–34, 37–39; Recitals 85–88, 97"
-        }
-      ],
-      "questions": [
-        {
-          "id": "o03-1",
-          "statement": "A controller must document personal data breaches even when notification to the authority is not required.",
-          "answer": true,
-          "explanation": "Article 33(5) requires documentation of breaches and relevant facts.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 33(5)"
-            },
-            {
-              "source": "gdpr",
-              "location": "Recital 85 (interpretive context)"
-            }
-          ]
-        },
-        {
-          "id": "o03-2",
-          "statement": "A processor has the same 72-hour statutory notification deadline to the authority as a controller.",
-          "answer": false,
-          "explanation": "The processor must notify the controller without undue delay; the controller assesses authority notification.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 33(1), 33(2)"
-            }
-          ]
-        },
-        {
-          "id": "o03-3",
-          "statement": "Appointing a DPO transfers the controller’s responsibility for compliance to the DPO.",
-          "answer": false,
-          "explanation": "The DPO advises and monitors; accountability remains with the controller.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 5(2), 24, 39"
-            }
-          ]
-        },
-        {
-          "id": "o03-4",
-          "statement": "A breach can require notification to the authority without requiring communication to the affected people.",
-          "answer": true,
-          "explanation": "Articles 33 and 34 use different thresholds: risk and high risk, respectively.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 33(1), 34(1)"
-            },
-            {
-              "source": "gdpr",
-              "location": "Recital 85 (interpretive context)"
-            }
-          ]
-        },
-        {
-          "id": "o03-5",
-          "statement": "A breach involving accidental alteration is outside the personal data breach definition.",
-          "answer": false,
-          "explanation": "The definition includes accidental or unlawful alteration.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 4(12)"
-            }
-          ]
-        },
-        {
-          "id": "o03-6",
-          "statement": "A notification made after 72 hours must include reasons for the delay where notification is required.",
-          "answer": true,
-          "explanation": "Article 33(1) expressly requires reasons when notification is not made within 72 hours.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 33(1)"
-            }
-          ]
-        },
-        {
-          "id": "o03-7",
-          "statement": "A required breach notification may provide information in phases when it cannot all be provided at the same time.",
-          "answer": true,
-          "explanation": "Article 33(4) allows phased provision without undue further delay.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 33(4)"
-            }
-          ]
-        },
-        {
-          "id": "o03-8",
-          "statement": "A controller must communicate every notified breach to all affected individuals regardless of the risk level.",
-          "answer": false,
-          "explanation": "Article 34 uses a high-risk threshold and specified exceptions, distinct from Article 33.",
-          "references": [
-            {
-              "source": "gdpr",
-              "location": "Art. 34"
-            },
-            {
-              "source": "gdpr",
-              "location": "Recital 85 (interpretive context)"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "r04",
       "module": "research",
       "title": "Planning a study: the data lifecycle",
@@ -9394,6 +8573,424 @@
             {
               "source": "gdpr",
               "location": "Art. 24, 38–39"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e01",
+      "module": "education",
+      "title": "Student records, examinations and retention",
+      "level": "Intermediate",
+      "objective": "Connect GDPR principles with Dutch education responsibilities.",
+      "concepts": [
+        "To administer students and exams, a university needs a clear purpose, a lawful basis, limits on access and rules about how long to keep the data.",
+        "WHW Articles 7.12 and 7.12b establish the examination board and its responsibilities. This does not grant unrestricted access to every student record.",
+        "Erasure requests must be assessed against relevant legal obligations and other exceptions, rather than handled automatically.",
+        "**Distinguish educational records.** Enrollment information, formal grade decisions, examination scripts, misconduct allegations, accommodation information and platform logs have different purposes and sensitivity. Define which legal task or duty supports each processing operation, and restrict access accordingly.",
+        "**Examination governance.** The WHW assigns responsibilities to examination boards. That does not grant blanket access to all information held about students. The board may need evidence relevant to a decision, while a teacher or administrator needs a different subset. Consider the distinction between formal decisions and working materials.",
+        "**Retention and rights.** Identify legal requirements, applicable institutional retention rules, appeal procedures and the necessity of retaining particular categories. A student request for erasure or access must be evaluated under GDPR, including relevant exceptions and other individuals' rights.",
+        "**A grade appeal is not the same as a GDPR request.** A student may challenge an exam result and also ask for access to their personal data. The examination board handles the academic issue under the applicable rules. The controller must also assess the privacy request. Follow both routes, protect other people's data and check the actual retention rules. Do not dismiss one request just because the other is already being handled."
+      ],
+      "example": "A student challenges a grade and requests access to their exam and related records. The university holds their submitted answers, the examiner's notes, other students' results and an internal decision record. Consider which material contains the student's personal data, whether other people's data need protection, and how the academic appeal differs from GDPR rights.",
+      "nuance": "Retention periods for exam scripts may depend on institutional schedules and other rules. Do not infer a single period from GDPR or WHW.",
+      "terms": {
+        "examencommissie": "examination board",
+        "tentamen": "examination"
+      },
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5, 6, 17(3), 32"
+        },
+        {
+          "source": "whw",
+          "location": "Art. 7.12, 7.12b"
+        },
+        {
+          "source": "whw",
+          "location": "Art. 7.12–7.12b"
+        }
+      ],
+      "questions": [
+        {
+          "id": "e01-1",
+          "statement": "An examination board's legal duties mean it can see all students' health information without checking whether it needs those details.",
+          "answer": false,
+          "explanation": "Access must be necessary for the board's actual task. The board does not have unrestricted access.",
+          "references": [
+            {
+              "source": "whw",
+              "location": "Art. 7.12, 7.12b"
+            },
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c), 9"
+            }
+          ]
+        },
+        {
+          "id": "e01-2",
+          "statement": "A student’s erasure request can be limited by an applicable statutory retention obligation.",
+          "answer": true,
+          "explanation": "Article 17(3)(b) may apply where processing is necessary to comply with a legal obligation.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 17(3)(b)"
+            }
+          ]
+        },
+        {
+          "id": "e01-3",
+          "statement": "The examination board has a statutory role in determining whether degree requirements are met.",
+          "answer": true,
+          "explanation": "This follows from WHW Article 7.12(2).",
+          "references": [
+            {
+              "source": "whw",
+              "location": "Art. 7.12(2)"
+            }
+          ]
+        },
+        {
+          "id": "e01-4",
+          "statement": "Examination records and platform activity logs can require different retention assessments.",
+          "answer": true,
+          "explanation": "Purpose and necessity are category-specific.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(e)"
+            }
+          ]
+        },
+        {
+          "id": "e01-5",
+          "statement": "An examination board's role automatically authorizes disclosure of unrelated medical details to all lecturers.",
+          "answer": false,
+          "explanation": "Access must be necessary for the purpose and special-category conditions must be satisfied.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c), 9"
+            }
+          ]
+        },
+        {
+          "id": "e01-6",
+          "statement": "An academic appeal and a GDPR access request are legally distinct procedures.",
+          "answer": true,
+          "explanation": "Academic review and Article 15 rights have different purposes.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 15"
+            }
+          ]
+        },
+        {
+          "id": "e01-7",
+          "statement": "An examination board should receive only the student data it needs for its assigned decision, even if more data are available.",
+          "answer": true,
+          "explanation": "Purpose limitation and minimization apply to the board's access.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c), 25"
+            }
+          ]
+        },
+        {
+          "id": "e01-8",
+          "statement": "A grade appeal automatically removes the student's GDPR access rights for the associated personal data.",
+          "answer": false,
+          "explanation": "The appeal and GDPR rights are distinct; applicable limitations need their own assessment.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 12, 15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e02",
+      "module": "education",
+      "title": "Learning analytics, proctoring and accommodations",
+      "level": "Advanced",
+      "objective": "Assess monitoring and sensitive student data.",
+      "concepts": [
+        "Learning analytics uses data about learning to identify patterns or make predictions. Remote proctoring means monitoring exams remotely. Both can involve profiling or systematic monitoring. A data protection impact assessment (DPIA) may be required if the processing is likely to create high risk for people.",
+        "Information about disability or health is special-category data. An applicable Article 9 condition is required; access must be minimized.",
+        "AI intended to detect prohibited behavior during tests is listed in Annex III(3)(d); Article 6 classification and the updated implementation calendar matter.",
+        "**Monitoring and inference.** Learning analytics may transform ordinary log data into behavioral predictions. Examine whether the inference relates to an individual, how reliable it is, who receives it and whether it affects grades or access to support. False signals and people being discouraged from acting freely are relevant privacy harms.",
+        "**Proctoring.** Consider the purpose, necessity, less intrusive exam designs, extent of recording, retention, access and impact on the home environment. A mandatory checkbox is not automatically free consent. High-risk processing may require a DPIA under GDPR independently of the AI Act timetable.",
+        "**Accommodations.** Health information is subject to Article 9. Staff may need to know the adjustment (such as extra time) rather than the diagnosis. Identify the applicable legal condition, including Dutch provisions when relevant, and avoid unnecessary disclosure.",
+        "**What could happen to a student?** A learning analytics tool predicts that a student is disengaged. The prediction might be wrong and influence how teachers treat them. Can students understand or challenge it? Are the data accurate for this purpose? Does the tool use information that indirectly reveals sensitive characteristics? Could a less intrusive support service work? Restrict access to accommodation information. A DPIA helps assess these questions but cannot replace a lawful basis."
+      ],
+      "example": "A proctoring tool flags frequent eye movement as potential misconduct. Students with certain disabilities may be disproportionately flagged. Compare automated flagging with an examiner's contextual evaluation and alternative exam arrangements. Distinguish technical performance, necessity, fairness and the legal effect of any final decision.",
+      "nuance": "Consent may be difficult to establish as freely given when students lack a genuine choice. Assess alternatives rather than assuming consent resolves monitoring risks.",
+      "terms": {
+        "leeranalyses": "learning analytics",
+        "bijzondere persoonsgegevens": "special-category personal data"
+      },
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5, 7, 9, 35; Recitals 43, 75, 91"
+        },
+        {
+          "source": "ai",
+          "location": "Art. 6; Annex III(3)(d)"
+        },
+        {
+          "source": "omnibus",
+          "location": "Art. 1 (Art. 113 amendment)"
+        }
+      ],
+      "questions": [
+        {
+          "id": "e02-1",
+          "statement": "Student disability information can count as special-category health data.",
+          "answer": true,
+          "explanation": "Information revealing physical or mental health is covered by Article 9.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(15), 9(1)"
+            }
+          ]
+        },
+        {
+          "id": "e02-2",
+          "statement": "A mandatory proctoring checkbox necessarily establishes freely given GDPR consent.",
+          "answer": false,
+          "explanation": "A lack of real choice can undermine consent.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(11), 7; Recital 43"
+            }
+          ]
+        },
+        {
+          "id": "e02-3",
+          "statement": "AI intended to monitor prohibited behavior during examinations is explicitly listed in Annex III.",
+          "answer": true,
+          "explanation": "Annex III(3)(d) lists this use; Article 6 and transition dates still matter.",
+          "references": [
+            {
+              "source": "ai",
+              "location": "Annex III(3)(d); Art. 6"
+            },
+            {
+              "source": "omnibus",
+              "location": "Art. 1 (Art. 113 amendment)"
+            }
+          ]
+        },
+        {
+          "id": "e02-4",
+          "statement": "An instructor may need accommodation instructions without needing the underlying medical diagnosis.",
+          "answer": true,
+          "explanation": "Minimization requires limiting data to what the purpose needs.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c), 9"
+            }
+          ]
+        },
+        {
+          "id": "e02-5",
+          "statement": "If a proctoring system detects misconduct very accurately, that alone proves the monitoring is proportionate.",
+          "answer": false,
+          "explanation": "Accuracy is only one consideration. Assess necessity, alternatives and the impact on students.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 35(7)"
+            }
+          ]
+        },
+        {
+          "id": "e02-6",
+          "statement": "GDPR DPIA requirements can apply before AI Act high-risk obligations become applicable.",
+          "answer": true,
+          "explanation": "The statutes have separate triggers and dates.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 35"
+            }
+          ]
+        },
+        {
+          "id": "e02-7",
+          "statement": "An incorrect prediction about a student can harm them even if the activity logs used to make it are accurate.",
+          "answer": true,
+          "explanation": "Predictions and their effects must be checked separately from the accuracy of the original data.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(a), (d)"
+            }
+          ]
+        },
+        {
+          "id": "e02-8",
+          "statement": "Completing a DPIA makes a monitoring activity lawful even if no valid Article 6 basis has been identified.",
+          "answer": false,
+          "explanation": "Risk assessment does not establish a lawful basis.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 6, 35"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e03",
+      "module": "education",
+      "title": "AI-assisted admissions and grading",
+      "level": "Advanced",
+      "objective": "Distinguish high-risk AI classification, human review and automated decisions.",
+      "concepts": [
+        "The AI Act lists certain education uses as potentially high-risk, including AI used to decide admission or evaluate learning outcomes (Annex III(3)). Article 6 sets the classification rules.",
+        "GDPR Article 22 applies to solely automated significant decisions, with specific exceptions and safeguards. A person who simply approves the AI result may not amount to genuine human involvement.",
+        "AI Act human oversight and GDPR automated-decision rules are separate requirements. High-risk application deadlines do not postpone GDPR.",
+        "**Assess the actual decision.** Identify whether AI produces advice, an intermediate score or a final outcome. Under GDPR Article 22, solely automated decisions with legal or similarly significant effects are subject to special restrictions and exceptions. Genuine human involvement requires actual authority and the ability to evaluate and change the outcome.",
+        "**Case law.** SCHUFA (C-634/21) demonstrates that an intermediate automated score can fall within Article 22 if it determines the subsequent decision in practice. The label 'recommendation' is not decisive. In education, assess how the examiner or admissions officer actually uses the result.",
+        "**High-risk classification is different.** Annex III(3) lists specified systems for educational access, learning outcomes, educational level and examination monitoring. Human review may reduce risks without automatically removing the system from Annex III. Check Article 6 and the amended dates.",
+        "**What makes human review meaningful?** A reviewer needs enough information and time to check the AI recommendation, spot errors and change the outcome. A signature is not enough if everyone simply accepts the result. Where Article 22 exceptions apply, further safeguards may be needed. Separately, assess whether the AI system is high-risk and when its obligations apply. Plan procurement and oversight with both laws in mind."
+      ],
+      "example": "A faculty uses an automated model to recommend admission decisions. Officers see scores but lack time or information to challenge them and almost always accept them. Compare a process where a trained officer independently assesses the evidence and can meaningfully change the recommendation. GDPR and AI Act assessments remain separate.",
+      "nuance": "Human review can matter for Article 22 but does not automatically remove an AI system from Annex III classification.",
+      "terms": {
+        "geautomatiseerde besluitvorming": "automated decision-making",
+        "menselijk toezicht": "human oversight"
+      },
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 22; Recital 71"
+        },
+        {
+          "source": "ai",
+          "location": "Art. 6, 14, 26; Annex III(3)(a)–(b)"
+        },
+        {
+          "source": "omnibus",
+          "location": "Art. 1 (Art. 113 amendment)"
+        },
+        {
+          "source": "schufa",
+          "location": "Operative part"
+        }
+      ],
+      "questions": [
+        {
+          "id": "e03-1",
+          "statement": "Adding an examiner’s approval button automatically makes the decision non-automated under GDPR.",
+          "answer": false,
+          "explanation": "Actual meaningful involvement matters, not a nominal approval step.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 22(1); Recital 71"
+            }
+          ]
+        },
+        {
+          "id": "e03-2",
+          "statement": "An AI system evaluating learning outcomes can fall within Annex III even when an examiner reviews its output.",
+          "answer": true,
+          "explanation": "Human review does not itself settle Article 6 classification.",
+          "references": [
+            {
+              "source": "ai",
+              "location": "Art. 6; Annex III(3)(b)"
+            }
+          ]
+        },
+        {
+          "id": "e03-3",
+          "statement": "The delayed AI Act high-risk deadline suspends GDPR Article 22 for university grading.",
+          "answer": false,
+          "explanation": "GDPR applies independently.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 22"
+            },
+            {
+              "source": "omnibus",
+              "location": "Art. 1 (Art. 113 amendment)"
+            }
+          ]
+        },
+        {
+          "id": "e03-4",
+          "statement": "An automated score can fall under GDPR Article 22 if it effectively determines a significant final decision.",
+          "answer": true,
+          "explanation": "The SCHUFA judgment shows that a score can itself be an automated decision if it plays a determining role in the later decision.",
+          "references": [
+            {
+              "source": "schufa",
+              "location": "Operative part"
+            }
+          ]
+        },
+        {
+          "id": "e03-5",
+          "statement": "Meaningful human oversight is established solely by giving a staff member an approval button.",
+          "answer": false,
+          "explanation": "Actual ability and authority to assess and change the outcome matter.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 22"
+            }
+          ]
+        },
+        {
+          "id": "e03-6",
+          "statement": "A human-reviewed learning-outcome system can still fall within Annex III.",
+          "answer": true,
+          "explanation": "The listing and Article 6 conditions apply independently of human review.",
+          "references": [
+            {
+              "source": "ai",
+              "location": "Annex III(3), Art. 6"
+            }
+          ]
+        },
+        {
+          "id": "e03-7",
+          "statement": "An admissions officer's actual authority to reject an AI recommendation is relevant to assessing meaningful human involvement.",
+          "answer": true,
+          "explanation": "The practical role of the human decision-maker matters to whether the decision is solely automated.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 22"
+            }
+          ]
+        },
+        {
+          "id": "e03-8",
+          "statement": "Calling an AI grading tool's result a recommendation automatically takes the tool outside Annex III.",
+          "answer": false,
+          "explanation": "The actual intended purpose and Article 6 criteria matter, not the label 'advisory'.",
+          "references": [
+            {
+              "source": "ai",
+              "location": "Annex III(3), Art. 6"
             }
           ]
         }
@@ -10298,6 +9895,1316 @@
           "statement": "A data representative should personally take over all exam, legal and security decisions.",
           "answer": false,
           "explanation": "The controller and designated decision-makers retain their responsibilities.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 24, 38–39"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o01",
+      "module": "operations",
+      "title": "Procurement, cloud services and subprocessors",
+      "level": "Intermediate",
+      "objective": "Recognize controller duties and processor chains.",
+      "concepts": [
+        "When a supplier processes personal data on a controller's behalf, Article 28 requires a binding agreement. It covers instructions, confidentiality, security, assistance, and what happens to data at the end of the service.",
+        "A processor needs specific or general written authorization before engaging another processor. General authorization requires notice of intended changes and opportunity to object.",
+        "Where a supplier uses data for its own purposes, its role for that activity must be checked separately.",
+        "**Procurement starts with processing facts.** Identify data types, purposes, actual roles, hosting, remote support, subcontractors and deletion arrangements. Check whether the vendor uses inputs for its own training or product improvement. A contract label does not override actual activities.",
+        "**Article 28 contract contents.** Specify subject matter, duration, nature and purposes, data types, categories of people, instructions and applicable obligations. Check confidentiality, security, assistance with rights and breaches, audits, subprocessor authorization and end-of-service return or deletion. Subprocessor obligations must flow down.",
+        "**Verify changes.** Under general written authorization, the processor informs the controller of intended additions or replacements and allows objections. Determine whether new remote access or onward transfers require additional safeguards. Avoid signing redundant contracts when a valid arrangement already covers the actual processing, but reassess material changes.",
+        "**Check that the contract matches the service.** Compare the supplier's written obligations with actual security settings, retention, support access, subprocessors and new features. If the supplier uses data for its own purposes, assess that activity separately. A new AI feature may require changes to the agreement or risk assessment. The goal is a contract that accurately reflects what happens, not another signature for its own sake."
+      ],
+      "example": "A university procures cloud transcription. The vendor stores recordings in Europe, uses an overseas support firm and proposes using recordings to train its own model. Analyze hosting, remote support and model training separately. A processor agreement may cover transcription but cannot simply authorize the vendor's independent purpose as instructed processing.",
+      "nuance": "An EU server location is not proof that all processing, support or transfers stay within the EEA.",
+      "terms": {
+        "subverwerker": "subprocessor",
+        "verwerkersovereenkomst": "data processing agreement"
+      },
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 28(2)–(4), 28(10), 32, 44; Recital 81"
+        },
+        {
+          "source": "transfer",
+          "location": "Remote access and separate importer criteria"
+        }
+      ],
+      "questions": [
+        {
+          "id": "o01-1",
+          "statement": "A processor can engage a subprocessor without any written authorization if it remains responsible for the service.",
+          "answer": false,
+          "explanation": "Article 28(2) requires specific or general written authorization.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28(2)"
+            }
+          ]
+        },
+        {
+          "id": "o01-2",
+          "statement": "If a controller gives general written permission to use subprocessors, the processor must tell it about planned changes and give it a chance to object.",
+          "answer": true,
+          "explanation": "Article 28(2) requires notice of intended additions or replacements and an opportunity to object.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28(2)"
+            }
+          ]
+        },
+        {
+          "id": "o01-3",
+          "statement": "An EU hosting address establishes that every remote support activity remains in the EEA.",
+          "answer": false,
+          "explanation": "Access arrangements and actual recipients must be checked separately.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28, 44–49"
+            }
+          ]
+        },
+        {
+          "id": "o01-4",
+          "statement": "A processor must assist with individuals' rights as required under Article 28.",
+          "answer": true,
+          "explanation": "Article 28(3)(e) requires appropriate assistance.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28(3)(e)"
+            }
+          ]
+        },
+        {
+          "id": "o01-5",
+          "statement": "A processor can retain all personal data for its own unrelated model training just because it has a DPA.",
+          "answer": false,
+          "explanation": "Own-purpose processing needs a separate role and lawfulness assessment.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28(3), (10)"
+            }
+          ]
+        },
+        {
+          "id": "o01-6",
+          "statement": "Article 28 requires arrangements for return or deletion at the end of service, subject to applicable legal retention.",
+          "answer": true,
+          "explanation": "Article 28(3)(g) addresses this.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28(3)(g)"
+            }
+          ]
+        },
+        {
+          "id": "o01-7",
+          "statement": "Under specific written authorization, adding a new subprocessor requires the applicable controller authorization.",
+          "answer": true,
+          "explanation": "Article 28(2) requires prior specific or general written authorization; specific authorization is not blanket permission.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28(2)"
+            }
+          ]
+        },
+        {
+          "id": "o01-8",
+          "statement": "A processor agreement automatically makes a supplier's unrelated use of data for its own purposes part of the controller's instructions.",
+          "answer": false,
+          "explanation": "Assess the supplier's actual purpose separately. A contract label cannot make independent processing into instructed processing.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28(10)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o02",
+      "module": "operations",
+      "title": "Staff monitoring, recruitment and health data",
+      "level": "Advanced",
+      "objective": "Apply GDPR and AI Act concepts to employment.",
+      "concepts": [
+        "Processing employee data needs a lawful basis and must be proportionate. Employees may feel unable to refuse a request from their employer, which can make freely given consent difficult.",
+        "Health and absence-related data may be special-category data; Dutch law contains limited exceptions. Do not infer unrestricted employer access.",
+        "AI for recruitment, selection or specified worker-management decisions is listed in Annex III(4); workplace emotion inference is generally prohibited subject to the medical/safety exception.",
+        "**Employment context.** Separate payroll, workplace safety, absence management, recruitment and monitoring. The legal basis depends on the purpose. Employment dependency may make consent unsuitable where refusal is not genuinely possible. A contract is not permission for unrelated tracking.",
+        "**Health data.** Employers need to distinguish necessary absence administration from medical diagnosis and treatment. Applicable Dutch rules restrict processing of health data; involve occupational health professionals where appropriate. UAVG Article 30 contains specific health-data exceptions, not unrestricted permission.",
+        "**AI employment systems.** Annex III(4) covers specified recruitment and worker-management uses, subject to Article 6. Biometric emotion inference at work is generally prohibited subject to the specified medical or safety exceptions. Dutch employment and participation rules can also be relevant; check the applicable process separately.",
+        "**Is employee monitoring really needed?** Compare team-level service statistics with continuous tracking of individual workers. Consider less intrusive alternatives, employee expectations, sensitive data, access, retention and possible mistakes. AI used in promotion or performance decisions may raise both GDPR and AI Act questions. Dutch employment and employee participation rules may also apply. A lawful basis for payroll does not automatically cover productivity tracking."
+      ],
+      "example": "A department proposes monitoring keystrokes to assess employee productivity and using an AI model to rank staff for promotion. Consider whether less intrusive evidence meets the purpose, the legal basis, fairness, transparency, the need for a DPIA and the AI Act classification. Distinguish the monitoring from ordinary payroll administration.",
+      "nuance": "High-risk obligations apply according to the updated calendar, while prohibited practices and GDPR already apply.",
+      "terms": {
+        "werknemersgegevens": "employee data",
+        "ziekteverzuim": "sickness absence"
+      },
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5–7, 9, 22, 35; Recital 43"
+        },
+        {
+          "source": "uavg",
+          "location": "Art. 30"
+        },
+        {
+          "source": "ai",
+          "location": "Art. 5(1)(f), 6; Annex III(4)"
+        },
+        {
+          "source": "omnibus",
+          "location": "Art. 1 (Art. 113 amendment)"
+        },
+        {
+          "source": "uavg",
+          "location": "Art. 30; applicable health-data conditions"
+        }
+      ],
+      "questions": [
+        {
+          "id": "o02-1",
+          "statement": "An employment contract makes any form of employee monitoring necessary for contract performance.",
+          "answer": false,
+          "explanation": "Necessity and proportionality must be established for the specific processing.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c), 6(1)(b)"
+            },
+            {
+              "source": "gdpr",
+              "location": "Recital 43 (interpretive context)"
+            }
+          ]
+        },
+        {
+          "id": "o02-2",
+          "statement": "AI intended to rank job applicants can be listed high-risk under the AI Act.",
+          "answer": true,
+          "explanation": "Recruitment and selection are included in Annex III(4)(a).",
+          "references": [
+            {
+              "source": "ai",
+              "location": "Art. 6; Annex III(4)(a)"
+            }
+          ]
+        },
+        {
+          "id": "o02-3",
+          "statement": "An employer’s legitimate interest alone is enough to process special-category health data.",
+          "answer": false,
+          "explanation": "An applicable Article 9 condition is also required.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 6, 9"
+            }
+          ]
+        },
+        {
+          "id": "o02-4",
+          "statement": "A lawful basis for processing employee payroll data does not automatically cover continuous monitoring of productivity.",
+          "answer": true,
+          "explanation": "The two activities have different purposes and need separate legal reasoning.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(b), 6"
+            }
+          ]
+        },
+        {
+          "id": "o02-5",
+          "statement": "A staff member's signed consent automatically removes the employment power imbalance.",
+          "answer": false,
+          "explanation": "The actual conditions determine whether consent is freely given.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Recital 43, Art. 7"
+            }
+          ]
+        },
+        {
+          "id": "o02-6",
+          "statement": "AI intended for specified decisions about worker promotion can fall within Annex III(4).",
+          "answer": true,
+          "explanation": "Worker management uses are included in the annex, subject to classification rules.",
+          "references": [
+            {
+              "source": "ai",
+              "location": "Annex III(4), Art. 6"
+            },
+            {
+              "source": "gdpr",
+              "location": "Recital 43 (interpretive context)"
+            }
+          ]
+        },
+        {
+          "id": "o02-7",
+          "statement": "Team-level statistics that do not identify individual workers may be a less intrusive alternative to personal monitoring.",
+          "answer": true,
+          "explanation": "An effective non-identifying alternative is relevant to necessity and minimization.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c), 25"
+            }
+          ]
+        },
+        {
+          "id": "o02-8",
+          "statement": "An AI provider's claim of high accuracy alone establishes that a university may lawfully rank staff for promotion.",
+          "answer": false,
+          "explanation": "Lawfulness, necessity, fairness and applicable AI Act requirements must still be examined.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5, 6, 35"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o03",
+      "module": "operations",
+      "title": "Breaches, responsibilities and oversight",
+      "level": "Intermediate",
+      "objective": "Distinguish institutional accountability from specialist duties.",
+      "concepts": [
+        "A personal data breach can involve unauthorized access, unwanted changes or loss of access to data. Controllers must document breaches and notify the supervisory authority unless a risk to individuals is unlikely.",
+        "Where notification is required, the controller must notify without undue delay and, where feasible, within 72 hours after awareness. Processors notify controllers without undue delay.",
+        "The DPO advises and monitors independently. The controller remains accountable. A high-risk breach may also require communication to affected individuals.",
+        "**A breach is not just a cyberattack.** Misdirected emails, accidental deletion and unauthorized alteration can be breaches. Identify what happened, data categories, affected people, recipients, containment and potential consequences. Document facts and decisions even when authority notification is not required.",
+        "**Two thresholds.** Notify the supervisory authority unless a risk to individuals is unlikely; communicate to affected people when high risk is likely, subject to Article 34 exceptions. These are different thresholds. The controller should act without undue delay and, where feasible, within 72 hours after awareness for required authority notification; explain any delay.",
+        "**Responsibilities.** A processor informs the controller without undue delay after awareness. A DPO advises and monitors; the controller remains accountable. Internal staff should use the institutional reporting route promptly and not make legal notification decisions on their own outside their assigned responsibilities.",
+        "**What to do when a breach happens.** Contain it, preserve the relevant facts and report it promptly through the internal route. Find out whether personal data were involved, what happened and how people might be harmed. The controller assesses whether Articles 33 and 34 require reporting or communication. Article 33(4) allows information to be submitted in stages when necessary. Record what was known, what was done and why. Do not wait for perfect certainty before escalating."
+      ],
+      "example": "A staff member emails a spreadsheet with sensitive student accommodation details to an unintended external recipient. Contain the incident, assess whether the recipient accessed or deleted the file, identify affected people and possible consequences, and document the reasoning for notification and communication. A recipient's assurance is relevant but not automatically decisive.",
+      "nuance": "Not every security incident is a personal data breach, and not every breach requires notification. Internal reporting deadlines can be stricter.",
+      "terms": {
+        "datalek": "personal data breach",
+        "toezichthouder": "supervisory authority"
+      },
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 4(12), 33–34, 37–39; Recitals 85–88, 97"
+        }
+      ],
+      "questions": [
+        {
+          "id": "o03-1",
+          "statement": "A controller must document personal data breaches even when notification to the authority is not required.",
+          "answer": true,
+          "explanation": "Article 33(5) requires documentation of breaches and relevant facts.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 33(5)"
+            },
+            {
+              "source": "gdpr",
+              "location": "Recital 85 (interpretive context)"
+            }
+          ]
+        },
+        {
+          "id": "o03-2",
+          "statement": "A processor has the same 72-hour statutory notification deadline to the authority as a controller.",
+          "answer": false,
+          "explanation": "The processor must notify the controller without undue delay; the controller assesses authority notification.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 33(1), 33(2)"
+            }
+          ]
+        },
+        {
+          "id": "o03-3",
+          "statement": "Appointing a DPO transfers the controller’s responsibility for compliance to the DPO.",
+          "answer": false,
+          "explanation": "The DPO advises and monitors; accountability remains with the controller.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(2), 24, 39"
+            }
+          ]
+        },
+        {
+          "id": "o03-4",
+          "statement": "A breach can require notification to the authority without requiring communication to the affected people.",
+          "answer": true,
+          "explanation": "Articles 33 and 34 use different thresholds: risk and high risk, respectively.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 33(1), 34(1)"
+            },
+            {
+              "source": "gdpr",
+              "location": "Recital 85 (interpretive context)"
+            }
+          ]
+        },
+        {
+          "id": "o03-5",
+          "statement": "A breach involving accidental alteration is outside the personal data breach definition.",
+          "answer": false,
+          "explanation": "The definition includes accidental or unlawful alteration.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(12)"
+            }
+          ]
+        },
+        {
+          "id": "o03-6",
+          "statement": "A notification made after 72 hours must include reasons for the delay where notification is required.",
+          "answer": true,
+          "explanation": "Article 33(1) expressly requires reasons when notification is not made within 72 hours.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 33(1)"
+            }
+          ]
+        },
+        {
+          "id": "o03-7",
+          "statement": "A required breach notification may provide information in phases when it cannot all be provided at the same time.",
+          "answer": true,
+          "explanation": "Article 33(4) allows phased provision without undue further delay.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 33(4)"
+            }
+          ]
+        },
+        {
+          "id": "o03-8",
+          "statement": "A controller must communicate every notified breach to all affected individuals regardless of the risk level.",
+          "answer": false,
+          "explanation": "Article 34 uses a high-risk threshold and specified exceptions, distinct from Article 33.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 34"
+            },
+            {
+              "source": "gdpr",
+              "location": "Recital 85 (interpretive context)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o04",
+      "module": "operations",
+      "title": "Employee records and access management",
+      "level": "Applied professional study",
+      "objective": "Separate HR purposes and limit access to employee information.",
+      "concepts": [
+        "Payroll, personnel administration, training and performance evaluation serve different purposes. A basis for payroll does not automatically cover all other activities.",
+        "Give HR staff, managers and administrators only the information needed for their work. Review shared folders, access groups and permissions when someone changes roles or leaves.",
+        "Keep records according to the purpose and applicable legal and institutional requirements. Explain relevant processing to staff."
+      ],
+      "example": "A line manager requests access to complete HR files for everyone in a department. Identify which fields are actually needed for management tasks.",
+      "nuance": "Distinguish lawful access from the technical ability to open a file.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5–6, 9, 25, 32; Recitals 39, 43, 78"
+        }
+      ],
+      "questions": [
+        {
+          "id": "o04-1",
+          "statement": "Payroll and performance monitoring can require different lawful bases.",
+          "answer": true,
+          "explanation": "Each purpose and actual processing operation needs assessment.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 6"
+            }
+          ]
+        },
+        {
+          "id": "o04-2",
+          "statement": "A manager's position automatically justifies access to every employee record.",
+          "answer": false,
+          "explanation": "Access must be necessary for the assigned task.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c), 25(2)"
+            }
+          ]
+        },
+        {
+          "id": "o04-3",
+          "statement": "Access permissions should be reviewed when employees change jobs.",
+          "answer": true,
+          "explanation": "This supports security and data protection by default.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 25, 32"
+            }
+          ]
+        },
+        {
+          "id": "o04-4",
+          "statement": "A single retention period for all HR records is required by GDPR.",
+          "answer": false,
+          "explanation": "Retention depends on purpose and applicable rules.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(e)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o05",
+      "module": "operations",
+      "title": "Recruitment and AI-assisted selection",
+      "level": "Applied professional study",
+      "objective": "Assess applicant data and AI-supported hiring decisions.",
+      "concepts": [
+        "Collect information relevant to the position. If you collect additional information from other sources, consider necessity, fairness and applicable Article 14 duties.",
+        "AI intended to analyze applications, filter candidates or evaluate them appears in Annex III. Assess the actual intended purpose and Article 6 conditions, including timing of applicable obligations.",
+        "If a score determines a significant decision without meaningful human involvement, assess Article 22. Check who can challenge or override the recommendation and how applicants are informed."
+      ],
+      "example": "A hiring committee uses an AI ranking tool to automatically discard applicants below a threshold. Examine classification, human review and the lawful handling of applicant records.",
+      "nuance": "A supplier's claim that its AI is unbiased is not sufficient evidence for lawful use.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5–6, 9, 13–14, 22, 35; Recital 71"
+        },
+        {
+          "source": "ai_current",
+          "location": "Art. 6, 26; Annex III(4)(a)"
+        }
+      ],
+      "questions": [
+        {
+          "id": "o05-1",
+          "statement": "AI intended to filter job applications is a listed employment use.",
+          "answer": true,
+          "explanation": "Annex III includes recruitment and selection.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Annex III(4)(a)"
+            }
+          ]
+        },
+        {
+          "id": "o05-2",
+          "statement": "Information from public profiles can be collected without considering GDPR.",
+          "answer": false,
+          "explanation": "Public availability is not a general exemption.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5–6, 14"
+            }
+          ]
+        },
+        {
+          "id": "o05-3",
+          "statement": "An automatic rejection can raise Article 22 issues.",
+          "answer": true,
+          "explanation": "Assess whether the decision is solely automated and legally or similarly significant.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 22"
+            }
+          ]
+        },
+        {
+          "id": "o05-4",
+          "statement": "The vendor's compliance makes all university deployer duties disappear.",
+          "answer": false,
+          "explanation": "Provider and deployer duties are separate.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 26"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o06",
+      "module": "operations",
+      "title": "Employee sickness, occupational health and absence",
+      "level": "Applied professional study",
+      "objective": "Keep medical information separate from necessary absence management.",
+      "concepts": [
+        "When an employee reports sick, the employer may process necessary information for absence management within applicable Dutch rules. Do not routinely ask for or record a diagnosis or cause of illness.",
+        "The occupational physician or occupational health service handles medical information within its professional responsibilities. The employer may receive appropriate work-related information within the applicable rules, not the full medical file.",
+        "Restrict access to absence records, check the external system's role and avoid putting sensitive details in general team calendars or administrative notes."
+      ],
+      "example": "An employee tells a manager about a diagnosis. The manager wants to include it in a shared absence spreadsheet. Assess whether the information can lawfully be recorded and who needs access.",
+      "nuance": "Volunteering a diagnosis does not automatically authorize an employer to record it.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5–6, 9; Recital 51"
+        },
+        {
+          "source": "uavg",
+          "location": "Art. 30"
+        },
+        {
+          "source": "ap_absence",
+          "location": "Permitted information at sickness reporting"
+        }
+      ],
+      "questions": [
+        {
+          "id": "o06-1",
+          "statement": "An employer can routinely record a diagnosis just because the employee volunteers it.",
+          "answer": false,
+          "explanation": "Dutch employment health-data rules limit what the employer may process.",
+          "references": [
+            {
+              "source": "ap_absence",
+              "location": "Rules when employees report sick"
+            }
+          ]
+        },
+        {
+          "id": "o06-2",
+          "statement": "Occupational medical records and employer absence administration serve different purposes.",
+          "answer": true,
+          "explanation": "Access and responsibilities differ.",
+          "references": [
+            {
+              "source": "uavg",
+              "location": "Art. 30"
+            }
+          ]
+        },
+        {
+          "id": "o06-3",
+          "statement": "A manager may need limited information about work arrangements rather than medical details.",
+          "answer": true,
+          "explanation": "Limit processing to the necessary work-related information.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c), 9"
+            }
+          ]
+        },
+        {
+          "id": "o06-4",
+          "statement": "A legitimate interest alone is enough to process all employee health data.",
+          "answer": false,
+          "explanation": "A valid Article 9 exception is also required.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 6, 9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o07",
+      "module": "operations",
+      "title": "Employee monitoring and participation rights",
+      "level": "Applied professional study",
+      "objective": "Assess monitoring before introducing a workplace tool.",
+      "concepts": [
+        "Start with the problem: security, service delivery or performance. Consider less intrusive approaches before tracking individual keystrokes, messages or activity.",
+        "Explain the purpose, data, access, retention and consequences to employees. Assess proportionality and likely high risk. Check Dutch employee participation requirements through the appropriate governance route.",
+        "Certain AI worker-management uses are listed in Annex III. Biometric emotion inference at work is generally prohibited within Article 5(1)(f), except for medical or safety reasons."
+      ],
+      "example": "Management proposes a dashboard that ranks employees by keyboard activity. Ask whether team-level service measures could meet the goal and involve the relevant participation body and specialists.",
+      "nuance": "Where the Dutch Works Councils Act applies, Article 27 can require works council consent. Check the university's actual participation arrangements; this does not replace GDPR.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5–6, 13, 35; Recitals 43, 75, 91"
+        },
+        {
+          "source": "ai_current",
+          "location": "Art. 5(1)(f), 6; Annex III(4)(b)"
+        },
+        {
+          "source": "ap_employment",
+          "location": "Necessity, privacy and consultation"
+        },
+        {
+          "source": "ap_or",
+          "location": "WOR Art. 27(1)(l); applicable works council consent"
+        }
+      ],
+      "questions": [
+        {
+          "id": "o07-1",
+          "statement": "Individual monitoring needs assessment of necessity and less intrusive alternatives.",
+          "answer": true,
+          "explanation": "The purpose and impact must justify the processing.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(c), 35"
+            }
+          ]
+        },
+        {
+          "id": "o07-2",
+          "statement": "A signed employee consent form automatically makes continuous monitoring lawful.",
+          "answer": false,
+          "explanation": "Dependency may prevent free consent; other rules still apply.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 7; Recital 43"
+            }
+          ]
+        },
+        {
+          "id": "o07-3",
+          "statement": "Applicable Dutch participation requirements are separate from GDPR lawfulness.",
+          "answer": true,
+          "explanation": "They may require their own consultation or consent process.",
+          "references": [
+            {
+              "source": "ap_or",
+              "location": "Works council consent"
+            }
+          ]
+        },
+        {
+          "id": "o07-4",
+          "statement": "An ordinary productivity goal automatically creates a medical or safety exception to workplace emotion inference.",
+          "answer": false,
+          "explanation": "The exception is limited to medical or safety reasons.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 5(1)(f)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o08",
+      "module": "operations",
+      "title": "Procurement intake: ask the right questions first",
+      "level": "Applied professional study",
+      "objective": "Collect facts before deciding which assessments or agreements are needed.",
+      "concepts": [
+        "Define the service and why it is needed. List personal data, people affected, recipients, actual access, storage, support locations, subprocessors, retention and independent vendor uses.",
+        "Check whether the institution already has an approved service, assessment or agreement that covers this use. Compare its scope with the proposal rather than duplicating documents.",
+        "Route open questions to the relevant decision-makers: process owner, information manager, procurement, legal, privacy and IT security. The coordinator records facts and actions but does not inherit their legal or technical decisions."
+      ],
+      "example": "A department asks for a DPA for a new survey tool without saying what information it will collect. Start by obtaining the missing processing facts.",
+      "nuance": "Not every procurement involves a processor or personal data. Establish the facts first.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 4(7)–(8), 5, 24–25, 28, 32, 35, 44; Recitals 78, 81"
+        }
+      ],
+      "questions": [
+        {
+          "id": "o08-1",
+          "statement": "A DPA is required for every purchase regardless of processing.",
+          "answer": false,
+          "explanation": "Article 28 applies when a supplier acts as a processor.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(8), 28"
+            }
+          ]
+        },
+        {
+          "id": "o08-2",
+          "statement": "Actual remote access and vendor purposes matter at intake.",
+          "answer": true,
+          "explanation": "They affect roles, transfers and security.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28, 32, 44"
+            }
+          ]
+        },
+        {
+          "id": "o08-3",
+          "statement": "A valid existing assessment should be checked before commissioning another one.",
+          "answer": true,
+          "explanation": "Accountability concerns actual coverage, not duplicate paperwork.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(2), 24"
+            }
+          ]
+        },
+        {
+          "id": "o08-4",
+          "statement": "A coordinator must personally resolve every security and legal question.",
+          "answer": false,
+          "explanation": "The controller and responsible specialists retain their functions.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 24, 32, 38–39"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o09",
+      "module": "operations",
+      "title": "Reviewing a data processing agreement",
+      "level": "Applied professional study",
+      "objective": "Check scope, obligations and whether the document matches the service.",
+      "concepts": [
+        "Identify the actual processor relationship and compare the agreement with the service description. Check subject matter, duration, nature, purpose, data types and categories of people.",
+        "Review instructions, confidentiality, security, subprocessor authorization, assistance with rights and breaches, audits, and return or deletion. Check how obligations reach subprocessors.",
+        "If the contract and service do not match, identify the material gaps and refer them to the responsible legal and privacy specialists. An accurate existing agreement can cover multiple departments if its scope does so."
+      ],
+      "example": "A supplier offers a standard DPA for transcription but its service description says recordings may be used for unrelated model improvement. Flag the separate purpose and role issue.",
+      "nuance": "A DPA is an agreement governing processing on behalf of a controller, not permission for unrelated vendor use.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 28–29, 32; Recital 81"
+        }
+      ],
+      "questions": [
+        {
+          "id": "o09-1",
+          "statement": "An Article 28 agreement needs to describe the actual processing.",
+          "answer": true,
+          "explanation": "Article 28(3) specifies the processing details and terms.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28(3)"
+            }
+          ]
+        },
+        {
+          "id": "o09-2",
+          "statement": "An existing DPA is automatically invalid when another department starts using the covered service.",
+          "answer": false,
+          "explanation": "Check its actual scope and arrangements.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28(3)"
+            }
+          ]
+        },
+        {
+          "id": "o09-3",
+          "statement": "Assistance with individual rights and security obligations belongs in the processor arrangement.",
+          "answer": true,
+          "explanation": "Article 28 sets those assistance duties.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28(3)(e)–(f)"
+            }
+          ]
+        },
+        {
+          "id": "o09-4",
+          "statement": "Signing a DPA automatically authorizes the vendor's unrelated training purpose.",
+          "answer": false,
+          "explanation": "Independent purposes require a separate role and lawfulness analysis.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28(10)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o10",
+      "module": "operations",
+      "title": "Subprocessor changes and international access",
+      "level": "Applied professional study",
+      "objective": "Review changes to the supplier chain and transfer arrangements.",
+      "concepts": [
+        "Identify who the proposed subprocessor is, what it will do, what data it can access and from where. A support provider can matter even if the primary server is in Europe.",
+        "Under general written authorization, the processor must tell the controller about intended changes and give it an opportunity to object. Specific authorization requires the appropriate approval.",
+        "Review security and Chapter V where applicable. Inform the person responsible for maintaining the agreement or associated records when changes affect them."
+      ],
+      "example": "A vendor adds a support company in a non-EEA country. Its main data center stays in Europe. Establish whether the support company accesses personal data and which safeguards apply.",
+      "nuance": "Do not assume every change requires a new DPA; check notice, existing terms, actual risk and transfer coverage.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 28(2)–(4), 32, 44–49; Recitals 81, 101–108"
+        },
+        {
+          "source": "transfer",
+          "location": "Separate importer and remote access"
+        }
+      ],
+      "questions": [
+        {
+          "id": "o10-1",
+          "statement": "General authorization means the processor never needs to notify the controller of changes.",
+          "answer": false,
+          "explanation": "Article 28(2) requires notice and an opportunity to object.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28(2)"
+            }
+          ]
+        },
+        {
+          "id": "o10-2",
+          "statement": "An overseas support company can receive personal data through remote access.",
+          "answer": true,
+          "explanation": "Access by a distinct recipient may be a transfer.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 44"
+            }
+          ]
+        },
+        {
+          "id": "o10-3",
+          "statement": "Corresponding data protection duties must flow down to subprocessors.",
+          "answer": true,
+          "explanation": "Article 28(4) requires this.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28(4)"
+            }
+          ]
+        },
+        {
+          "id": "o10-4",
+          "statement": "A European server location alone proves all supplier access is within the EEA.",
+          "answer": false,
+          "explanation": "Check actual entities and access routes.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 44"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o11",
+      "module": "operations",
+      "title": "Cloud services, retention and security evidence",
+      "level": "Applied professional study",
+      "objective": "Compare supplier promises with actual technical and organizational controls.",
+      "concepts": [
+        "Ask how the service separates accounts, manages administrators, limits access, encrypts data, records events and restores backups. Assess controls in relation to the data and risks.",
+        "Check retention settings and what deletion means for active data, logs, backups and subprocessors. End-of-service return or deletion should match the agreement and applicable retention law.",
+        "Security specialists assess technical evidence. The process owner establishes the operational need. A certificate or marketing statement can support review but does not replace an assessment of the actual service."
+      ],
+      "example": "A cloud supplier promises deletion when an account is closed but keeps backups for a further period. Ask about access restrictions, expiry and how the contract reflects that arrangement.",
+      "nuance": "Avoid demanding technically impossible immediate deletion from every backup without evaluating the actual risk and obligations.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5(1)(e)–(f), 25, 28, 32; Recitals 78, 83"
+        }
+      ],
+      "questions": [
+        {
+          "id": "o11-1",
+          "statement": "A security certificate automatically proves every proposed processing use is lawful.",
+          "answer": false,
+          "explanation": "It is evidence of controls, not proof of lawfulness.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 24, 32"
+            }
+          ]
+        },
+        {
+          "id": "o11-2",
+          "statement": "Restoration tests can be relevant to GDPR security.",
+          "answer": true,
+          "explanation": "Article 32 addresses availability and testing of measures.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 32(1)(c)–(d)"
+            }
+          ]
+        },
+        {
+          "id": "o11-3",
+          "statement": "Deleting a visible file may leave copies in backups.",
+          "answer": true,
+          "explanation": "Check actual retention and deletion arrangements.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 5(1)(e), 28(3)(g)"
+            }
+          ]
+        },
+        {
+          "id": "o11-4",
+          "statement": "Encryption removes all need to restrict user access.",
+          "answer": false,
+          "explanation": "Security requires appropriate controls for the risks.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 32"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o12",
+      "module": "operations",
+      "title": "AI in administration and knowledge management",
+      "level": "Applied professional study",
+      "objective": "Distinguish low-risk assistance from consequential AI processing.",
+      "concepts": [
+        "Drafting an email from public information is different from summarizing confidential HR files or ranking job applicants. Identify the data and purpose for each use.",
+        "Check whether the AI supplier stores inputs, uses them to train models, allows remote access or provides enterprise settings. Use approved services and limit what is submitted.",
+        "Review AI outputs for errors before relying on them. Apply AI literacy measures in context. Where a system supports consequential decisions, assess the specific AI Act and GDPR requirements separately."
+      ],
+      "example": "A team wants a chatbot that answers policy questions using internal documents, some of which contain staff details. Consider removing unnecessary personal data before building the knowledge base.",
+      "nuance": "A private or password-protected interface is not proof that the underlying AI provider never receives or retains data.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5–6, 9, 25, 28, 35"
+        },
+        {
+          "source": "ai_current",
+          "location": "Art. 4–6, 50; Annex III(4)"
+        }
+      ],
+      "questions": [
+        {
+          "id": "o12-1",
+          "statement": "A chatbot can receive personal data through uploaded reference documents.",
+          "answer": true,
+          "explanation": "The document contents may relate to identifiable people.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(1)–(2)"
+            }
+          ]
+        },
+        {
+          "id": "o12-2",
+          "statement": "Every AI tool used by administrators is high-risk solely because it is used at work.",
+          "answer": false,
+          "explanation": "Classification depends on intended purpose and legal conditions.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 6"
+            }
+          ]
+        },
+        {
+          "id": "o12-3",
+          "statement": "AI literacy measures should account for the context and affected people.",
+          "answer": true,
+          "explanation": "The amended Article 4 requires contextual measures.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 4"
+            }
+          ]
+        },
+        {
+          "id": "o12-4",
+          "statement": "Password protection alone establishes all relevant vendor safeguards.",
+          "answer": false,
+          "explanation": "Check actual processing, roles and security.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28, 32"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o13",
+      "module": "operations",
+      "title": "Change management and reassessment",
+      "level": "Applied professional study",
+      "objective": "Recognize when existing documentation needs updating.",
+      "concepts": [
+        "Ask what actually changed: purpose, data categories, supplier, subprocessors, access, location, retention, functionality or risk. Compare with the scope of existing decisions and records.",
+        "Update only the records affected. A new AI feature may introduce different purposes or recipients and require a DPA amendment, transfer review or DPIA review. A minor interface change may not.",
+        "Assign unresolved issues to the right owner and notify the people maintaining affected agreements and documentation. Record the decision, date and reason."
+      ],
+      "example": "An existing administrative service introduces AI summarization. Check whether it is enabled, which inputs are sent and whether the old assessment covers it before deciding what needs revision.",
+      "nuance": "Avoid reopening an entire assessment simply because a product name changes; investigate substantive changes.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5(2), 24–25, 28, 30, 35(11), 44; Recital 78"
+        },
+        {
+          "source": "ai_current",
+          "location": "Art. 25–26"
+        }
+      ],
+      "questions": [
+        {
+          "id": "o13-1",
+          "statement": "Every cosmetic interface change automatically requires a new DPIA.",
+          "answer": false,
+          "explanation": "Review when necessary, particularly if processing risk changes.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 35(11)"
+            }
+          ]
+        },
+        {
+          "id": "o13-2",
+          "statement": "A new supplier use of staff records can affect role analysis and the agreement.",
+          "answer": true,
+          "explanation": "Actual purposes and roles may change.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(7)–(8), 28"
+            }
+          ]
+        },
+        {
+          "id": "o13-3",
+          "statement": "A stable original purpose does not guarantee transfer arrangements are unchanged.",
+          "answer": true,
+          "explanation": "A new recipient or access location can affect Chapter V.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 44"
+            }
+          ]
+        },
+        {
+          "id": "o13-4",
+          "statement": "Existing approved documentation should never be revisited.",
+          "answer": false,
+          "explanation": "Accountability and review are ongoing.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 24, 35(11)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o14",
+      "module": "operations",
+      "title": "Incident triage and privacy governance",
+      "level": "Applied professional study",
+      "objective": "Separate reporting, assessment and decisions during an incident.",
+      "concepts": [
+        "Contain the incident where appropriate and report it promptly through the internal route. Record what was exposed, who may have received it, when it happened and which measures are in place.",
+        "Determine whether personal data were affected and whether confidentiality, integrity or availability was compromised. Assess likely consequences; do not assume there was no breach merely because no misuse is yet known.",
+        "The controller decides statutory notifications through its authorized process, with specialist advice. Preserve the relevant facts, document breaches and distinguish the authority's risk threshold from the high-risk threshold for communicating with individuals."
+      ],
+      "example": "An employee shares a link containing salary information with the wrong group. Disable unnecessary access, identify the actual viewers and escalate for assessment.",
+      "nuance": "Internal reporting should be prompt even if the person discovering the incident cannot yet determine whether external notification is required.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 4(12), 24, 32–34, 38–39; Recitals 85–88"
+        }
+      ],
+      "questions": [
+        {
+          "id": "o14-1",
+          "statement": "A staff member should wait until they know every affected person before reporting an incident internally.",
+          "answer": false,
+          "explanation": "Prompt escalation supports timely assessment and containment.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 33"
+            }
+          ]
+        },
+        {
+          "id": "o14-2",
+          "statement": "Accidental disclosure can be a personal data breach.",
+          "answer": true,
+          "explanation": "The definition includes accidental disclosure.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 4(12)"
+            }
+          ]
+        },
+        {
+          "id": "o14-3",
+          "statement": "All personal data breaches must be documented by the controller.",
+          "answer": true,
+          "explanation": "Article 33(5) requires this even where notification is unnecessary.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 33(5)"
+            }
+          ]
+        },
+        {
+          "id": "o14-4",
+          "statement": "The DPO personally takes over the controller's statutory accountability.",
+          "answer": false,
+          "explanation": "The DPO advises and monitors independently.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 24, 39"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o15",
+      "module": "operations",
+      "title": "Capstone: procurement and governance of an AI-enabled service",
+      "level": "Applied case study",
+      "objective": "Combine facts, risks, responsibilities and practical next steps.",
+      "concepts": [
+        "**Case facts.** A faculty wants a cloud tool that transcribes meetings, summarizes HR cases and recommends employee performance scores. The vendor proposes product improvement using customer data and has overseas support.",
+        "**Analyze separate activities.** Check purpose, data types, Article 6 and 9 conditions, supplier roles, subprocessors, access and transfers, retention, security and AI classification for each feature. Consider lower-risk alternatives and the likely-high-risk trigger for a DPIA.",
+        "**Record responsibilities.** The process owner justifies the use; legal and procurement review agreements; security evaluates controls; privacy specialists advise; the authorized controller decision-maker accepts or rejects the proposed arrangements. Involve the applicable participation body where required. Keep agreement owners informed."
+      ],
+      "example": "Management wants to approve the entire tool immediately. Identify a narrowly scoped low-risk use that may proceed if justified and distinguish unresolved features that need specialist assessment.",
+      "nuance": "A proportionate review should be evidence-based and targeted. Do not assume one feature's approval covers the others.",
+      "terms": {},
+      "references": [
+        {
+          "source": "gdpr",
+          "location": "Art. 5–6, 9, 24–25, 28, 30, 32, 35, 44; Recitals 75, 78, 81, 90"
+        },
+        {
+          "source": "ai_current",
+          "location": "Art. 4–6, 26–27; Annex III(4)"
+        }
+      ],
+      "questions": [
+        {
+          "id": "o15-1",
+          "statement": "One existing DPA automatically authorizes every new AI feature.",
+          "answer": false,
+          "explanation": "Check actual purpose, scope and roles.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28"
+            }
+          ]
+        },
+        {
+          "id": "o15-2",
+          "statement": "Performance scoring and ordinary meeting transcription can involve different risk and classification issues.",
+          "answer": true,
+          "explanation": "Assess each intended purpose and processing operation.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 6; Annex III(4)"
+            }
+          ]
+        },
+        {
+          "id": "o15-3",
+          "statement": "Overseas support and vendor training purposes should be checked separately.",
+          "answer": true,
+          "explanation": "They may affect transfers and controller or processor roles.",
+          "references": [
+            {
+              "source": "gdpr",
+              "location": "Art. 28, 44"
+            }
+          ]
+        },
+        {
+          "id": "o15-4",
+          "statement": "A data representative should accept all remaining institutional risks personally.",
+          "answer": false,
+          "explanation": "Accountability and authorized decisions remain with the controller and designated roles.",
           "references": [
             {
               "source": "gdpr",
