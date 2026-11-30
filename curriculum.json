@@ -1,6 +1,6 @@
 {
-  "version": "1.5",
-  "reviewed": "2026-11-29",
+  "version": "1.6",
+  "reviewed": "2026-11-30",
   "sources": {
     "gdpr": {
       "title": "GDPR — Regulation (EU) 2016/679",
@@ -106,6 +106,11 @@
       "title": "Dutch Ministry of Health — European Health Data Space",
       "url": "https://www.datavoorgezondheid.nl/onderwerpen/e/european-health-data-space/veelgestelde-vragen",
       "type": "Dutch implementation information; subject to change"
+    },
+    "ai_current": {
+      "title": "AI Act — consolidated text, 27 July 2026",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "type": "Consolidated legal text; original acts remain authoritative"
     }
   },
   "modules": [
@@ -116,8 +121,8 @@
     },
     {
       "id": "ai",
-      "title": "AI Act foundations",
-      "description": "Scope, roles, classification and application dates."
+      "title": "AI Act",
+      "description": "Full learning pathway from definitions and risk classification to operational duties, models and enforcement."
     },
     {
       "id": "research",
@@ -4705,6 +4710,1572 @@
             {
               "source": "ehds",
               "location": "Art. 71(4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a04",
+      "module": "ai",
+      "title": "AI systems, models and intended purpose",
+      "level": "Professional study",
+      "objective": "Recognize the difference between a model and a system.",
+      "concepts": [
+        "A model learns patterns from data and can generate predictions or content. A system combines a model or other AI techniques with a way of receiving input, producing output and serving a purpose. A general-purpose model can support many different systems.",
+        "Intended purpose means what the provider says the system is for, including its instructions, promotional information and technical documentation. Actual use can differ from the stated purpose, so examine both.",
+        "A university may integrate a general-purpose model into a student-facing chatbot. It is important to distinguish the model provider from the provider of the resulting chatbot and its deployer."
+      ],
+      "example": "A research team downloads a language model and adds a document search interface. Identify the model, the resulting system and what the team intends it to do.",
+      "nuance": "Ordinary software does not become an AI system simply because its vendor uses the label AI.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 3(1), (12), (63), (66); Recitals 12, 97"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a04-1",
+          "statement": "A general-purpose model and a finished AI system are always the same thing.",
+          "answer": false,
+          "explanation": "A model may be a component of many different systems.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 3(1), (63), (66)"
+            }
+          ]
+        },
+        {
+          "id": "a04-2",
+          "statement": "A provider's instructions help establish intended purpose.",
+          "answer": true,
+          "explanation": "Instructions and documentation are relevant to the intended purpose.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 3(12)"
+            }
+          ]
+        },
+        {
+          "id": "a04-3",
+          "statement": "Adding a model to a chatbot can create a distinct AI system.",
+          "answer": true,
+          "explanation": "The resulting system can have its own purpose and provider.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 3(1), (66)"
+            }
+          ]
+        },
+        {
+          "id": "a04-4",
+          "statement": "Every spreadsheet is an AI system because it produces an output.",
+          "answer": false,
+          "explanation": "The definition requires more than ordinary fixed computation.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 3(1); Recital 12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a05",
+      "module": "ai",
+      "title": "Map responsibilities along the AI supply chain",
+      "level": "Professional study",
+      "objective": "Identify providers, deployers, importers and distributors.",
+      "concepts": [
+        "The provider is responsible for making an AI system available or putting it into service under its name. The deployer uses it under its authority for professional purposes.",
+        "An importer is established in the EU and places on the market a system bearing the name of an organization outside the EU. A distributor makes a system available along the supply chain without being its provider or importer.",
+        "Article 25 can shift provider responsibilities to another actor, for example when it makes certain substantial changes to a high-risk system or changes the intended purpose so that a system becomes high-risk."
+      ],
+      "example": "A university buys an admissions system through a reseller, then redesigns it to perform a different high-risk task. Identify which responsibilities need reconsideration.",
+      "nuance": "These AI Act roles do not automatically determine GDPR roles.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 3(3)–(7), 23–25"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a05-1",
+          "statement": "A distributor is automatically the original provider.",
+          "answer": false,
+          "explanation": "The law distinguishes the two roles.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 3(3), (7)"
+            }
+          ]
+        },
+        {
+          "id": "a05-2",
+          "statement": "A university may be both a provider and a deployer in different projects.",
+          "answer": true,
+          "explanation": "The role depends on each activity and system.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 3(3)–(4)"
+            }
+          ]
+        },
+        {
+          "id": "a05-3",
+          "statement": "Changing a system's intended purpose so it becomes high-risk can bring provider duties.",
+          "answer": true,
+          "explanation": "Article 25 sets out when this happens.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 25(1)"
+            }
+          ]
+        },
+        {
+          "id": "a05-4",
+          "statement": "A contract label alone settles every AI Act role.",
+          "answer": false,
+          "explanation": "The actual activity and applicable definitions matter.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 3, 25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a06",
+      "module": "ai",
+      "title": "Recognizing manipulation and exploitation",
+      "level": "Professional study",
+      "objective": "Identify prohibited harmful manipulation and exploitation.",
+      "concepts": [
+        "AI designed to manipulate people through subliminal, deliberately manipulative or deceptive techniques can fall under Article 5 if it materially distorts behavior and causes, or is reasonably likely to cause, significant harm.",
+        "Article 5 also covers certain exploitation of vulnerabilities due to age, disability or a specific social or economic situation, subject to the statutory behavior and harm conditions.",
+        "The test is not simply whether AI influences someone. Ordinary recommendations and persuasive communication need to be distinguished from the prohibited conduct."
+      ],
+      "example": "A student finance chatbot deliberately exploits severe financial vulnerability to push harmful choices. Examine the actual techniques, vulnerability, impact and likelihood of significant harm.",
+      "nuance": "Assess the full conditions of the prohibition, not just the presence of persuasion.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 5(1)(a)–(b); Recitals 28–29"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a06-1",
+          "statement": "Every AI recommendation is prohibited manipulation.",
+          "answer": false,
+          "explanation": "Article 5 sets particular technique, behavior and harm conditions.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 5(1)(a)"
+            }
+          ]
+        },
+        {
+          "id": "a06-2",
+          "statement": "Exploitation of a person's disability can fall within Article 5.",
+          "answer": true,
+          "explanation": "Disability is one of the specified vulnerabilities, subject to the other conditions.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 5(1)(b)"
+            }
+          ]
+        },
+        {
+          "id": "a06-3",
+          "statement": "Reasonably likely significant harm can be relevant even before harm occurs.",
+          "answer": true,
+          "explanation": "The provision covers actual or reasonably likely significant harm.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 5(1)(a)–(b)"
+            }
+          ]
+        },
+        {
+          "id": "a06-4",
+          "statement": "Only children can be vulnerable under Article 5.",
+          "answer": false,
+          "explanation": "The provision also addresses disability and specific social or economic situations.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 5(1)(b)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a07",
+      "module": "ai",
+      "title": "Social scoring, biometrics and other prohibited uses",
+      "level": "Professional study",
+      "objective": "Recognize distinct prohibitions rather than treating all biometric AI alike.",
+      "concepts": [
+        "The social-scoring prohibition concerns evaluation of people over time based on social behavior or personal characteristics, leading to specified unrelated or unjustified or disproportionate detrimental treatment.",
+        "Article 5 also prohibits certain criminal-risk predictions based solely on profiling or personal characteristics, untargeted scraping of facial images to build or expand facial recognition databases, and specified biometric categorization.",
+        "Emotion inference in education and workplaces is generally prohibited within the provision's scope, with medical and safety exceptions. Real-time remote biometric identification for law enforcement in publicly accessible spaces is subject to a separate prohibition with narrow exceptions."
+      ],
+      "example": "A university wants to give students a reliability score using unrelated social media behavior and then use it to deny services. Examine social scoring, purpose and treatment.",
+      "nuance": "The July 2026 amendment added further prohibitions; consult the consolidated Article 5 for the complete current list.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 5(1)(c)–(h); Recitals 30–44"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a07-1",
+          "statement": "Every use of a biometric system is automatically prohibited.",
+          "answer": false,
+          "explanation": "Different uses have different legal tests.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 5; Art. 3(34)–(41)"
+            }
+          ]
+        },
+        {
+          "id": "a07-2",
+          "statement": "Untargeted scraping of facial images to expand a facial recognition database is prohibited.",
+          "answer": true,
+          "explanation": "Article 5 explicitly addresses this practice.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 5(1)(e)"
+            }
+          ]
+        },
+        {
+          "id": "a07-3",
+          "statement": "The social-scoring prohibition considers detrimental treatment in unrelated contexts.",
+          "answer": true,
+          "explanation": "Unrelated or unjustified or disproportionate detrimental treatment is central to this rule.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 5(1)(c)"
+            }
+          ]
+        },
+        {
+          "id": "a07-4",
+          "statement": "A student's consent alone creates a medical or safety exception to emotion inference.",
+          "answer": false,
+          "explanation": "Consent does not establish either exception.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 5(1)(f)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a08",
+      "module": "ai",
+      "title": "High-risk classification in practice",
+      "level": "Professional study",
+      "objective": "Work through the two high-risk routes and the limited exception.",
+      "concepts": [
+        "Route one covers certain products or safety components covered by Annex I law that require third-party conformity assessment. Route two covers the uses listed in Annex III.",
+        "Annex III includes specified uses in biometrics, infrastructure, education, employment, essential services, law enforcement, migration and justice. Read the actual intended purpose.",
+        "An Annex III system can qualify for the Article 6(3) exception under defined conditions if it does not pose significant risk, including by not materially influencing decisions. Profiling individuals defeats that exception."
+      ],
+      "example": "Compare a tool that ranks applicants with a document formatter that never assesses them. First establish whether each is AI, then check its intended purpose.",
+      "nuance": "Under the amended rules, check documentation and registration requirements for a provider relying on the exception rather than assuming it is informal.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 6; Annexes I, III; Recitals 47–53"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a08-1",
+          "statement": "The Annex I route includes a third-party conformity assessment condition.",
+          "answer": true,
+          "explanation": "Article 6(1) sets two cumulative conditions.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 6(1)"
+            }
+          ]
+        },
+        {
+          "id": "a08-2",
+          "statement": "All AI used in a listed sector is automatically high-risk.",
+          "answer": false,
+          "explanation": "The actual listed use and conditions matter.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 6; Annex III"
+            }
+          ]
+        },
+        {
+          "id": "a08-3",
+          "statement": "Profiling individuals can prevent use of the Annex III exception.",
+          "answer": true,
+          "explanation": "Article 6(3) treats such Annex III systems as high-risk.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 6(3)"
+            }
+          ]
+        },
+        {
+          "id": "a08-4",
+          "statement": "A human reviewing results automatically makes an Annex III system exempt.",
+          "answer": false,
+          "explanation": "The exception requires more than a human review step.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 6(3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a09",
+      "module": "ai",
+      "title": "Education and employment risk scenarios",
+      "level": "Professional study",
+      "objective": "Apply Annex III to admissions, learning outcomes and employment.",
+      "concepts": [
+        "Educational uses listed in Annex III include determining admission, evaluating learning outcomes, assessing the appropriate education level and detecting prohibited behavior during tests.",
+        "Employment uses include recruitment and selection, decisions affecting work relationships, promotion or termination, certain task allocation, and monitoring or evaluation of performance or behavior.",
+        "Check whether an AI tool serves one of these intended purposes, then assess Article 6 and the application date. GDPR and other legal requirements may apply even before high-risk rules start."
+      ],
+      "example": "A university considers AI for interview shortlisting, grading and drafting emails. Classify each use separately instead of classifying the whole university.",
+      "nuance": "A recommendation can materially influence a decision even if it is not the final decision.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 6; Annex III(3)–(4); Recitals 56–57"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a09-1",
+          "statement": "AI intended to select job candidates can be listed high-risk.",
+          "answer": true,
+          "explanation": "Recruitment and selection appear in Annex III.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Annex III(4)(a)"
+            }
+          ]
+        },
+        {
+          "id": "a09-2",
+          "statement": "An ordinary email drafting tool is high-risk solely because staff use it.",
+          "answer": false,
+          "explanation": "That fact alone does not establish a listed high-risk use.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 6; Annex III"
+            }
+          ]
+        },
+        {
+          "id": "a09-3",
+          "statement": "AI intended to evaluate learning outcomes can fall within Annex III.",
+          "answer": true,
+          "explanation": "This is a listed education use.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Annex III(3)(b)"
+            }
+          ]
+        },
+        {
+          "id": "a09-4",
+          "statement": "Calling an admissions score advisory automatically excludes it from high-risk classification.",
+          "answer": false,
+          "explanation": "The actual intended purpose and Article 6 conditions determine classification.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 6; Annex III(3)(a)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a10",
+      "module": "ai",
+      "title": "Risk management throughout the AI lifecycle",
+      "level": "Professional study",
+      "objective": "Understand how providers identify and reduce high-risk AI harms.",
+      "concepts": [
+        "Article 9 requires a documented, continuous risk management process for high-risk systems. Providers identify known and reasonably foreseeable risks to health, safety and fundamental rights.",
+        "Consider normal use and reasonably foreseeable misuse. Evaluate the risks, choose measures, test their effectiveness and revisit them as new evidence appears.",
+        "Risk management includes checking interactions between requirements and paying attention to relevant vulnerable groups. It is not a one-off document."
+      ],
+      "example": "A grading model works well on standard answers but poorly for students using unusual language patterns. Test the risk, mitigation and remaining risk before and after deployment.",
+      "nuance": "Risk management obligations are provider duties; deployers still have separate monitoring and use obligations.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 9; Recitals 65–66"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a10-1",
+          "statement": "A high-risk system's risk management ends once a document is signed.",
+          "answer": false,
+          "explanation": "Article 9 requires a continuous process.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 9(2)"
+            }
+          ]
+        },
+        {
+          "id": "a10-2",
+          "statement": "Reasonably foreseeable misuse is relevant to risk management.",
+          "answer": true,
+          "explanation": "It must be considered under Article 9.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 9(2)"
+            }
+          ]
+        },
+        {
+          "id": "a10-3",
+          "statement": "Risks to fundamental rights matter as well as physical safety.",
+          "answer": true,
+          "explanation": "The provision addresses both.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 9"
+            }
+          ]
+        },
+        {
+          "id": "a10-4",
+          "statement": "A technically accurate system cannot create any fundamental rights risk.",
+          "answer": false,
+          "explanation": "Accuracy alone does not address discriminatory or other harmful effects.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a11",
+      "module": "ai",
+      "title": "Training data, validation and bias",
+      "level": "Professional study",
+      "objective": "Understand data governance for high-risk AI.",
+      "concepts": [
+        "High-risk systems trained on data must meet applicable training, validation and testing data requirements. Data governance includes collection, preparation, assumptions, suitability and checking for gaps and bias.",
+        "Validation checks choices made during development; testing evaluates performance on data not used to fit the model. The law requires data suitable for the intended purpose and relevant context.",
+        "Article 10(5) provides a narrowly conditioned possibility of processing special-category data to detect and correct bias. It does not generally authorize collecting sensitive information."
+      ],
+      "example": "An admissions model was trained mainly on one type of school. Check whether the dataset is suitable for the people and setting where the model will be used.",
+      "nuance": "Distinguish statistical quality from a GDPR lawful basis and other applicable legal conditions.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 10; Recitals 67–70"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a11-1",
+          "statement": "Data quality is relevant only to training data and never to testing data.",
+          "answer": false,
+          "explanation": "Article 10 also addresses validation and testing datasets.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 10(1)"
+            }
+          ]
+        },
+        {
+          "id": "a11-2",
+          "statement": "Checking for bias and data gaps is part of data governance.",
+          "answer": true,
+          "explanation": "Article 10 requires relevant data governance practices.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 10(2)"
+            }
+          ]
+        },
+        {
+          "id": "a11-3",
+          "statement": "Article 10(5) gives unlimited permission to collect sensitive data for bias studies.",
+          "answer": false,
+          "explanation": "Its use is restricted by strict conditions and safeguards.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 10(5)"
+            }
+          ]
+        },
+        {
+          "id": "a11-4",
+          "statement": "The intended population and setting matter when assessing dataset suitability.",
+          "answer": true,
+          "explanation": "Relevance and representativeness depend on purpose and context.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 10(3)–(4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a12",
+      "module": "ai",
+      "title": "Technical documentation and logging",
+      "level": "Professional study",
+      "objective": "Know why technical records and logs are required.",
+      "concepts": [
+        "Technical documentation describes the system, design, intended purpose and how the provider meets applicable requirements. It must be prepared before the relevant market placement or use and kept up to date.",
+        "High-risk systems must have capabilities for automatic event recording as appropriate to the purpose, so their operation can be traced and monitored.",
+        "A log is not the same as a complete explanation or a full audit. Logs can contain personal data and need their own access and retention controls."
+      ],
+      "example": "An exam monitoring tool flags a student incorrectly. The supplier's documentation and relevant logs can help reconstruct what happened.",
+      "nuance": "Use logs proportionately; an AI Act requirement does not authorize unlimited collection or retention.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 11–12; Annex IV; Recitals 71–72"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a12-1",
+          "statement": "Technical documentation must be kept up to date.",
+          "answer": true,
+          "explanation": "Article 11 requires updated documentation.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 11(1)"
+            }
+          ]
+        },
+        {
+          "id": "a12-2",
+          "statement": "High-risk AI logging can support traceability.",
+          "answer": true,
+          "explanation": "Article 12 addresses automatic recording of events.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 12"
+            }
+          ]
+        },
+        {
+          "id": "a12-3",
+          "statement": "A log automatically proves the system's decision was fair.",
+          "answer": false,
+          "explanation": "A log is evidence, not proof of fairness.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 12"
+            },
+            {
+              "source": "gdpr",
+              "location": "Art. 5"
+            }
+          ]
+        },
+        {
+          "id": "a12-4",
+          "statement": "Technical documentation can always be replaced by a short marketing brochure.",
+          "answer": false,
+          "explanation": "Annex IV specifies required documentation content.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 11; Annex IV"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a13",
+      "module": "ai",
+      "title": "Instructions and understandable outputs",
+      "level": "Professional study",
+      "objective": "Identify information deployers need from providers.",
+      "concepts": [
+        "A high-risk system must be sufficiently transparent for deployers to interpret its output and use it appropriately. Article 13 sets requirements for instructions.",
+        "Instructions address intended purpose, relevant limitations, performance information, appropriate input data, oversight and maintenance as applicable.",
+        "For university procurement, ask whether staff can understand what the tool can do, what it cannot do and when not to rely on its results."
+      ],
+      "example": "A vendor sells an exam flagging tool but provides no explanation of known failure conditions. Ask for the instructions and relevant limitations before planning use.",
+      "nuance": "Article 13 is not a universal obligation to disclose source code to every user.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 13; Recital 72"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a13-1",
+          "statement": "Instructions should explain relevant system limitations.",
+          "answer": true,
+          "explanation": "Limitations are part of the information required under Article 13.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 13(3)"
+            }
+          ]
+        },
+        {
+          "id": "a13-2",
+          "statement": "Deployers never need information about how to interpret high-risk AI output.",
+          "answer": false,
+          "explanation": "The transparency requirement supports appropriate interpretation and use.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 13(1)"
+            }
+          ]
+        },
+        {
+          "id": "a13-3",
+          "statement": "Intended purpose matters in the instructions.",
+          "answer": true,
+          "explanation": "Article 13 includes intended-purpose information.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 13(3)"
+            }
+          ]
+        },
+        {
+          "id": "a13-4",
+          "statement": "Article 13 requires every user to receive the complete proprietary source code.",
+          "answer": false,
+          "explanation": "It specifies information and transparency, not universal source-code disclosure.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a14",
+      "module": "ai",
+      "title": "Human oversight that actually works",
+      "level": "Professional study",
+      "objective": "Design meaningful oversight rather than nominal approval.",
+      "concepts": [
+        "High-risk systems must be designed so people can oversee them effectively. Oversight should help prevent or minimize risks to health, safety and fundamental rights.",
+        "People assigned oversight need suitable competence, training, authority and support. They should understand limitations, recognize automation bias and be able to disregard, override or stop outputs as appropriate.",
+        "Automation bias is the tendency to trust a machine recommendation too readily. A review step that never changes an incorrect recommendation may be ineffective."
+      ],
+      "example": "An examiner has 30 seconds to approve each AI grade and no access to the underlying answer. Consider what information, time and authority would make review real.",
+      "nuance": "AI Act oversight and GDPR Article 22 are related but separate legal requirements.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 14, 26(2); Recital 73"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a14-1",
+          "statement": "An approval button alone guarantees effective oversight.",
+          "answer": false,
+          "explanation": "Review requires real ability and authority to intervene.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 14(4), 26(2)"
+            }
+          ]
+        },
+        {
+          "id": "a14-2",
+          "statement": "Automation bias is relevant to human oversight.",
+          "answer": true,
+          "explanation": "Article 14 specifically addresses over-reliance on automated output.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 14(4)"
+            }
+          ]
+        },
+        {
+          "id": "a14-3",
+          "statement": "People assigned oversight need suitable competence and authority.",
+          "answer": true,
+          "explanation": "Article 26(2) requires this for high-risk deployers.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 26(2)"
+            }
+          ]
+        },
+        {
+          "id": "a14-4",
+          "statement": "Effective oversight always means following the AI recommendation.",
+          "answer": false,
+          "explanation": "Oversight includes the ability to disregard or override output where appropriate.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 14(4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a15",
+      "module": "ai",
+      "title": "Accuracy, robustness and cybersecurity",
+      "level": "Professional study",
+      "objective": "Understand performance and resilience requirements.",
+      "concepts": [
+        "High-risk systems must achieve appropriate accuracy, robustness and cybersecurity throughout their lifecycle. Accuracy concerns how well they perform for their intended purpose.",
+        "Robustness means the system can cope with errors, faults and unexpected conditions. Cybersecurity includes protection against attempts to manipulate the system or its data.",
+        "Performance should be evaluated in the real intended context. One impressive average score can hide poor performance for a particular group."
+      ],
+      "example": "A speech recognition system works well for standard accents but fails for other accents. Consider appropriate performance measures, failure handling and protection against interference.",
+      "nuance": "Good cybersecurity does not by itself establish accuracy, fairness or lawfulness.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 15; Recitals 74–76"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a15-1",
+          "statement": "A high average accuracy score proves all groups are treated equally.",
+          "answer": false,
+          "explanation": "Group-specific failures can be hidden by an average.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 9–10, 15"
+            }
+          ]
+        },
+        {
+          "id": "a15-2",
+          "statement": "Robustness includes resilience to errors and faults.",
+          "answer": true,
+          "explanation": "Article 15 requires appropriate resilience.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 15(4)"
+            }
+          ]
+        },
+        {
+          "id": "a15-3",
+          "statement": "High-risk AI cybersecurity includes threats to the system and its data.",
+          "answer": true,
+          "explanation": "Article 15 addresses relevant manipulation and security risks.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 15(5)"
+            }
+          ]
+        },
+        {
+          "id": "a15-4",
+          "statement": "The system only needs to be accurate on the day it is launched.",
+          "answer": false,
+          "explanation": "The requirement applies throughout the lifecycle.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 15(1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a16",
+      "module": "ai",
+      "title": "Provider compliance and conformity assessment",
+      "level": "Professional study",
+      "objective": "Understand the provider's compliance evidence.",
+      "concepts": [
+        "Providers of high-risk AI must meet the applicable requirements and maintain the required documentation and quality management arrangements.",
+        "Conformity assessment checks compliance before the relevant market placement or use. The route depends on the system and the applicable rules; not all systems use the same third-party process.",
+        "A declaration of conformity, CE marking and registration may be required as specified. These help demonstrate compliance but do not replace the university's own deployer and GDPR duties."
+      ],
+      "example": "A supplier says its admissions product is compliant. Ask which classification and assessment route apply and which evidence supports the claim.",
+      "nuance": "Check the amended rules and the relevant application date before treating a requirement as currently due.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 16–18, 43, 47–49"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a16-1",
+          "statement": "Every high-risk AI system has exactly the same conformity assessment route.",
+          "answer": false,
+          "explanation": "Article 43 distinguishes routes by system and applicable conditions.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 43"
+            }
+          ]
+        },
+        {
+          "id": "a16-2",
+          "statement": "High-risk providers have quality management obligations.",
+          "answer": true,
+          "explanation": "Article 17 sets those obligations.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 17"
+            }
+          ]
+        },
+        {
+          "id": "a16-3",
+          "statement": "A declaration of conformity can be relevant provider evidence.",
+          "answer": true,
+          "explanation": "Article 47 addresses the declaration.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 47"
+            }
+          ]
+        },
+        {
+          "id": "a16-4",
+          "statement": "A CE marking replaces the university's GDPR assessment.",
+          "answer": false,
+          "explanation": "The two legal frameworks have distinct requirements.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 48; Art. 2(7)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a17",
+      "module": "ai",
+      "title": "Deployer duties in the university",
+      "level": "Professional study",
+      "objective": "Translate Article 26 into operational responsibilities.",
+      "concepts": [
+        "A deployer of high-risk AI must follow the instructions and put appropriate technical and organizational measures in place. Assign human oversight to people with the necessary competence and authority.",
+        "Where it controls input data, the deployer must ensure they are relevant and sufficiently representative for the intended purpose. Monitor operation and respond to identified risks or serious incidents as required.",
+        "Keep logs under the deployer's control for the applicable period. Where relevant, inform affected workers and representatives before workplace use and fulfill other information duties."
+      ],
+      "example": "A faculty buys a high-risk admissions tool. Establish who supervises it, checks inputs, monitors incidents and keeps records.",
+      "nuance": "The provider's compliance does not make the deployer's own duties disappear.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 26; Recital 91"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a17-1",
+          "statement": "A deployer may ignore the provider's instructions once the system is purchased.",
+          "answer": false,
+          "explanation": "Article 26 requires measures to use the system according to instructions.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 26(1)"
+            }
+          ]
+        },
+        {
+          "id": "a17-2",
+          "statement": "A deployer must assign suitable human oversight for high-risk AI.",
+          "answer": true,
+          "explanation": "Article 26(2) sets this responsibility.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 26(2)"
+            }
+          ]
+        },
+        {
+          "id": "a17-3",
+          "statement": "Input data under the deployer's control can create deployer duties.",
+          "answer": true,
+          "explanation": "Article 26(4) addresses their relevance and representativeness.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 26(4)"
+            }
+          ]
+        },
+        {
+          "id": "a17-4",
+          "statement": "Only the vendor ever needs to respond to risks during use.",
+          "answer": false,
+          "explanation": "Deployers have monitoring and response obligations too.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 26(5)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a18",
+      "module": "ai",
+      "title": "Fundamental rights impact assessment",
+      "level": "Professional study",
+      "objective": "Distinguish FRIA from DPIA and identify when each is required.",
+      "concepts": [
+        "A fundamental rights impact assessment (FRIA) examines how certain high-risk AI deployments may affect people's fundamental rights. Article 27 applies to specified deployers and systems, not every AI use.",
+        "The assessment describes the relevant use, affected groups, risks and oversight, and measures to take if risks occur. It must be updated where relevant factors change.",
+        "A DPIA under GDPR Article 35 examines high risks from personal-data processing. Where a DPIA already addresses some issues, the FRIA complements it. Coordinate the work instead of duplicating it unnecessarily."
+      ],
+      "example": "A public-law university plans AI-assisted admissions. Check its status, the system's classification, Article 27 scope and GDPR DPIA requirements.",
+      "nuance": "A completed assessment is not permission to use a prohibited system.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 27; Recital 96"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a18-1",
+          "statement": "Every ordinary chatbot requires a FRIA under Article 27.",
+          "answer": false,
+          "explanation": "The article has specific system and deployer scope.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 27(1)"
+            }
+          ]
+        },
+        {
+          "id": "a18-2",
+          "statement": "A FRIA considers affected groups and potential harm.",
+          "answer": true,
+          "explanation": "These form part of the assessment.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 27(1)"
+            }
+          ]
+        },
+        {
+          "id": "a18-3",
+          "statement": "An existing DPIA can be complemented by a FRIA.",
+          "answer": true,
+          "explanation": "Article 27(4) addresses the relationship.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 27(4)"
+            }
+          ]
+        },
+        {
+          "id": "a18-4",
+          "statement": "A FRIA automatically replaces every required DPIA.",
+          "answer": false,
+          "explanation": "The GDPR obligation still needs to be met.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 27(4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a19",
+      "module": "ai",
+      "title": "Transparency for chatbots and generated content",
+      "level": "Professional study",
+      "objective": "Distinguish provider marking and deployer disclosure duties.",
+      "concepts": [
+        "Providers of systems intended to interact directly with people generally need to ensure people know they are interacting with AI, unless obvious or another legal exception applies.",
+        "Providers of systems generating synthetic audio, images, video or text have machine-readable marking and detection obligations subject to the provision's conditions and exceptions.",
+        "Deployers of systems producing deepfakes and certain public-interest text have separate disclosure duties, with specified exceptions. A university should distinguish what the provider implements from what its own staff publish."
+      ],
+      "example": "A university publishes an AI-generated video of an event that never happened. Consider the provider's marking obligation and the university's disclosure duty separately.",
+      "nuance": "Article 50 generally applies from August 2026; the amendment gives certain previously marketed systems until 2 December 2026 for Article 50(2) marking.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 50; Recitals 132–134"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a19-1",
+          "statement": "Chatbot transparency depends entirely on high-risk status.",
+          "answer": false,
+          "explanation": "Article 50 has its own scope.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 50(1)"
+            }
+          ]
+        },
+        {
+          "id": "a19-2",
+          "statement": "Provider marking and deployer disclosure are different duties.",
+          "answer": true,
+          "explanation": "Article 50 assigns duties to different actors.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 50(2), (4)"
+            }
+          ]
+        },
+        {
+          "id": "a19-3",
+          "statement": "The obviousness of an AI interaction may matter.",
+          "answer": true,
+          "explanation": "Article 50(1) contains an obviousness exception.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 50(1)"
+            }
+          ]
+        },
+        {
+          "id": "a19-4",
+          "statement": "All AI-assisted text must be disclosed under exactly the same rule.",
+          "answer": false,
+          "explanation": "Article 50(4) has particular scope and exceptions.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 50(4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a20",
+      "module": "ai",
+      "title": "General-purpose AI model providers",
+      "level": "Professional study",
+      "objective": "Understand the basic obligations for GPAI models.",
+      "concepts": [
+        "A general-purpose AI (GPAI) model can perform a wide range of tasks and be integrated into different systems. The model provider may not be the same as the provider of a finished application.",
+        "Article 53 covers technical documentation, information for downstream system providers, an EU copyright compliance policy and a sufficiently detailed public summary of training content.",
+        "Certain open-source models have limited exemptions from specified obligations. The exemptions do not remove all Article 53 duties and are subject to conditions."
+      ],
+      "example": "A research group builds a chatbot with a third-party GPAI model. It needs to understand the model's capabilities and limitations and distinguish its own system obligations.",
+      "nuance": "The GPAI rules have their own application dates and transitions, distinct from high-risk systems.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 3(63), 53; Recitals 97–107"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a20-1",
+          "statement": "The provider of a GPAI model and the provider of an application using it must always be the same organization.",
+          "answer": false,
+          "explanation": "Different actors can provide the model and system.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 3(3), (63), (66)"
+            }
+          ]
+        },
+        {
+          "id": "a20-2",
+          "statement": "A copyright compliance policy is an Article 53 model-provider duty.",
+          "answer": true,
+          "explanation": "Article 53(1)(c) requires this.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 53(1)(c)"
+            }
+          ]
+        },
+        {
+          "id": "a20-3",
+          "statement": "Downstream providers need relevant information about the model.",
+          "answer": true,
+          "explanation": "Article 53(1)(b) addresses that information.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 53(1)(b)"
+            }
+          ]
+        },
+        {
+          "id": "a20-4",
+          "statement": "Open-source release automatically removes every GPAI obligation.",
+          "answer": false,
+          "explanation": "The exemptions are limited and conditional.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 53(2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a21",
+      "module": "ai",
+      "title": "GPAI models with systemic risk",
+      "level": "Professional study",
+      "objective": "Understand why some model providers have extra duties.",
+      "concepts": [
+        "Some GPAI models are classified as having systemic risk because of high-impact capabilities or a Commission decision under the legal criteria.",
+        "The law sets a computing threshold that creates a presumption of high-impact capabilities. The threshold is not the only possible route, and the Commission can update the rules.",
+        "Article 55 adds duties such as model evaluation, assessment and mitigation of systemic risks, serious incident reporting and appropriate cybersecurity."
+      ],
+      "example": "A university uses a powerful third-party model. Check what the supplier provides about its capabilities and limitations, without assuming the university becomes the model provider simply by using it.",
+      "nuance": "Systemic-risk GPAI classification is different from classifying an application as high-risk under Annex III.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 51–52, 55; Recitals 110–115"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a21-1",
+          "statement": "Every GPAI model automatically has systemic risk.",
+          "answer": false,
+          "explanation": "Article 51 sets specific classification criteria.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 51"
+            }
+          ]
+        },
+        {
+          "id": "a21-2",
+          "statement": "A systemic-risk model provider has extra risk evaluation duties.",
+          "answer": true,
+          "explanation": "Article 55 imposes additional obligations.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 55(1)"
+            }
+          ]
+        },
+        {
+          "id": "a21-3",
+          "statement": "Cybersecurity is part of the systemic-risk provider duties.",
+          "answer": true,
+          "explanation": "Article 55 includes an appropriate cybersecurity level.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 55(1)(d)"
+            }
+          ]
+        },
+        {
+          "id": "a21-4",
+          "statement": "A university automatically becomes the GPAI model provider by using its API.",
+          "answer": false,
+          "explanation": "Using a model does not itself establish model-provider status.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 3(3), (63)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a22",
+      "module": "ai",
+      "title": "Open-source AI and research transitions",
+      "level": "Professional study",
+      "objective": "Understand limits of research and open-source exclusions.",
+      "concepts": [
+        "The research exclusions concern specified scientific systems and pre-market activities. Real-world testing is not covered by the pre-market exclusion.",
+        "Free and open-source AI systems have a scope exclusion under Article 2(12), but not when they are high-risk, fall under Article 5 or are subject to Article 50. Model-specific rules are separate.",
+        "If a research prototype becomes an operational tool, reassess its purpose, classification and responsible actors. A research label or public code repository does not remove all legal obligations."
+      ],
+      "example": "A lab publishes open-source software and later puts it into use for student grading. Reassess the research and open-source exclusions against that new purpose.",
+      "nuance": "Open source is a licensing and availability question, not proof of safety or anonymization.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 2(6), (8), (12), 53(2), 25"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a22-1",
+          "statement": "All open-source AI systems are outside the AI Act.",
+          "answer": false,
+          "explanation": "Article 2(12) has important exceptions.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 2(12)"
+            }
+          ]
+        },
+        {
+          "id": "a22-2",
+          "statement": "Operational use of a research prototype can require reassessment.",
+          "answer": true,
+          "explanation": "The research exclusion depends on the purpose and activity.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 2(6), (8)"
+            }
+          ]
+        },
+        {
+          "id": "a22-3",
+          "statement": "High-risk status can prevent use of the open-source system exclusion.",
+          "answer": true,
+          "explanation": "Article 2(12) specifically preserves high-risk coverage.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 2(12)"
+            }
+          ]
+        },
+        {
+          "id": "a22-4",
+          "statement": "Real-world testing is covered automatically by the pre-market research exclusion.",
+          "answer": false,
+          "explanation": "Article 2(8) expressly excludes real-world testing from that exclusion.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 2(8)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a23",
+      "module": "ai",
+      "title": "Sandboxes and real-world testing",
+      "level": "Professional study",
+      "objective": "Learn how supervised innovation differs from unrestricted testing.",
+      "concepts": [
+        "An AI regulatory sandbox is a controlled environment for developing, training, validating or testing innovative AI with competent authority support under a plan.",
+        "Testing outside a sandbox in real-world conditions is subject to specific requirements when the relevant provisions apply. Participants may need information, consent and safeguards under the applicable rules.",
+        "A sandbox does not remove GDPR or authorize prohibited uses. Special provisions for further processing personal data in a sandbox have strict conditions."
+      ],
+      "example": "A lab wants to test a medical AI prototype in a hospital. Distinguish laboratory testing from testing on real people and investigate applicable approvals and safeguards.",
+      "nuance": "Implementation dates have changed under the 2026 amendment; check current Articles 57–61 and 113 before planning.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 57–61"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a23-1",
+          "statement": "A regulatory sandbox is a controlled testing environment.",
+          "answer": true,
+          "explanation": "Article 57 describes its purpose.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 57"
+            }
+          ]
+        },
+        {
+          "id": "a23-2",
+          "statement": "Sandbox participation automatically waives GDPR.",
+          "answer": false,
+          "explanation": "Article 59 sets specific conditions and GDPR remains relevant.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 59"
+            }
+          ]
+        },
+        {
+          "id": "a23-3",
+          "statement": "Real-world testing has its own safeguards.",
+          "answer": true,
+          "explanation": "Articles 60 and 61 address these.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 60–61"
+            }
+          ]
+        },
+        {
+          "id": "a23-4",
+          "statement": "The term sandbox makes any prohibited practice lawful.",
+          "answer": false,
+          "explanation": "The prohibition rules are not removed by the label.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 5, 57"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a24",
+      "module": "ai",
+      "title": "Monitoring, incidents and corrective action",
+      "level": "Professional study",
+      "objective": "Follow responsibilities after a system is deployed.",
+      "concepts": [
+        "Providers of high-risk AI must establish applicable post-market monitoring to collect and analyze information on performance during use.",
+        "When a serious incident occurs, the responsible provider has reporting obligations under Article 73. Deployers also have relevant obligations to inform the provider and authorities and respond to identified risks.",
+        "An AI incident may also be a personal data breach, but the AI Act and GDPR have distinct definitions and reporting triggers."
+      ],
+      "example": "A grading tool suddenly produces systematically incorrect results following an update. Stop or contain the harmful use as appropriate, inform the responsible actors and assess reporting requirements.",
+      "nuance": "Do not assume the GDPR 72-hour rule is the AI Act reporting deadline.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 20, 26(5), 72–73"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a24-1",
+          "statement": "Post-market monitoring concerns performance after market placement or use.",
+          "answer": true,
+          "explanation": "Article 72 addresses ongoing monitoring.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 72"
+            }
+          ]
+        },
+        {
+          "id": "a24-2",
+          "statement": "Deployers never need to respond to identified risks.",
+          "answer": false,
+          "explanation": "Article 26(5) sets relevant duties.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 26(5)"
+            }
+          ]
+        },
+        {
+          "id": "a24-3",
+          "statement": "AI Act serious incident reporting and GDPR breach reporting have distinct triggers.",
+          "answer": true,
+          "explanation": "The legal definitions and obligations differ.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 73"
+            }
+          ]
+        },
+        {
+          "id": "a24-4",
+          "statement": "One standard GDPR reporting deadline automatically applies to every AI incident.",
+          "answer": false,
+          "explanation": "Article 73 has its own reporting timeframes.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 73"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a25",
+      "module": "ai",
+      "title": "AI governance, complaints and enforcement",
+      "level": "Professional study",
+      "objective": "Recognize authorities, rights and enforcement tools.",
+      "concepts": [
+        "The AI Office supports EU-level implementation and supervises GPAI within its remit. Member States designate competent national authorities, including market surveillance authorities.",
+        "Article 85 gives people a route to complain to the relevant market surveillance authority about alleged infringements. Article 86 provides a right to a clear and meaningful explanation in certain high-risk AI decisions with legal or similarly significant effects.",
+        "Penalties depend on the violation, applicable rules and responsible actor. Public bodies may be subject to national arrangements. Check the actual rules rather than assuming one fine applies to every AI issue."
+      ],
+      "example": "A student believes AI used in an admissions decision caused an unlawful outcome. Identify the academic complaint route, the relevant AI Act rights and any separate GDPR rights.",
+      "nuance": "National authorities and procedures can develop. Do not equate every AI complaint with a GDPR complaint.",
+      "terms": {},
+      "references": [
+        {
+          "source": "ai_current",
+          "location": "Art. 64–70, 85–86, 99–101"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a25-1",
+          "statement": "The AI Office and national authorities have identical roles in all cases.",
+          "answer": false,
+          "explanation": "The Act allocates responsibilities between them.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 64–70"
+            }
+          ]
+        },
+        {
+          "id": "a25-2",
+          "statement": "Article 85 provides a route to complain to a relevant market surveillance authority.",
+          "answer": true,
+          "explanation": "It addresses complaints alleging infringement.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 85"
+            }
+          ]
+        },
+        {
+          "id": "a25-3",
+          "statement": "The right to explanation under Article 86 has specific conditions.",
+          "answer": true,
+          "explanation": "It applies to specified decisions using certain high-risk systems.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 86"
+            }
+          ]
+        },
+        {
+          "id": "a25-4",
+          "statement": "Every AI Act violation has the same maximum penalty.",
+          "answer": false,
+          "explanation": "The law distinguishes types of infringement and actors.",
+          "references": [
+            {
+              "source": "ai_current",
+              "location": "Art. 99–101"
             }
           ]
         }
