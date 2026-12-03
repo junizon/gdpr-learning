@@ -277,7 +277,7 @@ elif page=='Learn':
     st.header(l['title']); st.caption(l['level']); st.markdown('**Learning objective**'); st.write(l['objective'])
     st.markdown('**Core concepts**')
     for item in l['concepts']: st.markdown('- '+item)
-    st.markdown('**University example (fictional)**'); st.write(l['example'])
+    st.markdown('**University example (fictional)**' if l['module'] in ('research','education','operations') else '**Practical example (fictional)**'); st.write(l['example'])
     st.markdown('**Important nuance**'); st.write(l['nuance'])
     if l.get('terms'):
         with st.expander('Dutch terminology'):
