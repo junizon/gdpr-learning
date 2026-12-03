@@ -1,5 +1,5 @@
 {
-  "version": "1.7.2",
+  "version": "1.7.3",
   "reviewed": "2026-11-30",
   "sources": {
     "gdpr": {
@@ -152,7 +152,7 @@
     {
       "id": "gdpr",
       "title": "GDPR",
-      "description": "Full learning pathway covering principles, lawful bases, rights, responsibilities, security, transfers and enforcement."
+      "description": "General GDPR course covering principles, lawful bases, rights, responsibilities, security, transfers and enforcement, with examples from different sectors."
     },
     {
       "id": "ai",
@@ -188,15 +188,15 @@
       "level": "Foundation",
       "objective": "Distinguish personal, pseudonymized and anonymous information.",
       "concepts": [
-        "Personal data are information about a living person who is identified or can be identified. You do not need to know their name: a student number or combination of details can identify someone indirectly.",
+        "Personal data are information about a living person who is identified or can be identified. You do not need to know their name: an account number or combination of details can identify someone indirectly.",
         "Pseudonymization means processing personal data so they cannot be attributed to a particular person without additional information. Keep that information separately and protect it with technical and organizational measures. Pseudonymization reduces risk but does not automatically make data anonymous.",
         "Anonymity requires considering means reasonably likely to be used to identify a person, taking account of context and available technology.",
         "**What makes data personal?** Consider content, purpose and effect. A record may relate to a person because it describes them, is used to evaluate them or affects their treatment. An opinion or inaccurate inference can therefore be personal data too. Identifiability is not limited to whether the file contains a name.",
-        "**How can separate pieces of information identify someone?** A student number, IP address or unusual combination of personal details may identify a person when combined with other available information. Recital 26 asks us to consider practical means, costs, time and technology. Different people receiving the data may have different ways of identifying someone.",
+        "**How can separate pieces of information identify someone?** A customer number, IP address or unusual combination of personal details may identify a person when combined with other available information. Recital 26 asks us to consider practical means, costs, time and technology. Different recipients may have different means of identification.",
         "**Anonymization is a result, not a single action.** Removing names is a first step. Ask whether someone could single out a person, match records or work out something about them. Small groups, rare diagnoses, recordings and quotations can reveal identities. Check before publishing; even group statistics are not always anonymous.",
-        "**Does GDPR apply?** A Dutch university remains subject to GDPR for processing carried out in the context of its EU establishment, even if a server is abroad (Article 3(1)). Article 3(2) also covers some organizations outside the EU that offer goods or services to people in the EU or monitor their behavior there. Nationality is not the deciding factor. Article 2 covers automated processing and paper records that form, or are intended to form, part of an organized filing system. The purely personal or household exception does not normally cover university research."
+        "**Does GDPR apply?** A Dutch company remains subject to GDPR for processing carried out in the context of its EU establishment, even if a server is abroad (Article 3(1)). Article 3(2) also covers some non-EU organizations offering goods or services to people in the EU or monitoring their behavior there. Nationality is not the deciding factor. Article 2 covers automated processing and paper records that form, or are intended to form, part of an organized filing system. The purely personal or household exception does not normally cover professional activities."
       ],
-      "example": "A researcher removes names from interviews before publication. One participant describes being the only person in a particular job in a small department. Readers who know that department may recognize them. The transcript therefore cannot be assumed anonymous. A table containing sufficiently broad survey totals may be anonymous if realistic identification risks have been ruled out. GDPR still applies to the identifiable source records and the process of anonymizing them.",
+      "example": "A customer database replaces names with account codes, but the retailer keeps a key linking the codes to customers. The retailer still processes personal data. A published table of broad sales totals may be anonymous if no person is reasonably identifiable. GDPR still applies to the identifiable source records and the process of anonymizing them.",
       "nuance": "Identifiability is contextual. Removing direct identifiers does not establish that a dataset is anonymous; consider linkage and small groups.",
       "terms": {
         "persoonsgegevens": "personal data",
@@ -216,7 +216,7 @@
       "questions": [
         {
           "id": "g01-1",
-          "statement": "A student number can be personal data even when a name is absent.",
+          "statement": "A customer account number can be personal data even when a name is absent.",
           "answer": true,
           "explanation": "An identifier can enable indirect identification.",
           "references": [
@@ -228,9 +228,9 @@
         },
         {
           "id": "g01-2",
-          "statement": "Keeping a code key that the university can use in a separate secure location makes the coded records anonymous for the university.",
+          "statement": "Keeping a code key that the controller can use in a separate secure location makes the coded records anonymous for that controller.",
           "answer": false,
-          "explanation": "The university can still link records to people; separation protects the data but does not make them anonymous.",
+          "explanation": "The controller can still link records to people; separation protects the data but does not make them anonymous.",
           "references": [
             {
               "source": "gdpr",
@@ -252,7 +252,7 @@
         },
         {
           "id": "g01-4",
-          "statement": "An incorrect prediction about an identifiable student's ability can still be personal data.",
+          "statement": "An incorrect prediction about an identifiable customer's financial situation can still be personal data.",
           "answer": true,
           "explanation": "Personal data do not have to be correct. What matters is whether the information relates to an identifiable person.",
           "references": [
@@ -292,7 +292,7 @@
         },
         {
           "id": "g01-7",
-          "statement": "GDPR can still apply when a Dutch university processes data for its EU-based activities on a server outside the EU.",
+          "statement": "GDPR can still apply when a Dutch business processes data for its EU-based activities on a server outside the EU.",
           "answer": true,
           "explanation": "Article 3(1) applies even if the actual processing occurs outside the EU. International transfer rules may also apply.",
           "references": [
@@ -304,7 +304,7 @@
         },
         {
           "id": "g01-8",
-          "statement": "A researcher can use GDPR's household exception for work-related participant records just because they keep them at home.",
+          "statement": "A professional can use GDPR's household exception for work-related client records just because they keep them at home.",
           "answer": false,
           "explanation": "The exception covers purely personal or household activities, not professional research carried out at home.",
           "references": [
@@ -327,13 +327,13 @@
         "Article 6 requires an applicable lawful basis. Public task must have a basis in EU or member-state law; consent is not a universal default.",
         "Special-category data require an applicable Article 9 condition in addition to Article 6.",
         "**How to approach a case.** Start with a clear purpose. Find the lawful basis. Check the Article 5 principles and any extra rules such as Article 9 for health data. You must meet all applicable requirements, not choose between them.",
-        "**How to read the law.** Articles set binding rules. Recitals explain their purpose and context. Guidance and court judgments help interpret them. University policies can set local procedures but cannot override the law.",
+        "**How to read the law.** Articles set binding rules. Recitals explain their purpose and context. Guidance and court judgments help interpret them. Organizational policies can set local procedures but cannot override the law.",
         "**A practical sequence.** Define the purpose before choosing the lawful basis. Next test necessity, assess all principles, identify whether Article 9 or 10 applies, and consider transparency, retention, rights and security. A lawful basis is not a permission to ignore these other constraints.",
-        "**A university has many purposes.** Examination administration, voluntary alumni communications and employee recruitment need not rely on the same basis. A university's legal status or mission does not establish a basis for every data use. The eleven dedicated lessons that follow examine each element in detail.",
+        "**One organization, many purposes.** A retailer may process delivery details to perform a contract, retain invoices under a legal obligation and rely on valid consent for optional publicity. The same organization can have different lawful bases for different activities.",
         "**Which legal question are you answering?** Article 5 tells us how personal data must be handled. Article 6 tells us what makes the processing lawful. Article 9 sets extra rules for special categories, such as health data. Article 24 explains the controller's responsibility. A secure system, signed agreement or ethics approval cannot take the place of a lawful basis."
       ],
-      "example": "A university collects contact details and previous qualifications to administer enrollment. If these are necessary for a legally established enrollment duty or public task, Article 6(1)(c) or (e) may provide the basis, depending on the specific law. Collecting unrelated social media histories is not justified by that basis alone. The university must also inform students, restrict access, set retention limits and secure the records.",
-      "nuance": "A university cannot assume that every activity is a public task. Identify the actual purpose and legal basis; Article 6(1)(f) is unavailable to public authorities when performing their tasks.",
+      "example": "An online shop needs a delivery address to fulfill an order. Contract necessity may justify using it for delivery, but not collecting unrelated browsing histories. The shop must also explain processing, restrict access, set appropriate retention limits and secure the records.",
+      "nuance": "An organization cannot assume that every activity is a public task. Identify the actual purpose and legal basis; Article 6(1)(f) is unavailable to public authorities when performing their tasks.",
       "terms": {
         "grondslag": "lawful basis",
         "doelbinding": "purpose limitation",
@@ -392,7 +392,7 @@
         },
         {
           "id": "g02-4",
-          "statement": "Different activities within the same university may rely on different lawful bases.",
+          "statement": "Different activities within the same organization may rely on different lawful bases.",
           "answer": true,
           "explanation": "The basis depends on the specific processing purpose and conditions.",
           "references": [
@@ -404,7 +404,7 @@
         },
         {
           "id": "g02-5",
-          "statement": "A university can use a privacy notice instead of establishing a lawful basis.",
+          "statement": "A company can use a privacy notice instead of establishing a lawful basis.",
           "answer": false,
           "explanation": "Information obligations and lawfulness are separate.",
           "references": [
@@ -428,7 +428,7 @@
         },
         {
           "id": "g02-7",
-          "statement": "A department can meet the accountability principle by documenting that no valid lawful basis exists and proceeding anyway.",
+          "statement": "A controller can meet the accountability principle by documenting that no valid lawful basis exists and proceeding anyway.",
           "answer": false,
           "explanation": "Accountability requires compliance and the ability to show compliance, not simply recording noncompliance.",
           "references": [
@@ -440,7 +440,7 @@
         },
         {
           "id": "g02-8",
-          "statement": "A legal duty to keep a record can still apply even if the university originally collected it under a different lawful basis.",
+          "statement": "A legal duty to keep a record can still apply even if the organization originally collected it under a different lawful basis.",
           "answer": true,
           "explanation": "Assess the legal obligation to retain the record separately from the original reason for collecting it.",
           "references": [
@@ -461,11 +461,11 @@
       "concepts": [
         "**Three questions, not one.** Is the processing lawful? Is it fair to the people involved? Can they understand what happens to their data? A valid legal basis does not automatically make a process fair or transparent.",
         "**Read the law.** Start with Article 5(1)(a), then Articles 12–14. Article 12 concerns understandable and accessible communication. Article 13 applies to collection from the individual, while Article 14 addresses other sources, with its own exceptions and timing.",
-        "**Information is not consent.** A privacy notice explains what happens; it is not itself a lawful basis. If the university relies on a legal obligation, asking a student to accept a notice does not change the legal basis. If it relies on consent, the separate Article 7 requirements must be met.",
+        "**Information is not consent.** A privacy notice explains what happens; it is not itself a lawful basis. If an employer relies on a legal obligation for payroll processing, asking staff to accept a notice does not change the legal basis. If processing relies on consent, the separate Article 7 requirements must be met.",
         "**Fairness in practice.** A process can be lawful in the sense of having an Article 6 basis, yet still be unfair if it misleads people, ignores their reasonable expectations or treats them unjustifiably. Examine consequences and alternatives. Incorrect predictions also raise the separate accuracy principle in Article 5(1)(d).",
-        "**What should a privacy notice tell people?** Explain why their data are used, the lawful basis, who receives the data, how long they are kept and what rights people have. Article 13 applies when you collect data from the person. Article 14 has its own requirements and deadlines when you obtain data elsewhere. For example, a university receiving records from another institution may need to explain where the information came from. A short summary can help people understand a notice, provided the full required information remains available."
+        "**What should a privacy notice tell people?** Explain why their data are used, the lawful basis, who receives the data, how long they are kept and what rights people have. Article 13 applies when you collect data from the person. Article 14 has its own requirements and deadlines when you obtain data elsewhere. For example, a company receiving data from another source may need to explain where the information came from. A short summary can help people understand a notice, provided the full required information remains available."
       ],
-      "example": "A university records students' login activity to investigate technical problems. It later wants to use those same logs to predict which students may be struggling and alert teachers. First check whether the new purpose is compatible with technical support under Articles 5(1)(b) and 6(4), where applicable. If compatible, the original lawful basis may still support the processing; if incompatible, a change of notice or another ordinary Article 6 basis does not by itself cure the incompatibility. Fresh valid consent for the new purpose or qualifying law under Article 6(4) would be possible routes, subject to all conditions. A general notice about technical support is not permission for monitoring, and students must receive the required information about the new purpose before reuse, subject to applicable exceptions. Low login activity may be a misleading sign of disengagement because a student may study offline. A voluntary support service may be less intrusive than using predictions to determine grades, but neither approach is automatically lawful or unlawful. Consider the actual need, consequences, alternatives and safeguards. Screen for a DPIA and assess Article 22 if the system makes solely automated decisions with legal or similarly significant effects.",
+      "example": "An employer must retain certain payroll records under applicable law. It must explain the processing to staff, but does not need their GDPR consent for that legal obligation. Now consider a retailer using accurate information about a customer's financial difficulties to target them with exploitative offers. Even if the information is accurate, the use may be unfair. These examples illustrate three separate requirements: establish a lawful basis, treat people fairly and give them clear information. Meeting one requirement does not automatically satisfy the others.",
       "nuance": "A privacy notice is an information duty, not a lawful basis. When a controller plans a new purpose, Articles 13(3) and 14(4) generally require further information before the new processing. Consider their specific exceptions. Updating a notice does not make an otherwise incompatible or unlawful new purpose permissible.",
       "terms": {
         "rechtmatigheid": "lawfulness",
@@ -497,7 +497,7 @@
         },
         {
           "id": "g06-2",
-          "statement": "A university must generally inform people about processing even if it relies on a legal obligation rather than consent.",
+          "statement": "A controller must generally provide privacy information even if it relies on a legal obligation rather than consent.",
           "answer": true,
           "explanation": "Transparency duties apply independently of the lawful basis, subject to the applicable exceptions.",
           "references": [
@@ -513,9 +513,9 @@
         },
         {
           "id": "g06-3",
-          "statement": "A student prediction can be accurate but still be used unfairly.",
+          "statement": "Personal data can be accurate but still be processed unfairly.",
           "answer": true,
-          "explanation": "Accuracy and fairness are separate requirements. For example, using an accurate prediction for an unjustifiably harmful purpose may still be unfair.",
+          "explanation": "Accuracy and fairness are separate requirements. For example, accurate knowledge of a person's financial difficulties could still be used unfairly to target exploitative offers.",
           "references": [
             {
               "source": "gdpr",
@@ -525,7 +525,7 @@
         },
         {
           "id": "g06-4",
-          "statement": "Article 14 is relevant when a university obtains personal data from another institution instead of directly from the student.",
+          "statement": "Article 14 is relevant when a company obtains personal data from a third-party source instead of directly from the individual.",
           "answer": true,
           "explanation": "Article 14 covers information duties for data obtained indirectly, subject to its conditions and exceptions.",
           "references": [
@@ -537,7 +537,7 @@
         },
         {
           "id": "g06-5",
-          "statement": "Telling students about a new use of their data means the university no longer has to assess whether that use is necessary.",
+          "statement": "Telling customers about a new use of their data means the company no longer has to assess whether that use is necessary.",
           "answer": false,
           "explanation": "Transparency is not a substitute for necessity, minimization or a lawful basis.",
           "references": [
@@ -553,9 +553,9 @@
         },
         {
           "id": "g06-6",
-          "statement": "A student must consent to a privacy notice even when the university already has a valid Article 6(1)(c) legal-obligation basis.",
+          "statement": "A controller that processes personal data under a valid Article 6(1)(c) legal obligation must also obtain the individual's consent to that processing.",
           "answer": false,
-          "explanation": "No additional consent is required merely to make processing lawful under a valid legal obligation. The university still needs to provide required information.",
+          "explanation": "No additional GDPR consent is required for processing supported by a valid legal obligation. The controller still needs to provide required privacy information.",
           "references": [
             {
               "source": "gdpr",
@@ -569,23 +569,19 @@
         },
         {
           "id": "g06-7",
-          "statement": "When a university gets student data from another institution, it must consider Article 14's information requirements rather than relying only on Article 13.",
+          "statement": "When a controller obtains data indirectly and intends to disclose them to another recipient, Article 14 may require information to be provided no later than the first disclosure.",
           "answer": true,
-          "explanation": "Article 14 has its own information requirements, timing rules and exceptions for indirect collection.",
+          "explanation": "Article 14(3)(c) requires information at the latest when data are first disclosed to another recipient, subject to Article 14(5) exceptions.",
           "references": [
             {
               "source": "gdpr",
-              "location": "Art. 14"
-            },
-            {
-              "source": "gdpr",
-              "location": "Recital 58 (interpretive context)"
+              "location": "Art. 14(3)(c), 14(5)"
             }
           ]
         },
         {
           "id": "g06-8",
-          "statement": "A university may leave out required information about how long data are kept just to make a privacy notice shorter.",
+          "statement": "A controller may leave out required retention information just to make a privacy notice shorter.",
           "answer": false,
           "explanation": "Article 13(2)(a) requires the retention period or the criteria used to determine it.",
           "references": [
@@ -608,13 +604,13 @@
       "level": "Foundation — professional depth",
       "objective": "Distinguish a purpose from a method, and evaluate whether a new use is compatible.",
       "concepts": [
-        "**Why are the data needed?** The purpose is the reason for using data, not the software or department. 'Improve education' is too broad to tell you whether specific data are needed. 'Send students reminders about booked appointments' is more useful.",
+        "**Why are the data needed?** The purpose is the reason for using data, not the software or department. 'Improve services' is too broad to determine whether specific data are needed. 'Send customers reminders about booked appointments' is more useful.",
         "**Can you use the data for a new purpose?** If the new processing is not based on new consent or on qualifying EU or national law under Article 6(4), assess compatibility: the link between purposes, the original collection context and expectations, the nature of the data, consequences and safeguards. Recital 50 explains that compatible further processing does not require a separate lawful basis, provided the original basis supports that processing. An incompatible purpose cannot simply be made lawful by selecting a different ordinary Article 6 basis or updating a notice.",
         "**Research is special, not unrestricted.** Genuine scientific research, historical research, public-interest archiving and statistics are treated as compatible purposes under Article 5(1)(b) if Article 89(1) safeguards apply. This does not remove Article 6, Article 9, transparency duties or other legal restrictions. For a separate controller receiving data, assess its own lawful basis.",
         "**Document a change.** Identify the proposed purpose, data, recipients, original participant information and possible consequences. Articles 13(3) and 14(4) require information on the new purpose before further processing where applicable.",
-        "**Try a real example.** A student service collects phone numbers to send appointment reminders. A research team later wants those numbers for a well-being study. Would the students expect this? Does the team really need phone numbers? Could the service send an invitation instead? Check the original purpose, what students were told, the lawful basis for sharing and receiving the data, and the research safeguards. The research compatibility rule does not give researchers automatic access to existing records."
+        "**Try a real example.** A repair company collects phone numbers to arrange visits. A marketing partner later wants those numbers for advertising. Would customers expect this? Could the aim be achieved without sharing the numbers? Check the original purpose, what people were told, the conditions for the new purpose and the lawful basis for sharing and receiving data."
       ],
-      "example": "A university collected exam marks to determine whether students passed. A research team wants to study whether teaching methods affect outcomes. If this is genuine scientific research with Article 89 safeguards, Article 5(1)(b) treats the research purpose as compatible; other GDPR requirements still apply. A dashboard using the same marks to exclude particular students is an operational decision, not scientific research. It cannot rely on the research compatibility rule. Assess its own purpose, lawful basis, necessity, fairness and any automated decision-making.",
+      "example": "A retailer collects delivery addresses to fulfill orders and later wants to share the addresses with an unrelated advertising company. The new purpose differs from delivery. Check compatibility under Article 6(4) where applicable, including expectations, consequences and safeguards. If incompatible, changing the notice or selecting another ordinary lawful basis does not itself solve the problem. Fresh valid consent for the new use or qualifying law may provide a route, subject to all conditions. Genuine scientific research has a separate compatibility rule with Article 89 safeguards.",
       "nuance": "Article 6(4) is not itself a seventh lawful basis. Where the proposed use is outside what the original consent covers, do not treat a compatibility analysis as a way to bypass consent restrictions.",
       "terms": {
         "doelbinding": "purpose limitation",
@@ -729,7 +725,7 @@
         },
         {
           "id": "g07-8",
-          "statement": "Calling a dashboard that makes operational decisions about students 'research' automatically makes the new use compatible with the original purpose.",
+          "statement": "Calling an operational customer-scoring system 'scientific research' automatically makes its new purpose compatible with the original purpose.",
           "answer": false,
           "explanation": "The actual purpose and safeguards matter. A research label cannot turn operational decisions into scientific research.",
           "references": [
@@ -750,11 +746,11 @@
       "concepts": [
         "**Collect what you need, not everything you can get.** Article 5(1)(c) requires data to be adequate, relevant and limited to what is necessary. Too little information can also cause mistakes. Ask why each piece of information is needed for this specific purpose.",
         "**Consider alternatives.** Compare full dates of birth with age bands, recorded interviews with notes, continuous monitoring with targeted checks and raw records with statistics. Ask whether a less intrusive approach would achieve the same objective effectively. Cost or convenience alone is not a blanket justification.",
-        "**Minimization extends beyond fields.** Article 25(2) addresses the amount collected, extent of processing, storage and accessibility. Restrict access by role and purpose. A legitimate need for one staff member does not justify access by an entire faculty.",
+        "**Minimization extends beyond fields.** Article 25(2) addresses the amount collected, extent of processing, storage and accessibility. Restrict access by role and purpose. A legitimate need for one staff member does not justify access by an entire company.",
         "**Research design matters.** A study may genuinely need very detailed data or need to match records from the same participant over time. Explain why the method needs this, remove unnecessary identifiers, separate the code key and consider whether results can later be grouped.",
-        "**What do researchers really need?** A team comparing attendance and exam results needs to match records for the same student over time. It does not need students' names during analysis. Keep the key that links names to study codes separate, and restrict access to it. If the key is needed for follow-up, explain why. Consider not only how many fields you collect, but also how revealing they are. A video containing a face and voice may be more intrusive than several coded survey answers."
+        "**What does an analyst really need?** A company analyzing repeat purchases may need to link transactions for the same customer without knowing their name. Keep the key separately and restrict access. Consider not only how many fields are collected, but how revealing they are. A video containing a face and voice may be more intrusive than several coded responses."
       ],
-      "example": "A study comparing broad age groups requests full names, exact dates of birth and addresses. If age bands and a study code can answer the research question, the other fields are unnecessary for that analysis. A different study investigating changes precisely over time might genuinely need exact age at each measurement. The test is what is necessary for the actual purpose, not which data are easiest to obtain.",
+      "example": "A community survey compares results by age group. If age bands and a participant code answer the question, full names, exact birth dates and home addresses are unnecessary for analysis. A different study investigating age precisely over time may need greater precision. Collect only what is needed for the specific purpose.",
       "nuance": "Minimization does not mean deliberately collecting inadequate information or destroying records that must be retained. It requires a defensible link between the specific purpose and the amount, precision and accessibility of data.",
       "terms": {
         "dataminimalisatie": "data minimization",
@@ -899,11 +895,11 @@
       "concepts": [
         "**Accuracy depends on what the record is for.** An old address may be wrong for sending today's mail, but correct as a record of where someone lived five years ago. Correct inaccurate information without silently changing the historical evidence.",
         "**Reasonable steps.** The controller must take reasonable measures to correct or erase inaccurate data relevant to the purpose. Consider who entered a value, how it is checked, how the person can challenge it and whether later recipients need to be informed.",
-        "**Retention is purpose-specific.** Identify when the purpose ends, relevant statutory or contractual constraints, review dates and disposal methods. Different parts of a student file or research project may need different retention periods. GDPR does not create a general ten-year rule.",
+        "**Retention is purpose-specific.** Identify when the purpose ends, relevant legal or contractual constraints, review dates and disposal methods. Invoices, support records and account logs may require different retention periods. GDPR does not create one uniform retention period.",
         "**Longer research storage.** Article 5(1)(e) allows extended retention when processing is solely for specified archiving, research or statistical purposes, subject to Article 89 safeguards. This is not a general permission to retain all operational data indefinitely.",
         "**What happens when the retention period ends?** A retention schedule should say when the period starts, who is responsible, when to review the records and how to dispose of them. Deleting a file from an app may leave copies in archives or backups. Some backups cannot be edited one record at a time, so controlled expiry may be needed. Check how the actual system works. If research results must be preserved but identifying information is no longer needed, consider making the results genuinely anonymous."
       ],
-      "example": "An exam board must keep an official result and decision record. The assessment platform also stores webcam recordings and working notes. A legal duty to retain the result does not automatically apply to the footage. Establish the applicable retention rules and whether the recordings remain necessary, including for any appeals. If they are no longer needed and no valid exception applies, remove them securely.",
+      "example": "A retailer must retain certain invoices for tax purposes. That does not automatically justify retaining delivery-tracking logs, support recordings or outdated contact details for the same period. Determine the purpose and applicable retention requirements for each category, then delete or anonymize personal data when they are no longer necessary unless a valid exception applies.",
       "nuance": "Rectification does not necessarily mean deleting a disputed professional opinion; distinguish accurate recording of an opinion from inaccurate underlying facts, and consider adding a supplementary statement under Article 16.",
       "terms": {
         "juistheid": "accuracy",
@@ -935,7 +931,7 @@
         },
         {
           "id": "g09-2",
-          "statement": "GDPR gives all university records a uniform retention period.",
+          "statement": "GDPR gives every type of personal data the same retention period.",
           "answer": false,
           "explanation": "Retention must be justified by purpose and applicable rules.",
           "references": [
@@ -979,9 +975,9 @@
         },
         {
           "id": "g09-5",
-          "statement": "A retention requirement for final grades automatically applies to every recording used in producing the grades.",
+          "statement": "A legal requirement to retain invoices automatically requires retaining all related customer support recordings for the same period.",
           "answer": false,
-          "explanation": "Each data category needs its own retention justification.",
+          "explanation": "Different records serve different purposes and require their own retention justification.",
           "references": [
             {
               "source": "gdpr",
@@ -1040,11 +1036,11 @@
       "concepts": [
         "**Three things to protect.** Confidentiality means preventing unauthorized access or sharing. Integrity means keeping data correct and protected against unwanted changes. Availability means making sure authorized people can access the data when they need them.",
         "**Risk-based measures.** Article 32 requires measures suited to the risks, considering technical possibilities, implementation costs, processing context and risks to individuals. Encryption, access restrictions, resilient backups and periodic testing are examples, not an identical mandatory checklist for every activity.",
-        "**Institutional context.** A research dataset containing health observations may require more stringent access management than a public event registration list. Evaluate both the likelihood and severity of harm, including re-identification and inappropriate sharing.",
+        "**Context matters.** A database containing medical histories may need more stringent access management than a list of public event registrants. Evaluate both the likelihood and severity of harm, including inappropriate disclosure and identification.",
         "**Verify controls.** A policy or supplier promise is not proof that a safeguard works. Consider permission reviews, restoration tests, incident reporting, secure deletion and whether staff know how to use the system safely.",
         "**What if an account is compromised?** A supplier tells you that someone gained access to a staff account. Find out which files the account could open, whether logs show access, and whether sensitive files were encrypted. Contain the incident and assess possible harm to people. No evidence of unauthorized disclosure does not mean that no disclosure occurred. Decide separately whether breach reporting is required and what longer-term security improvements are needed."
       ],
-      "example": "A thesis dataset containing identifiable personal data is accidentally deleted and the backup cannot be restored. Accidental destruction or loss is a personal data breach under Article 4(12); an unauthorized disclosure is not required. Document the breach. Assess whether it poses a risk to people, and if so whether authority notification and, at the higher threshold, communication to affected individuals are required.",
+      "example": "A clinic's appointment database containing personal data is accidentally deleted and its backup cannot be restored. Loss or destruction can constitute a personal data breach under Article 4(12), even without disclosure to an outsider. Document the breach and assess the separate notification thresholds under Articles 33 and 34.",
       "nuance": "Encryption is valuable but not synonymous with anonymity. Lost encrypted devices may present lower confidentiality risk, but other dimensions and the actual accessibility of the data must still be examined.",
       "terms": {
         "integriteit": "integrity",
@@ -1132,7 +1128,7 @@
         },
         {
           "id": "g10-6",
-          "statement": "A supplier's security certificate removes the need for the university to assess its processing risks.",
+          "statement": "A supplier's security certificate removes the need for the controller to assess its processing risks.",
           "answer": false,
           "explanation": "The controller retains risk-based responsibilities.",
           "references": [
@@ -1164,7 +1160,7 @@
         },
         {
           "id": "g10-8",
-          "statement": "Limiting account permissions is unnecessary once a university has encrypted the storage device.",
+          "statement": "Limiting account permissions is unnecessary once a company has encrypted its storage device.",
           "answer": false,
           "explanation": "Encryption and access control address different risk pathways; safeguards must suit the processing.",
           "references": [
@@ -1185,11 +1181,11 @@
       "concepts": [
         "**Accountability means doing the right thing and showing that you did it.** Article 5(2) requires the controller to comply with the principles and demonstrate compliance. A signed form is not enough if actual access, data use or retention contradicts it.",
         "**Evidence follows the risk.** A routine administrative process may be documented through a processing record, lawful-basis reasoning and established controls. Higher-risk monitoring may need a DPIA, a decision on alternatives, stronger controls and periodic review. Avoid paperwork that duplicates an existing valid assessment.",
-        "**Roles differ.** The controller is responsible for compliance. The DPO provides independent advice and monitoring; the processor implements its own applicable obligations and follows instructions. A university can allocate operational tasks internally without transferring its legal accountability to a coordinator.",
+        "**Roles differ.** The controller is responsible for compliance. The DPO provides independent advice and monitoring; the processor implements its own applicable obligations and follows instructions. An organization can allocate operational tasks internally without transferring its legal accountability to an employee.",
         "**Accountability is ongoing.** New purposes, new recipients, changed software, access from another country or substantially changed risks can require reassessment. Keep decisions and safeguards current rather than treating approval as permanent.",
         "**Make the evidence match reality.** If a document says only researchers can access a dataset, check actual permissions, including administrators and technical support. When a supplier changes, the purpose and lawful basis may stay the same, but the processor agreement, recipients, international transfers and security may need review. Link the processing record, legal reasoning, responsibilities, safeguards and review date. Reuse accurate documentation rather than creating a new form for every change."
       ],
-      "example": "A university already has a processor agreement (DPA) and a risk assessment for a course platform. The supplier introduces AI analytics. If the feature is not used and causes no change to processing, the previous documentation may still be sufficient. If the feature sends identifiable student interactions to a new recipient or uses them for a new purpose, review those changes, including supplier roles, transfers and risk. The process owner and specialists assess the changes; reuse documentation that still accurately covers the service.",
+      "example": "A retailer already has a processor agreement and risk assessment for its customer-support platform. The supplier introduces AI analysis of customer chats. If the feature is not used and processing does not change, existing documentation may still suffice. If it sends personal data to a new recipient or uses them for a new purpose, review the affected roles, agreements, transfer arrangements and risks.",
       "nuance": "An Article 30 record describes processing; a DPIA assesses high risks. Neither document replaces the other when both are required. The DPO must be involved appropriately and independently, not made responsible for approving their own monitored decisions.",
       "terms": {
         "verantwoordingsplicht": "accountability",
@@ -1248,9 +1244,9 @@
         },
         {
           "id": "g11-4",
-          "statement": "Giving an employee privacy-related tasks transfers the university's legal accountability as controller to that employee.",
+          "statement": "Giving an employee privacy-related tasks transfers the organization's legal accountability as controller to that employee.",
           "answer": false,
-          "explanation": "The university remains responsible as controller. Employees can carry out tasks on its behalf.",
+          "explanation": "The controller remains responsible as controller. Employees can carry out tasks on its behalf.",
           "references": [
             {
               "source": "gdpr",
@@ -1323,14 +1319,14 @@
       "level": "Foundation — professional depth",
       "objective": "Compare all Article 6 bases and distinguish necessity from convenience.",
       "concepts": [
-        "**Consent (a).** A person genuinely agrees to a specific use of their data. Article 7 sets additional conditions. Consent may work for an optional activity, but is not necessarily suitable for unavoidable student or employee administration.",
+        "**Consent (a).** A person genuinely agrees to a specific use of their data. Article 7 sets additional conditions. Consent may work for an optional activity, but is not necessarily suitable for unavoidable public administration or employment processing.",
         "**Contract (b).** Processing necessary to perform a contract with the individual, or take requested pre-contract steps. Merely including a processing activity in contract terms does not make it necessary.",
         "**Legal obligation (c) and public task (e).** Both need a basis in EU or member-state law under Article 6(3). A specific legal duty is different from processing necessary for a legally grounded public-interest task. Identify the actual relevant duty or task.",
         "**Vital interests (d).** Protects vital interests of the person or another person, typically serious situations such as emergencies. Recital 46 explains that processing based on another person's vital interests should in principle occur only where processing cannot manifestly be based on another legal basis. It is not a general basis for institutional safety administration.",
         "**Legitimate interests (f).** Requires a legitimate interest, necessity and balancing against individual interests and rights. Public authorities cannot rely on it when performing their tasks. Article 9 conditions are additional where special categories are processed.",
         "**Legal obligation or public task?** A legal obligation means that the controller must do something under law. A public task means that the processing is needed for a task in the public interest or for official authority established by law. Both need a legal foundation under Article 6(3), but a law need not name every individual processing step. The choice also affects people's rights: Article 21 covers objections to public-task and legitimate-interest processing; Article 20 has different conditions for portability."
       ],
-      "example": "A grade record that the university is legally required to retain may rely on legal obligation. An optional alumni newsletter may rely on valid consent or legitimate interests where applicable, alongside relevant marketing rules. Delivering a requested contractual service may rely on contract necessity. Disclosing essential information in a life-threatening emergency may rely on vital interests. These are possible bases, not automatic conclusions: confirm the actual legal conditions for each purpose.",
+      "example": "A shop uses a customer's address to deliver an order under their contract. An employer retains payroll data under an applicable legal obligation. A municipality processes information needed for a task established by law. A charity asks people to consent to optional publicity. Emergency staff may need essential information to protect a person's vital interests. A business may rely on legitimate interests for proportionate fraud prevention if the conditions are met. These illustrate possible bases, not automatic conclusions.",
       "nuance": "A controller must determine and communicate the appropriate basis before processing. Do not select multiple speculative bases simply as fallbacks. Different processing operations can legitimately have different bases.",
       "terms": {
         "grondslag": "lawful basis",
@@ -1358,7 +1354,7 @@
         },
         {
           "id": "g12-2",
-          "statement": "A contract between a university and a software supplier automatically makes monitoring students necessary under Article 6(1)(b).",
+          "statement": "A contract between a company and its software supplier automatically makes employee monitoring necessary under Article 6(1)(b).",
           "answer": false,
           "explanation": "This basis concerns a contract with the person whose data are processed, not simply a contract with a supplier.",
           "references": [
@@ -1454,13 +1450,13 @@
       "objective": "Recognize valid consent, granular choice, withdrawal and the difference from participation consent.",
       "concepts": [
         "**What makes consent valid?** It must be freely given, specific, informed and unambiguous. People must actively indicate agreement: silence or an already ticked box is not enough. Explicit consent under Article 9(2)(a) requires an express indication of agreement.",
-        "**Freedom and dependency.** Students may fear academic consequences and employees may fear disadvantage. Recital 43 highlights power imbalances. A university must assess whether refusal or withdrawal can occur without detriment; consent is not categorically impossible in every university relationship.",
-        "**Separate purposes.** A student may agree to appear in an optional promotional video but decline later marketing use. Choices should reflect distinct purposes when appropriate; bundling unrelated purposes can undermine freedom and specificity.",
+        "**Freedom and dependency.** Employees may fear workplace consequences; people dealing with public authorities may feel unable to refuse. Recital 43 highlights power imbalances. Assess whether refusal or withdrawal can occur without detriment; consent is not categorically impossible in every unequal relationship.",
+        "**Separate purposes.** A customer may agree to appear in an optional publicity video but decline later marketing use. Choices should reflect distinct purposes when appropriate; bundling unrelated purposes can undermine freedom and specificity.",
         "**Withdrawal.** Withdrawal must be as easy as giving consent. It affects future consent-based processing, not the lawfulness of processing before withdrawal. Separate legal obligations and retention requirements need their own analysis.",
-        "**What if someone withdraws consent?** A participant withdraws consent to receive a research newsletter. Stop sending it. The controller may still need to keep limited proof of withdrawal or records required by a separate legal obligation. It cannot simply invent a new lawful basis to continue the same marketing. Make withdrawal easy and explain what will happen. In research, also distinguish stopping participation from what happens to previously collected data."
+        "**What if someone withdraws consent?** A customer withdraws consent to receive a newsletter. Stop sending it on that basis. The controller may still need to keep limited proof of withdrawal or records required by a separate legal obligation. It cannot simply invent a new lawful basis to continue the same marketing. Make withdrawal easy and explain what will happen."
       ],
-      "example": "A lecturer asks students to join research and also determines their grades. If refusing means losing course credit without an equivalent alternative, consent may not be freely given. Independent recruitment, equivalent alternatives and no academic consequences can help reduce pressure. They do not automatically establish valid GDPR consent: the university must still check whether the choice is free, informed, specific and unambiguous.",
-      "nuance": "Consent to participate in a research study is an ethical decision and may coexist with a non-consent GDPR basis. Explain the distinction clearly so participants understand what withdrawal means in the actual study.",
+      "example": "An employer asks staff to appear in an optional promotional video. If refusing might harm their job prospects, consent may not be freely given. A genuine choice without negative consequences, separate choices for different uses and an easy way to withdraw help support valid consent. A signature alone does not establish that the choice was free.",
+      "nuance": "Agreeing to receive a service, signing an employment document or acknowledging a privacy notice is not necessarily GDPR consent. Check the actual purpose, freedom of choice and Article 7 conditions.",
       "terms": {
         "toestemming": "consent",
         "intrekken": "withdraw",
@@ -1503,7 +1499,7 @@
         },
         {
           "id": "g13-3",
-          "statement": "The university must be able to demonstrate consent when relying on it.",
+          "statement": "The controller must be able to demonstrate consent when relying on it.",
           "answer": true,
           "explanation": "Article 7(1) places that responsibility on the controller.",
           "references": [
@@ -1515,9 +1511,9 @@
         },
         {
           "id": "g13-4",
-          "statement": "A student signature proves freedom of choice regardless of the grading relationship.",
+          "statement": "An employee's signature proves freedom of choice regardless of pressure from their manager.",
           "answer": false,
-          "explanation": "The actual conditions and possible detriment determine whether consent is free.",
+          "explanation": "Consent must be freely given. A signature does not establish that an employee could refuse without detriment.",
           "references": [
             {
               "source": "gdpr",
@@ -1543,9 +1539,9 @@
         },
         {
           "id": "g13-6",
-          "statement": "A signed ethical participation form automatically establishes Article 9 explicit consent for every use.",
+          "statement": "Signing a general service agreement automatically establishes explicit consent under Article 9 for every use of health data.",
           "answer": false,
-          "explanation": "Ethical permission and explicit GDPR consent have different requirements and scope.",
+          "explanation": "Explicit consent must concern the specific processing and meet the applicable consent conditions; a general contract signature does not establish it.",
           "references": [
             {
               "source": "gdpr",
@@ -1582,18 +1578,18 @@
     {
       "id": "g14",
       "module": "gdpr",
-      "title": "Public task in Dutch universities",
+      "title": "Public task and official authority",
       "level": "Foundation — professional depth",
-      "objective": "Analyze Article 6(1)(e) and its legal foundation in the Dutch higher-education context.",
+      "objective": "Understand Article 6(1)(e), its legal foundation and the necessity test.",
       "concepts": [
         "**Public task needs a basis in law.** Article 6(1)(e) concerns a task in the public interest or the exercise of official authority. Identify the EU or national law that establishes the task and explain why the data are needed. The law need not describe every individual processing step.",
-        "**Dutch university context.** The WHW describes functions of higher-education institutions and examination responsibilities. For example, Article 1.3 concerns institutional functions and Articles 7.12–7.12b concern examination boards. These are starting points for legal analysis, not a blanket authorization for every proposed data use.",
-        "**Separate purpose and necessity.** Teaching, scientific research and public knowledge transfer may form part of a university's statutory mission, but an optional profiling tool or marketing campaign is not automatically necessary for that mission. Consider less intrusive alternatives and applicable sector rules.",
+        "**A task established by law.** Public authorities and other organizations may carry out tasks in the public interest established by EU or member-state law. A broad mission statement is not a blanket authorization for every proposed use of personal data.",
+        "**Separate purpose and necessity.** A public service may require specific personal information, but an optional profiling tool or advertising campaign is not automatically necessary for that service. Consider less intrusive alternatives and applicable sector rules.",
         "**Rights still matter.** Article 21(1) provides a right to object to public-task processing on grounds relating to the individual's situation. The controller must assess the applicable grounds for continuing. Research has a distinct Article 21(6) rule.",
-        "**Connect the law to the actual task.** Start with the relevant WHW provision. Explain the university's task and why the requested information is needed for it. An exam board may need grades and evidence of assessment, but that does not justify tracking unrelated online activity. Article 6(3) also requires a public-interest objective and proportionate legal rules. If the exact legal basis is uncertain, record it as an open question rather than assuming it exists."
+        "**Connect the law to the actual task.** Identify the law establishing the public task or official authority. Explain why the specific information is needed. Article 6(3) requires the legal basis to meet an objective of public interest and be proportionate to the legitimate aim pursued. If the exact legal foundation is uncertain, establish it before relying on this basis."
       ],
-      "example": "An exam board needs assessed results to decide whether a student meets degree requirements. A legally grounded duty or public task may justify processing necessary evidence. Continuous tracking of that student's browsing behavior for summer-school advertising serves a different purpose. It cannot borrow the board's lawful basis simply because both activities take place at the university.",
-      "nuance": "The university's status, exact processing purpose and national legal basis need examination. Do not presume that a particular Dutch institution is a public authority for every activity, or that public task covers all research automatically.",
+      "example": "A municipality processes residents' information to perform a legally established public service. The public-task basis may cover information necessary for that service. It does not automatically cover tracking residents' unrelated browsing behavior for advertising. Identify the actual legal foundation and why each processing activity is necessary for the task.",
+      "nuance": "Public task is not determined solely by an organization's name or legal status. Identify the legally established task, the processing purpose and the necessity of the data.",
       "terms": {
         "taak van algemeen belang": "task in the public interest",
         "openbaar gezag": "official authority"
@@ -1602,10 +1598,6 @@
         {
           "source": "gdpr",
           "location": "Art. 6(1)(e), 6(3), 21; Recitals 45, 50"
-        },
-        {
-          "source": "whw",
-          "location": "Art. 1.3, 7.12–7.12b; consult current text"
         }
       ],
       "questions": [
@@ -1627,7 +1619,7 @@
         },
         {
           "id": "g14-2",
-          "statement": "A reference to a university's mission is sufficient without assessing the necessity of the actual processing.",
+          "statement": "A reference to an organization's public-interest mission is sufficient without assessing the necessity of the actual processing.",
           "answer": false,
           "explanation": "The processing must be necessary for the legally grounded task.",
           "references": [
@@ -1655,7 +1647,7 @@
         },
         {
           "id": "g14-4",
-          "statement": "A statutory examination function automatically authorizes unrelated marketing use of student records.",
+          "statement": "A legally established public service automatically authorizes unrelated marketing use of residents' personal data.",
           "answer": false,
           "explanation": "The new purpose must be evaluated separately.",
           "references": [
@@ -1691,7 +1683,7 @@
         },
         {
           "id": "g14-7",
-          "statement": "A legally grounded examination task can justify processing necessary evidence without requiring the law to name every database field.",
+          "statement": "A legally established public task can justify processing necessary information without requiring the law to name every database field.",
           "answer": true,
           "explanation": "Recital 45 and Article 6(3) permit a legal foundation covering more than one operation; necessity still matters.",
           "references": [
@@ -1703,7 +1695,7 @@
         },
         {
           "id": "g14-8",
-          "statement": "A university must always stop public-task processing as soon as someone objects under Article 21.",
+          "statement": "A controller must always stop public-task processing as soon as someone objects under Article 21.",
           "answer": false,
           "explanation": "The controller must assess the applicable objection rules and any grounds for continuing. An objection under Article 21(1) is not automatically decisive.",
           "references": [
@@ -1726,9 +1718,9 @@
         "**Necessity test.** Ask whether processing is actually needed to achieve that interest and whether an equally effective, less intrusive method exists. If the interest can be met without using personal data, this basis may not support the proposed processing.",
         "**Balancing test.** Consider the nature of the data, reasonable expectations, dependency, potential harm and safeguards. A legitimate interest does not prevail automatically. Record the reasoning and provide required information about the interest; the right to object also matters.",
         "**Case law.** In C-621/22 (KNLTB), the Court held that a commercial interest can potentially qualify without being expressly prescribed by law. It did not approve all commercial disclosures: necessity and balancing remained essential. The case is particularly relevant in the Netherlands because it involved the AP.",
-        "**Try the three tests.** An alumni association wants to organize an event. Contacting alumni who expect occasional messages is different from buying a list of strangers' contact details or publishing participants' names. First identify the legitimate interest. Then ask if the processing is needed, including whether a less intrusive method would work. Finally, weigh the impact on people against that interest. Safeguards can help with the balance, but cannot justify processing that is unnecessary."
+        "**Try the three tests.** A membership association wants to organize an event. Contacting members who expect occasional messages is different from buying a list of strangers' contact details or publishing attendees' names. Identify the legitimate interest, test necessity and weigh the impact on people against that interest. Safeguards can help with balancing but cannot justify unnecessary processing."
       ],
-      "example": "An alumni association wants to sell graduate contact information to a commercial partner. A commercial interest can be legitimate, but the association must establish necessity and balance the interest against graduates' rights and reasonable expectations. If sending an invitation for graduates to contact the partner themselves is equally effective and less intrusive, disclosure of the contact list may fail the necessity test. If the university acts as a public authority in performing its tasks, Article 6(1)(f) is unavailable for that processing.",
+      "example": "A membership association wants to sell members' contact details to a commercial partner. A commercial interest can be legitimate, but necessity and balancing must also be established. If sending an invitation for members to contact the partner themselves is equally effective and less intrusive, disclosure of the list may fail the necessity test. Article 6(1)(f) cannot be used by public authorities when performing their tasks.",
       "nuance": "Article 6(1)(f) does not apply to processing by public authorities in performing their tasks. Direct marketing objections under Article 21(2)–(3) have different consequences from general Article 21(1) objections.",
       "terms": {
         "gerechtvaardigd belang": "legitimate interest",
@@ -1877,10 +1869,10 @@
         "**Two legal requirements.** For special-category data, first identify a lawful basis under Article 6. Then identify a relevant exception to the general ban in Article 9(1). The categories include health, genetic data, certain biometric data, racial or ethnic origin, political opinions, religious or philosophical beliefs, trade union membership, and data about sex life or sexual orientation.",
         "**Biometric distinction.** A normal photograph is not automatically special-category biometric data. Article 9 addresses biometric data processed for unique identification. Technical processing and intended purpose matter. A photograph might nevertheless reveal other special categories depending on its use.",
         "**Choose the actual exception.** Article 9(2) includes explicit consent, specified employment or social protection conditions, vital interests, legal claims, substantial public interest, healthcare, public health and research subject to requirements. Research under Article 9(2)(j) needs a legal foundation and safeguards. UAVG Article 24 supplies a Dutch conditional research exception; it is not a blanket exemption.",
-        "**Other sensitive data.** Grades, financial information and disciplinary records can be highly sensitive without necessarily falling under Article 9. Article 10 separately governs data relating to criminal convictions, offenses and related security measures: processing must be under official authority or authorized by EU or member-state law providing appropriate safeguards, in addition to Article 6. A comprehensive register of criminal convictions may be kept only under official authority.",
-        "**Sensitive information can be inferred.** Imagine an AI tool predicting whether a student has a medical condition from ordinary activity logs. The result may reveal health information even if the original logs did not. Check what the data actually reveal, which Article 9 exception applies, and who needs access. For Dutch scientific research relying on Article 9(2)(j), read UAVG Article 24 together with Article 89. Also ask whether the same goal can be reached without making the health prediction."
+        "**Other sensitive data.** Financial information and disciplinary records can be highly sensitive without necessarily falling under Article 9. Article 10 separately governs data relating to criminal convictions, offenses and related security measures: processing must be under official authority or authorized by EU or member-state law providing appropriate safeguards, in addition to Article 6. A comprehensive register of criminal convictions may be kept only under official authority.",
+        "**Sensitive information can be inferred.** Imagine an AI tool predicting whether a customer has a medical condition from ordinary activity logs. The result may reveal health information even if the original logs did not. Check what the data actually reveal, which Article 9 exception applies, and who needs access. For Dutch scientific research relying on Article 9(2)(j), read UAVG Article 24 with Article 89. Ask whether the goal can be reached without the health prediction."
       ],
-      "example": "A university assesses a student's disability accommodation. The examiner may need to know that extra time is authorized, not the underlying diagnosis. The diagnosis and even an adjustment that reveals health information may be special-category data. A health research project may genuinely need the diagnoses themselves, but still needs an Article 6 basis, an Article 9 exception and appropriate safeguards. The difference is the purpose and the necessity of the specific information.",
+      "example": "An employer may need information about an approved workplace adjustment, but not ordinarily the underlying medical diagnosis. Both the diagnosis and information revealing a health condition may be special-category data. A medical research project may genuinely require diagnoses, but still needs an Article 6 basis, an Article 9 exception and appropriate safeguards. The purpose determines what information is necessary.",
       "nuance": "Information may reveal health or another protected category indirectly. Do not decide solely from a column name or whether the data were supplied by the individual. Examine the actual meaning and intended inference.",
       "terms": {
         "bijzondere persoonsgegevens": "special-category personal data",
@@ -1960,9 +1952,9 @@
         },
         {
           "id": "g16-6",
-          "statement": "A student's grade is always special-category data under Article 9 simply because it is confidential.",
+          "statement": "A person's salary is always special-category data under Article 9 simply because it is confidential.",
           "answer": false,
-          "explanation": "Grades can be sensitive without belonging to the categories listed in Article 9.",
+          "explanation": "Salary data can be confidential without belonging to the special categories listed in Article 9.",
           "references": [
             {
               "source": "gdpr",
@@ -1976,7 +1968,7 @@
         },
         {
           "id": "g16-7",
-          "statement": "A health inference about an identifiable student can raise Article 9 issues even if the underlying inputs were not originally health records.",
+          "statement": "A health inference about an identifiable customer can raise Article 9 issues even if the original inputs were not health records.",
           "answer": true,
           "explanation": "The nature of the inferred personal data matters, not only the input labels.",
           "references": [
@@ -2013,9 +2005,9 @@
         "**Map the activity, not the organization.** Identify who decides why personal data are processed and the essential aspects of how. A supplier can choose minor technical details while acting as processor. The same supplier may be a separate controller for a different use, such as training its own models for its own purposes.",
         "**Joint controllers.** Two partners may jointly decide why and how a particular activity takes place, even if their responsibilities or access differ. Joining a consortium or receiving the same data does not automatically make them joint controllers. Look separately at recruitment, collection, analysis and later reuse.",
         "**The legal arrangements differ.** Article 26 calls for a transparent allocation of joint-controller responsibilities, with the essence available to individuals. Article 28 requires a binding processor arrangement with specified terms. Independent-controller disclosures require their own lawful basis and safeguards; a DPA is not the appropriate instrument just because data are exchanged.",
-        "**Look at the real work, not the contract title.** Who decides why the data are used and the essential details of how? Are two partners making those decisions together? Or does one simply follow the other's instructions? A university may be a controller for its own recruitment and a processor for a separate commissioned service. Different parts of a consortium project can have different roles. The agreement must reflect what each partner actually does."
+        "**Look at the real work, not the contract title.** Who decides why the data are used and the essential aspects of how? Are two partners making those decisions together? Or does one simply follow the other's instructions? A company may be a controller for its own recruitment and a processor for a commissioned service. Different activities in one collaboration can have different roles. The agreement must reflect what each partner actually does."
       ],
-      "example": "Two universities jointly choose the research question and data collection protocol. They are likely joint controllers for the jointly determined processing. A hosting supplier following their instructions is likely a processor for storage. If that supplier independently decides to use the records to train its commercial model, it may be a controller for that separate use. The correct arrangement depends on the actual facts of each activity.",
+      "example": "Two companies jointly determine the purpose and essential collection methods of a shared customer survey. They may be joint controllers for that processing. A hosting supplier following instructions is likely a processor for storage. If it independently decides to use the records to train its own commercial model, it may be a controller for that separate use.",
       "nuance": "A contract label does not settle the classification. A provider may have different roles for different processing purposes.",
       "terms": {
         "verwerkingsverantwoordelijke": "controller",
@@ -2031,7 +2023,7 @@
       "questions": [
         {
           "id": "g03-1",
-          "statement": "Two universities can be joint controllers without having identical responsibilities.",
+          "statement": "Two organizations can be joint controllers without having identical responsibilities.",
           "answer": true,
           "explanation": "Article 26 calls for a transparent allocation of responsibilities, not identical roles.",
           "references": [
@@ -2107,7 +2099,7 @@
         },
         {
           "id": "g03-7",
-          "statement": "Two universities that receive the same dataset are automatically joint controllers, even if they independently decide on unrelated research projects.",
+          "statement": "Two companies that receive the same dataset are automatically joint controllers, even if they independently decide on unrelated purposes.",
           "answer": false,
           "explanation": "Joint control depends on jointly determining the purposes and means of processing, not simply receiving the same data.",
           "references": [
@@ -2146,7 +2138,7 @@
         "**Judicial interpretation.** In C-154/21 the Court found that access generally includes the actual identity of recipients where requested, subject to limits such as impossibility or manifestly unfounded/excessive requests. C-634/21 (SCHUFA) shows that a score can itself qualify as an automated decision where it plays a determining role in the subsequent decision. A person who simply approves the AI result is not necessarily genuine review.",
         "**Handling a rights request.** Identify what the person is asking for, then check the rules for that particular right. Verify identity when necessary without asking for more information than needed. Locate the data and check any applicable limits. For a complex request, Article 12(3) allows extra time if the person is informed within the first month. If you refuse a request, explain why and explain the applicable complaint and court remedies. Research restrictions and other people's rights need individual assessment."
       ],
-      "example": "A student asks for their AI-generated risk score, the personal data used and the identity of recipients. This is an access request under Article 15. If the student also asks the university to stop public-task or legitimate-interest profiling because of their circumstances, assess Article 21 separately. If a solely automated score effectively determines a significant decision, assess Article 22 too. One request may therefore raise several rights, each with different conditions.",
+      "example": "A loan applicant requests their automated risk score, the personal data used and the identity of recipients. This raises Article 15 access rights. An objection to legitimate-interest profiling is assessed separately under Article 21. If a solely automated score effectively determines a significant decision, Article 22 may apply as well.",
       "nuance": "A nominal human signature is not necessarily meaningful review. Examine actual decision-making, not only the workflow diagram.",
       "terms": {
         "inzagerecht": "right of access",
@@ -2282,9 +2274,9 @@
         "**Different governance instruments.** A processing record describes categories, purposes, recipients and retention. A DPIA examines risks and measures for likely high-risk processing. A processor contract sets binding obligations where a processor relationship exists. They serve different functions and are not substitutes for each other.",
         "**DPIA reasoning.** Article 35(7) requires a description of processing and purposes, necessity and proportionality, assessment of risks to people and planned measures. The controller seeks DPO advice where one is designated. Risks include discrimination, loss of autonomy, harm to someone's reputation and people being discouraged from acting freely, not only data leaks.",
         "**From assessment to action.** If the planned processing would leave high risk without measures to mitigate it, Article 36 requires prior consultation. Reassess when the risk changes; a vendor feature or new purpose may alter the analysis. The controller owns the decision and the DPO independently advises and monitors.",
-        "**A secure system can still cause harm.** For example, an encrypted student-monitoring system could wrongly flag students or make them afraid to ask questions. In a DPIA, describe the processing, explain why it is necessary and proportionate, identify possible harms to individuals, and evaluate safeguards and remaining risk. Seek DPO advice and involve specialists, while keeping the decision with the controller. Check Article 36 if high risk remains and cannot be sufficiently reduced."
+        "**A secure system can still cause harm.** For example, an encrypted employee-monitoring system could wrongly flag workers or discourage normal workplace activity. A DPIA must describe the processing, explain necessity and proportionality, assess risks to individuals and evaluate safeguards and remaining risk. Seek DPO advice where designated and involve relevant specialists. The controller remains responsible for the decision. Check Article 36 if high risk cannot be sufficiently reduced."
       ],
-      "example": "A department plans mandatory AI-assisted exam monitoring. Even with encryption, the tool could wrongly flag students or capture private information from their homes. If the planned processing is likely to create high risk, the controller must carry out a DPIA before starting. Assess necessity, alternatives and safeguards, seek DPO advice and consult the supervisory authority if high risk remains and cannot be sufficiently mitigated. Completing a DPIA does not itself make the tool lawful.",
+      "example": "An employer plans continuous monitoring of workers' screens using automated alerts. Even if recordings are encrypted, the monitoring may intrude into private activity or result in unfair judgments. If processing is likely to create high risk, the controller must carry out a DPIA before starting. Assess necessity, alternatives and safeguards, seek DPO advice and consult the supervisory authority if high risk remains and cannot be sufficiently mitigated.",
       "nuance": "A DPIA is not simply a security review, and its completion does not by itself establish lawfulness.",
       "terms": {
         "gegevensbeschermingseffectbeoordeling": "data protection impact assessment",
@@ -2299,7 +2291,7 @@
       "questions": [
         {
           "id": "g05-1",
-          "statement": "A DPIA examines risks to individuals’ rights and freedoms, not only risks to the university.",
+          "statement": "A DPIA examines risks to individuals' rights and freedoms, not only risks to the organization.",
           "answer": true,
           "explanation": "The focus is the impact on natural persons.",
           "references": [
@@ -2414,7 +2406,7 @@
         "If processing occurs in the context of an EU establishment, GDPR can apply even if the computers are elsewhere. It can also apply to certain non-EU organizations offering goods or services to people in the EU or monitoring their behavior there.",
         "The question is not whether someone is an EU citizen. Establish the activity, the organization and the relevant connection with the EU. International transfers are a separate question."
       ],
-      "example": "A Canadian university without an EU establishment deliberately offers an online service to people in the Netherlands and processes their personal data in connection with that offer. Article 3(2)(a) may apply even if its servers are in Canada. Simply having a website that Europeans can access is not enough to establish targeting. An international transfer is a separate question.",
+      "example": "A Canadian online retailer without an EU establishment deliberately offers goods to people in the Netherlands and processes their personal data in connection with those offers. Article 3(2)(a) may apply even if its servers are in Canada. A website merely accessible from the EU is not enough to establish targeting. International transfers are a separate question.",
       "nuance": "GDPR does not generally cover deceased persons, but national law may protect related information.",
       "terms": {},
       "references": [
@@ -2426,7 +2418,7 @@
       "questions": [
         {
           "id": "g17-1",
-          "statement": "A Dutch university can remain subject to GDPR when its server is outside Europe.",
+          "statement": "A Dutch business can remain subject to GDPR when its server is outside Europe.",
           "answer": true,
           "explanation": "Article 3(1) concerns processing in the context of an EU establishment.",
           "references": [
@@ -2462,7 +2454,7 @@
         },
         {
           "id": "g17-4",
-          "statement": "Work-related participant records are exempt whenever they are stored at home.",
+          "statement": "Work-related customer records are exempt whenever they are stored at home.",
           "answer": false,
           "explanation": "The household exception concerns the nature of the activity.",
           "references": [
@@ -2485,7 +2477,7 @@
         "A data subject is the person the information is about. A recipient is a person or organization to whom personal data are disclosed, subject to the definition's exceptions.",
         "Distinguish a recipient, a processor and a third party. An employee acting under the controller's authority does not become an independent controller just because they can access a file."
       ],
-      "example": "A support employee opens a student's record to resolve an access fault. Viewing is processing under Article 4(2), even without a download. If the employee is acting under the university's authority, they are not automatically a separate controller. Access must still be authorized and limited to the information needed for the support request.",
+      "example": "A support employee opens a customer's account to resolve a fault. Viewing is processing under Article 4(2), even without downloading. If the employee acts under the company's authority, they are not automatically a separate controller. Access must still be authorized and limited to what is needed.",
       "nuance": "Not every recipient is a processor; examine the purpose and the relationship.",
       "terms": {},
       "references": [
@@ -2596,7 +2588,7 @@
         },
         {
           "id": "g19-3",
-          "statement": "An internal university policy automatically creates a legal obligation under GDPR.",
+          "statement": "An internal company policy automatically creates a legal obligation under GDPR.",
           "answer": false,
           "explanation": "Article 6(3) requires a basis in law.",
           "references": [
@@ -2631,7 +2623,7 @@
         "If data come from elsewhere, Article 14 has its own information list, including categories and source. Information is generally due within a reasonable period and at most one month, or earlier at the first communication or disclosure where applicable.",
         "There are limited exceptions. For instance, Article 14(5)(b) can apply in specified circumstances where providing information is impossible or would involve disproportionate effort, with appropriate measures. Do not treat research as an automatic exemption."
       ],
-      "example": "A researcher obtains identifiable records from a hospital rather than from patients. Article 14 generally requires information including the source, categories and purpose. The ordinary deadline is within one month, earlier if first communication or disclosure requires it. If individual notification is impossible or disproportionate in a qualifying research case, assess Article 14(5)(b) and its safeguards, such as making information publicly available. Research alone is not an exemption.",
+      "example": "An insurance company obtains personal data about an applicant from a third-party source. Article 14 generally requires information including the source, categories and purpose. The ordinary deadline is within one month, earlier if first communication or disclosure requires it. Any exception under Article 14(5) must actually apply; simply obtaining information indirectly is not an exemption.",
       "nuance": "Write notices for the intended reader, not simply as a checklist of legal expressions.",
       "terms": {},
       "references": [
@@ -2643,7 +2635,7 @@
       "questions": [
         {
           "id": "g20-1",
-          "statement": "Article 13 normally applies when collecting data directly from a student.",
+          "statement": "Article 13 normally applies when collecting data directly from a customer.",
           "answer": true,
           "explanation": "The information is provided at collection.",
           "references": [
@@ -2706,7 +2698,7 @@
         "A copy must be a faithful and intelligible reproduction of the personal data being processed. Under C-487/21 (CRIF), extracts or whole documents or database extracts must be provided if essential for effective exercise of GDPR rights, taking account of others' rights. This is not a general right to every original document.",
         "Other people's rights must be protected. The CJEU has clarified that actual recipients generally need to be identified where requested, subject to the relevant limitations."
       ],
-      "example": "A student asks for personal data in a misconduct investigation. The controller must provide a faithful, intelligible copy of their personal data, with relevant processing information. It may need to provide extracts or entire documents if necessary for effective access, while protecting others' rights. Redaction may be appropriate; a blanket refusal because a document also concerns someone else is not automatically justified.",
+      "example": "A customer requests personal data held in a company's complaint records. The controller must provide a faithful, intelligible copy of their personal data and relevant processing information. It may need to provide extracts or entire documents if essential for effective access, while protecting others' rights. Redaction may be appropriate rather than a blanket refusal.",
       "nuance": "Article 12 generally gives one month to respond, with a possible extension under its conditions.",
       "terms": {},
       "references": [
@@ -2801,7 +2793,7 @@
         "Erasure is available on grounds listed in Article 17, such as when data are no longer necessary. Exceptions include applicable legal obligations, certain public-interest purposes and legal claims.",
         "Restriction under Article 18 means marking or limiting use of the data under defined circumstances, for example while accuracy is checked. Article 19 addresses communication of corrections, erasure or restrictions to recipients."
       ],
-      "example": "A student disputes the accuracy of a misconduct allegation and requests deletion. The university should assess whether the record accurately describes the allegation, whether underlying facts require correction and whether evidence must be retained for an appeal or legal claim. The student may be entitled to restriction while accuracy is verified. Do not equate disputing an allegation with automatic erasure of the historical record.",
+      "example": "A customer disputes an incorrect record that they failed to pay an invoice and requests deletion. The company should check the underlying facts, correct inaccurate data and assess whether evidence must be retained for a legal claim. The customer may be entitled to restriction while accuracy is verified. Disputing a record does not automatically require erasure.",
       "nuance": "Deletion is not always the right remedy. Identify the requested right and its conditions.",
       "terms": {},
       "references": [
@@ -2880,7 +2872,7 @@
         "The right to object under Article 21(1) applies to public-task or legitimate-interest processing, including related profiling. The person gives reasons relating to their situation; the controller assesses whether compelling grounds or legal claims justify continuing.",
         "For direct marketing, an objection requires processing for that marketing purpose to stop. Article 21(6) has a specific rule for research and statistics."
       ],
-      "example": "An alumnus asks the university to stop direct marketing. The university must stop processing their data for that purpose. The person separately asks for data portability of records processed under a statutory examination task. Article 20 does not cover processing necessary for such a public task, though Article 15 access may still apply. Handle each request under its own rules.",
+      "example": "A customer objects to direct marketing. The company must stop processing their data for that purpose. Separately, a resident requests portability of data processed by a municipality for a statutory public task. Article 20 does not cover processing necessary for that task, although access under Article 15 may still apply.",
       "nuance": "Portability is narrower than access; not every record that can be accessed is portable.",
       "terms": {},
       "references": [
@@ -2963,7 +2955,7 @@
         "Article 22(1) gives people the right not to be subject to a decision based solely on automated processing that produces legal or similarly significant effects. This is a general prohibition subject to Article 22(2) exceptions, not merely a right to object after the decision. Genuine human involvement requires more than approving a result automatically.",
         "Exceptions apply if the decision is necessary for entering into or performing a contract, is authorized by applicable law with suitable safeguards, or is based on explicit consent. Article 22(3) requires safeguards for the contract and explicit-consent exceptions, including human intervention, expressing one's point of view and contesting the decision. Article 22(4) further restricts decisions based on special-category data."
       ],
-      "example": "A university automatically rejects applications below an AI score. If this is a solely automated decision with legal or similarly significant effects, Article 22(1) generally prohibits subjecting applicants to it unless an exception applies. A trained reviewer independently considering the evidence and able to change the decision may make the final decision non-solely-automated, depending on the actual process. Other GDPR duties and the AI Act assessment remain.",
+      "example": "A lender automatically rejects credit applications below a score. If the decision is solely automated and produces legal or similarly significant effects, Article 22(1) generally prohibits subjecting applicants to it unless an exception applies. A trained reviewer independently considering evidence and able to change the decision may make it non-solely-automated, depending on actual practice. Other legal requirements remain.",
       "nuance": "An intermediate score can fall within Article 22 if it determines the subsequent decision in practice, as the SCHUFA judgment explains.",
       "terms": {},
       "references": [
@@ -3042,7 +3034,7 @@
         "Information under Articles 13 and 14 and communication and actions under Articles 15–22 and 34 are generally free. For manifestly unfounded or excessive requests, the controller may charge a reasonable fee based on administrative costs or refuse, and bears the burden of demonstrating that condition. Article 15(3) separately permits reasonable administrative-cost fees for further copies.",
         "If there are reasonable doubts about identity, the controller may request additional information necessary to confirm it. Do not require a passport copy from everyone regardless of risk."
       ],
-      "example": "A person requests their student data. Locating records is complex and genuinely requires extra time. The controller may extend the ordinary one-month period by up to two further months, but must tell the person within the first month and explain why. Extra work alone does not justify refusing the request.",
+      "example": "A former customer asks for personal data held in several systems. If the complexity genuinely requires extra time, the controller may extend the ordinary one-month period by up to two further months, but must tell the person within the first month and explain why. Extra work alone does not justify refusal.",
       "nuance": "If refusing to act, explain the reasons and the applicable complaint and judicial remedies within the required time.",
       "terms": {},
       "references": [
@@ -3117,7 +3109,7 @@
         "Data protection by default means that, without extra action by the person, only data necessary for each purpose are processed. This includes amount, extent of processing, storage duration and accessibility.",
         "Measures depend on the technology, cost, context and risk. Pseudonymization and role-based permissions are examples, not substitutes for assessing necessity."
       ],
-      "example": "A new research platform makes all projects and participant files visible to all employees by default. Change the default so only authorized people can access the records they actually need. This illustrates Article 25(2): necessary accessibility must be built into the default, rather than relying on every researcher to fix permissions manually.",
+      "example": "A new customer-support platform makes every customer file visible to every employee by default. Change the settings so authorized staff can access only the records needed for their work. Article 25(2) requires necessary accessibility to be built into the default, rather than relying on users to fix permissions.",
       "nuance": "Privacy-friendly defaults should not depend on every user remembering to change settings.",
       "terms": {},
       "references": [
@@ -3192,7 +3184,7 @@
         "They must arrange their respective responsibilities for GDPR compliance, especially rights and information duties. The arrangement must reflect their actual roles and make its essence available to individuals.",
         "People can exercise their rights against each joint controller regardless of the arrangement's terms. A contact point can simplify communication but does not remove this right."
       ],
-      "example": "Two universities jointly determine a survey's purpose and collection methods. They need a transparent Article 26 arrangement reflecting their actual responsibilities. For example, one may handle participant notices and the other access requests, but participants can still exercise their rights against either joint controller. The arrangement can be part of an existing agreement.",
+      "example": "Two charities jointly determine a fundraising survey's purpose and collection methods. They need a transparent Article 26 arrangement reflecting their actual responsibilities. One may handle notices and the other access requests, but people can still exercise rights against either joint controller. The arrangement can be part of an existing agreement.",
       "nuance": "A collaboration agreement can contain an Article 26 arrangement if it covers the actual processing; a separate document is not always necessary.",
       "terms": {},
       "references": [
@@ -3267,7 +3259,7 @@
         "Processors need prior specific or general written authorization for subprocessors. Under general authorization, they must inform the controller of intended changes so it can object.",
         "Subprocessors must receive corresponding data protection obligations. A supplier acting for its own purpose needs a separate role analysis; calling it a processor does not settle that issue."
       ],
-      "example": "A cloud vendor adds an overseas support company. If it is a subprocessor, the processor must follow the agreed prior written authorization process and ensure corresponding data protection obligations. The university also checks what personal data support can access and whether Chapter V and additional security safeguards apply. An existing agreement can remain suitable if it covers the change properly.",
+      "example": "A cloud vendor adds an overseas support company. If it is a subprocessor, the processor must follow the agreed prior written authorization process and impose corresponding data protection obligations. The controller also checks actual access, Chapter V and security. An existing agreement can remain suitable if it covers the change properly.",
       "nuance": "Review existing valid agreements first; do not create another DPA simply because a new department uses the same service.",
       "terms": {},
       "references": [
@@ -3417,7 +3409,7 @@
         "Describe the processing and purpose, check necessity and proportionality, assess risks and identify safeguards. Seek the DPO's advice where designated and review the assessment when risk changes.",
         "If high risk remains and cannot be sufficiently mitigated, consult the supervisory authority before processing under Article 36. This is not the same as merely recording that a DPIA was completed."
       ],
-      "example": "A university plans remote exam monitoring involving webcams and behavioral flags. Assess the nature, scope, context and purpose, including possible false flags and less intrusive alternatives. If likely high risk, complete a DPIA before processing and seek DPO advice. If high risk remains after feasible mitigation, consult the supervisory authority before proceeding. The controller remains responsible for lawfulness and the decision.",
+      "example": "A company plans systematic, large-scale monitoring of publicly accessible areas using cameras and behavioral alerts. Article 35(3)(c) requires a DPIA for large-scale systematic monitoring of publicly accessible areas. Assess necessity, alternatives, possible harms and safeguards before processing, seek DPO advice where designated, and consult the authority if high risk remains without sufficient mitigation.",
       "nuance": "The controller is accountable for the decision. A DPIA does not create a lawful basis.",
       "terms": {},
       "references": [
@@ -3567,8 +3559,8 @@
         "The controller notifies the authority without undue delay and where feasible within 72 hours of awareness, unless risk to individuals is unlikely. A processor tells the controller without undue delay. Document every personal data breach.",
         "Communicate to affected individuals without undue delay if high risk is likely, unless an Article 34(3) exception applies. For example, effective protection that makes data unintelligible to unauthorized people may be relevant."
       ],
-      "example": "A laptop with identifiable research records is stolen. Establish whether the data are accessible to unauthorized people and whether usable copies remain. The controller documents the personal data breach and assesses risk. If risk is unlikely, authority notification is not required. If risk is not unlikely, the Article 33 deadline applies; communication to individuals has the separate high-risk threshold and exceptions. Encryption can reduce risk but does not automatically settle every issue.",
-      "nuance": "Follow the university's internal reporting route immediately; it may be faster than the legal external deadline.",
+      "example": "A laptop with identifiable client records is stolen. Establish whether the data are accessible to unauthorized people and whether usable copies remain. Document the personal data breach and assess risk. If risk is unlikely, authority notification is not required. Otherwise the Article 33 deadline applies; communication to individuals has a separate high-risk threshold and exceptions.",
+      "nuance": "Follow the organization's internal reporting route immediately; it may be faster than the legal external deadline.",
       "terms": {},
       "references": [
         {
@@ -3646,7 +3638,7 @@
         "An adequacy decision means the Commission has recognized an adequate level of protection for the destination or specified sector. Check the actual scope of the decision.",
         "Where a valid adequacy decision covers the transfer, no Article 46 safeguard or specific authorization is required for that transfer. The ordinary GDPR requirements still apply, including lawful basis, minimization, processor duties where applicable and security."
       ],
-      "example": "A separate non-EEA supplier receives remote access to student data from a university. Check whether this meets the transfer criteria and whether a valid adequacy decision covers the actual recipient and data. If it does, no Article 46 transfer safeguard is needed for that covered transfer. Article 6, processor obligations and security still apply as relevant.",
+      "example": "A separate non-EEA support supplier receives remote access to customer data from an EU company. Check whether a valid adequacy decision covers the actual recipient and data. If it does, no Article 46 transfer safeguard is needed for that transfer. Article 6, processor obligations and security still apply as relevant.",
       "nuance": "Do not infer adequacy from geography or a supplier's marketing claim.",
       "terms": {},
       "references": [
@@ -3721,7 +3713,7 @@
         "A contract alone may not resolve risks arising from third-country law or practice. Assess the circumstances and supplementary measures where necessary.",
         "Article 49 contains limited exceptions, such as specified explicit consent, contractual necessity or important public interests. Do not treat them as the default for regular outsourced processing."
       ],
-      "example": "A university wants recurring personal-data access for a separate research partner in a country without applicable adequacy. Consider appropriate Article 46 safeguards, for example suitable SCCs, and assess whether local laws and practices undermine those safeguards. Add supplementary measures where necessary or avoid the transfer if adequate protection cannot be ensured. Article 49 is not the routine solution.",
+      "example": "A company wants recurring personal-data access for a separate service provider in a country without applicable adequacy. Consider appropriate Article 46 safeguards such as SCCs, and assess whether local laws and practices undermine them. Add supplementary measures where needed or avoid the transfer if adequate protection cannot be ensured. Article 49 is not the routine solution.",
       "nuance": "Article 48 addresses foreign orders for disclosure; such orders do not automatically provide a lawful transfer mechanism.",
       "terms": {},
       "references": [
@@ -3796,7 +3788,7 @@
         "People can complain to a supervisory authority and seek judicial remedies. Article 82 provides compensation for material or non-material damage caused by an infringement, subject to its conditions.",
         "The maximum fine depends on the type of infringement and applicable rules. Not every breach results in a fine, and member states can set rules for public authorities."
       ],
-      "example": "A student believes the university unlawfully disclosed their records. They can complain to the supervisory authority and may seek judicial remedies. The authority can investigate and use corrective powers, which do not always involve fines. Compensation under Article 82 requires the relevant infringement, damage and causal link; a complaint or infringement alone is not sufficient.",
+      "example": "A customer believes a business unlawfully disclosed their records. They can complain to the supervisory authority and may seek judicial remedies. The authority can investigate and use corrective powers other than fines. Compensation under Article 82 requires an infringement, damage and a causal link; an infringement alone is insufficient.",
       "nuance": "An infringement alone does not establish entitlement to compensation without the other required elements, including damage and a causal link.",
       "terms": {},
       "references": [
