@@ -90,7 +90,7 @@
     "researchguidance": {
       "title": "EDPB Guidelines 1/2026 — Scientific research",
       "url": "https://www.edpb.europa.eu/documents/guideline/guidelines-12026-on-processing-of-personal-data-for-scientific-research_en",
-      "type": "Version 1; consultation closed, not labeled final on 28 November 2026"
+      "type": "Version 1; public consultation closed; not confirmed final as of 3 December 2026"
     },
     "ehds": {
       "title": "European Health Data Space — Regulation (EU) 2025/327",
@@ -141,6 +141,11 @@
       "title": "CJEU C-487/21 — CRIF (Right to a copy)",
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62021CJ0487",
       "type": "Court judgment, 4 May 2023"
+    },
+    "ehds_metadata": {
+      "title": "Commission Implementing Regulation (EU) 2026/2098 — EHDS dataset metadata",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2098",
+      "type": "Binding implementing regulation; check application date"
     }
   },
   "modules": [
@@ -3859,14 +3864,14 @@
       "objective": "Understand what the AI Act regulates, who is responsible for an AI system, and when research is excluded.",
       "concepts": [
         "**Why do we have an AI Act?** Imagine a university buys AI software to help select students. Even if the software works with little or no personal data, it could still affect people's opportunities. The AI Act addresses risks arising from AI itself. GDPR addresses the processing of personal data. Sometimes both laws apply, sometimes only one does.",
-        "**What counts as an AI system?** Article 3(1) describes a machine-based system that infers outputs from its inputs, with varying degrees of autonomy. Outputs may include predictions, recommendations, content or decisions. A chatbot is an obvious example. A spreadsheet that simply adds two numbers using a fixed formula is not necessarily AI.",
+        "**What counts as an AI system?** Article 3(1) defines a machine-based system designed to operate with varying levels of autonomy, which may exhibit adaptiveness after deployment. For explicit or implicit objectives, it infers from inputs how to generate outputs such as predictions, content, recommendations or decisions that can influence physical or virtual environments. A spreadsheet simply adding two numbers using a fixed formula does not become AI just because it produces an output.",
         "**Provider and deployer.** A provider develops an AI system (or has it developed) and markets it or puts it into service under its own name. A deployer uses an AI system under its authority, other than for purely personal, non-professional activities. If a university buys an AI tool for its staff, the vendor is normally the provider and the university is the deployer. If the university develops and puts its own system into service under its name, it can also be a provider.",
         "**Compare those roles with GDPR.** Suppose a university uses an external AI service to analyze interview transcripts. Under the AI Act, the university may be the deployer. Under GDPR, it may be the controller because it decides why and how the personal data are processed. The vendor may be a GDPR processor if it acts on the university's instructions. Being a deployer does not automatically make anyone a processor.",
         "**Research exclusion 1: a system made only for science.** Article 2(6) excludes AI systems or models, including their outputs, specifically developed and put into service solely for scientific research and development. For example, a lab builds an experimental AI model specifically to investigate how people understand language. The exclusion is about the purpose of that system, not the fact that its owner is a university.",
         "**Research exclusion 2: development before actual use.** Article 2(8) separately excludes research, testing and development before a system is marketed or put into service. Testing in real-world conditions is not covered by this exclusion. A prototype being evaluated in a lab is different from testing an admissions tool on real applicants. Other applicable laws still matter.",
         "**When purposes change.** If the experimental language model is later used to assess students, reassess whether the research exclusion still applies. Under Article 25, certain changes to high-risk systems or their intended purpose can also make the organization making those changes responsible as a provider."
       ],
-      "example": "A university uses a commercial chatbot to summarize a collection of genuinely anonymous survey responses. The chatbot does not qualify for the research exclusion simply because researchers use it. The AI Act may apply. GDPR does not apply to the processing of genuinely anonymous information. If the responses instead contain identifiable information, assess GDPR separately.",
+      "example": "A university uses a commercial chatbot to summarize a collection of genuinely anonymous survey responses. The chatbot does not qualify for the research exclusion simply because researchers use it. The AI Act may apply. GDPR does not apply to the processing of genuinely anonymous information. If the responses instead contain identifiable information, assess GDPR separately. A chatbot service may separately process identifiable account details or usage logs, even if the uploaded survey responses are anonymous. Assess those processing operations separately.",
       "nuance": "Ask two separate questions: Is the AI system covered by the AI Act? Are personal data being processed? An exclusion under one law does not automatically determine the answer under the other.",
       "terms": {
         "aanbieder": "provider",
@@ -4011,7 +4016,7 @@
         "**Transparency means telling people what they need to know.** Under Article 50, providers of systems intended to interact directly with people generally need to ensure that people are informed they are interacting with AI, unless this is obvious in the circumstances or another applicable exception applies. Other parts of Article 50 address certain AI-generated or manipulated content and assign different duties to providers and deployers.",
         "**Put the rules together.** Training staff is useful, but it does not make a prohibited practice legal. Equally, a tool does not have to be high-risk for an Article 50 transparency rule to apply. Check each requirement separately."
       ],
-      "example": "A university wants to offer an AI chatbot that answers students' administrative questions. Staff need appropriate AI literacy, and the chatbot's provider needs to assess the relevant transparency duty. Compare this with a proposed camera system that infers students' emotions for ordinary classroom monitoring: the first question for that system is whether the use is prohibited.",
+      "example": "A university introduces a chatbot that answers administrative questions. Article 4 requires relevant AI literacy measures, and under Article 50(1) the provider generally must ensure users know they are interacting with AI unless that is obvious or another exception applies. In contrast, a system intended to infer students' emotions from biometric data for ordinary classroom monitoring falls within the Article 5(1)(f) prohibition. Better training, a notice or student consent does not create a medical or safety exception.",
       "nuance": "The AI Act was amended in July 2026. Use the current Article 4 rather than relying on older training materials. See the Commission's AI literacy Q&A for the updated approach.",
       "terms": {
         "AI-geletterdheid": "AI literacy",
@@ -4146,10 +4151,10 @@
         "**There is a limited exception.** Some Annex III systems can be treated as not high-risk under Article 6(3) if they do not pose a significant risk, including by not materially influencing a decision, and satisfy a listed condition. For example, AI that only performs a narrow preparatory task may qualify. The fact that a human checks the result does not by itself establish the exception. An Annex III system that profiles people is always high-risk under Article 6(3). Profiling involves automated use of personal data to evaluate aspects of an individual.",
         "**Who does what?** The provider has duties relating to design, risk management, data governance, documentation and human oversight. The deployer has duties relating to its actual use of the tool, including following instructions, assigning human oversight and monitoring operation as applicable. A university buying a high-risk tool needs to know which responsibilities belong to it and which belong to the supplier.",
         "**Impact assessments.** Article 27 requires certain deployers, including bodies governed by public law in applicable cases, to assess effects on fundamental rights before deploying specified high-risk AI systems. This is a fundamental rights impact assessment (FRIA). A GDPR data protection impact assessment (DPIA) assesses risks from personal-data processing. Where both are required, they can complement each other; one does not automatically replace the other.",
-        "**When do the rules apply?** The AI Act's prohibitions and literacy rules started on 2 February 2025. The general application date was 2 August 2026. Following the July 2026 Digital Omnibus amendment, the main Chapter III high-risk rules for Annex III systems apply from 2 December 2027, and those for Annex I systems from 2 August 2028. Check transitional rules for existing systems and the specific provision involved. GDPR requirements continue to apply independently.",
+        "**When do the rules apply?** The original prohibitions and literacy rules started on 2 February 2025. Two new Article 5 prohibitions apply from 2 December 2026. The general application date was 2 August 2026. Following the July 2026 amendment, the relevant main high-risk rules for Annex III systems apply from 2 December 2027, and those for Annex I systems from 2 August 2028. Check Article 2(2), the sectoral rules and transitional provisions for existing systems. GDPR continues to apply independently.",
         "**In practice.** Before a university buys an AI admissions tool, ask: What is its intended purpose? Is it high-risk? Who is the provider and who is the deployer? Which requirements apply now or later? Will it process personal data? These questions help identify the right specialists and assessments."
       ],
-      "example": "Two tools are being considered by an admissions office. Tool A ranks applicants using their academic records. Tool B formats documents without assessing applicants. Tool A is intended for admissions decisions; assess it under Article 6 and Annex III. For Tool B, first establish whether it is AI at all and whether it falls within a listed use. Do not assume both tools have the same risk classification.",
+      "example": "Tool A ranks applicants using academic records for admission decisions. This is a listed Annex III use; assess Article 6, including the profiling rule and any applicable exception. Tool B merely formats documents without assessing applicants. If it is AI at all, its actual formatting purpose may not be a listed use; do not assume that use in an admissions office makes it high-risk. Separate classification from the application dates and assess GDPR independently.",
       "nuance": "Classification depends on the system's intended purpose and the legal conditions, not simply the type of institution. The high-risk timetable has changed, but existing GDPR duties have not been postponed.",
       "terms": {
         "AI-systemen met een hoog risico": "high-risk AI systems",
@@ -4295,7 +4300,7 @@
         "Intended purpose means what the provider says the system is for, including its instructions, promotional information and technical documentation. Actual use can differ from the stated purpose, so examine both.",
         "A university may integrate a general-purpose model into a student-facing chatbot. It is important to distinguish the model provider from the provider of the resulting chatbot and its deployer."
       ],
-      "example": "A research team downloads a language model and adds a document search interface. Identify the model, the resulting system and what the team intends it to do.",
+      "example": "A team integrates a third-party language model with document search and a chatbot interface for answering staff questions. The third party provides the model. The resulting application is a system with its own intended purpose. If the university develops or has the system developed and puts it into service under its own name, it may be its provider, even though it did not develop the underlying model.",
       "nuance": "Ordinary software does not become an AI system simply because its vendor uses the label AI.",
       "terms": {},
       "references": [
@@ -4370,11 +4375,11 @@
       "level": "Professional study",
       "objective": "Identify providers, deployers, importers and distributors.",
       "concepts": [
-        "The provider is responsible for making an AI system available or putting it into service under its name. The deployer uses it under its authority for professional purposes.",
+        "A provider develops an AI system or has one developed and places it on the market or puts it into service under its own name or trademark, whether for payment or free of charge. A deployer uses an AI system under its authority except for personal non-professional activity. The Act separately defines and regulates providers of general-purpose AI models.",
         "An importer is established in the EU and places on the market a system bearing the name of an organization outside the EU. A distributor makes a system available along the supply chain without being its provider or importer.",
         "Article 25 can shift provider responsibilities to another actor, for example when it makes certain substantial changes to a high-risk system or changes the intended purpose so that a system becomes high-risk."
       ],
-      "example": "A university buys an admissions system through a reseller, then redesigns it to perform a different high-risk task. Identify which responsibilities need reconsideration.",
+      "example": "A university buys an admissions AI from a reseller. The original developer may be the provider, the reseller a distributor and the university a deployer. If the university substantially modifies a high-risk system so that it remains high-risk, it can become the provider under Article 25(1)(b). A change in the intended purpose of a previously non-high-risk system that makes it high-risk can separately trigger Article 25(1)(c). Check the actual modification and purpose.",
       "nuance": "These AI Act roles do not automatically determine GDPR roles.",
       "terms": {},
       "references": [
@@ -4441,11 +4446,11 @@
       "level": "Professional study",
       "objective": "Identify prohibited harmful manipulation and exploitation.",
       "concepts": [
-        "AI designed to manipulate people through subliminal, deliberately manipulative or deceptive techniques can fall under Article 5 if it materially distorts behavior and causes, or is reasonably likely to cause, significant harm.",
+        "Article 5(1)(a) prohibits certain subliminal, purposefully manipulative or deceptive techniques where they materially distort behavior by appreciably impairing informed decision-making, thereby causing a decision the person would not otherwise take, in a way that causes or is reasonably likely to cause significant harm. The objective or effect of the technique can be relevant.",
         "Article 5 also covers certain exploitation of vulnerabilities due to age, disability or a specific social or economic situation, subject to the statutory behavior and harm conditions.",
         "The test is not simply whether AI influences someone. Ordinary recommendations and persuasive communication need to be distinguished from the prohibited conduct."
       ],
-      "example": "A student finance chatbot deliberately exploits severe financial vulnerability to push harmful choices. Examine the actual techniques, vulnerability, impact and likelihood of significant harm.",
+      "example": "A student finance chatbot deliberately exploits severe financial vulnerability, materially distorting a student's choices in a way that causes or is reasonably likely to cause significant harm. If those facts are established, Article 5(1)(b) can prohibit the use. Ordinary advice about payment plans, without the prohibited exploitation and behavior/harm conditions, is not automatically prohibited. Under Article 5(1)(a), also check whether prohibited techniques appreciably impair informed choice and cause a decision the person would not otherwise make.",
       "nuance": "Assess the full conditions of the prohibition, not just the presence of persuasion.",
       "terms": {},
       "references": [
@@ -4525,7 +4530,7 @@
         "Emotion inference in education and workplaces is generally prohibited within the provision's scope, with medical and safety exceptions. Real-time remote biometric identification for law enforcement in publicly accessible spaces is subject to a separate prohibition with narrow exceptions.",
         "**New prohibitions from 2 December 2026.** The amended Article 5 addresses AI used to generate or manipulate non-consensual intimate material depicting identifiable people, and AI used to generate or manipulate child sexual abuse material, subject to the precise legal conditions and exceptions. For providers, intended purpose, foreseeable misuse and appropriate safeguards matter; for deployers, the purpose of the use matters. Universities should handle suspected abuse through the appropriate safeguarding and incident-reporting routes."
       ],
-      "example": "A university wants to give students a reliability score using unrelated social media behavior and then use it to deny services. Examine social scoring, purpose and treatment.",
+      "example": "A university proposes scoring students over time from unrelated social media behavior and denying them services based on the score. If the system evaluates them based on the criteria in Article 5(1)(c), and the scores lead to unfavorable treatment in unrelated contexts or unjustified or disproportionate treatment, the use is prohibited. A privacy notice or a high-risk conformity assessment cannot remove that prohibition. Do not equate every academic score with prohibited social scoring.",
       "nuance": "The two additional prohibitions apply from 2 December 2026. Other Article 5 prohibitions have applied since February 2025. Check the consolidated text for the precise scope and exceptions.",
       "terms": {},
       "references": [
@@ -4600,17 +4605,21 @@
       "level": "Professional study",
       "objective": "Work through the two high-risk routes and the limited exception.",
       "concepts": [
-        "Route one covers certain products or safety components covered by Annex I law that require third-party conformity assessment. Route two covers the uses listed in Annex III.",
+        "Route one covers AI that is itself a product or a safety component of a product under Annex I legislation, where third-party conformity assessment is required under the relevant law. The July 2026 amendment clarifies that purely non-safety-related assistance, optimization or similar functions are not safety components unless failure would endanger health and safety, and excludes assessments required solely for certain non-health/safety risks. Route two covers the uses listed in Annex III.",
         "Annex III includes specified uses in biometrics, infrastructure, education, employment, essential services, law enforcement, migration and justice. Read the actual intended purpose.",
-        "An Annex III system can qualify for the Article 6(3) exception under defined conditions if it does not pose significant risk, including by not materially influencing decisions. Profiling individuals defeats that exception."
+        "For an Annex III system to qualify for Article 6(3)'s exception, it must not pose a significant risk of harm to health, safety or fundamental rights and must meet a listed condition. These include a narrow procedural task, improving a completed human activity, specified detection of decision patterns or deviations, or a preparatory task. An Annex III system that profiles people is always high-risk under this provision."
       ],
-      "example": "Compare a tool that ranks applicants with a document formatter that never assesses them. First establish whether each is AI, then check its intended purpose.",
-      "nuance": "Under the amended rules, check documentation and registration requirements for a provider relying on the exception rather than assuming it is informal.",
+      "example": "An admissions ranking tool falls within a listed use. If it profiles applicants, Article 6(3) says it remains high-risk. A document formatter that never assesses applicants might not even fall within a listed intended purpose. If it does fall within Annex III but qualifies for the limited exception, the provider must document its assessment and meet the registration duty under Article 49(2), when the relevant rules apply.",
+      "nuance": "Article 6(4) requires a provider relying on the Annex III exception to document its assessment before placing the system on the market or putting it into service and meet the registration obligation in Article 49(2), once those rules apply.",
       "terms": {},
       "references": [
         {
           "source": "ai_current",
           "location": "Art. 6; Annexes I, III; Recitals 47–53"
+        },
+        {
+          "source": "ai_current",
+          "location": "Art. 6(1a)–(1c), 6(4), 49(2)"
         }
       ],
       "questions": [
@@ -4675,7 +4684,7 @@
         "Employment uses include recruitment and selection, decisions affecting work relationships, promotion or termination, certain task allocation, and monitoring or evaluation of performance or behavior.",
         "Check whether an AI tool serves one of these intended purposes, then assess Article 6 and the application date. GDPR and other legal requirements may apply even before high-risk rules start."
       ],
-      "example": "A university considers AI for interview shortlisting, grading and drafting emails. Classify each use separately instead of classifying the whole university.",
+      "example": "AI intended to shortlist job candidates and AI intended to evaluate learning outcomes are listed in Annex III(4)(a) and (3)(b), respectively. Apply Article 6 to each. An ordinary email drafting assistant is not high-risk solely because employees use it. If email drafting is all it does, these listed uses do not establish high-risk status. Other AI Act and GDPR requirements may still apply.",
       "nuance": "A recommendation can materially influence a decision even if it is not the final decision.",
       "terms": {},
       "references": [
@@ -4754,7 +4763,7 @@
         "Consider normal use and reasonably foreseeable misuse. Evaluate the risks, choose measures, test their effectiveness and revisit them as new evidence appears.",
         "Risk management includes checking interactions between requirements and paying attention to relevant vulnerable groups. It is not a one-off document."
       ],
-      "example": "A grading model works well on standard answers but poorly for students using unusual language patterns. Test the risk, mitigation and remaining risk before and after deployment.",
+      "example": "A grading model systematically scores some students unfairly because they use unfamiliar language patterns. The provider should identify risks to fundamental rights, test how the model performs for relevant groups, reduce the risk and assess what remains. When the relevant high-risk rules apply, this is part of the continuous Article 9 risk management process. Deployers also need to monitor actual use under their applicable obligations.",
       "nuance": "Risk management obligations are provider duties; deployers still have separate monitoring and use obligations.",
       "terms": {},
       "references": [
@@ -4825,17 +4834,21 @@
       "level": "Professional study",
       "objective": "Understand data governance for high-risk AI.",
       "concepts": [
-        "High-risk systems trained on data must meet applicable training, validation and testing data requirements. Data governance includes collection, preparation, assumptions, suitability and checking for gaps and bias.",
+        "Article 10 applies data quality and governance rules to high-risk systems using training, validation and testing datasets. For high-risk systems not involving model training, Article 10(6) applies the relevant requirements to testing datasets. Data governance includes origin, suitability, preparation, assumptions, gaps and bias.",
         "Validation checks choices made during development; testing evaluates performance on data not used to fit the model. The law requires data suitable for the intended purpose and relevant context.",
-        "Article 10(5) provides a narrowly conditioned possibility of processing special-category data to detect and correct bias. It does not generally authorize collecting sensitive information."
+        "**Sensitive data for bias detection.** The July 2026 amendment deleted Article 10(5) and introduced Article 4a. High-risk providers may exceptionally process special-category data to the extent strictly necessary for detecting and correcting bias, only if other data are insufficient and all safeguards in Article 4a(1) are met. These include strict access controls, pseudonymization, no transmission or access by other parties, timely deletion and documented necessity. Article 4a(2) extends a conditional possibility to deployers and providers of other systems or models, where specified serious bias risks exist; it does not create a duty for them to conduct such bias detection. Other data protection requirements remain applicable."
       ],
-      "example": "An admissions model was trained mainly on one type of school. Check whether the dataset is suitable for the people and setting where the model will be used.",
-      "nuance": "Distinguish statistical quality from a GDPR lawful basis and other applicable legal conditions.",
+      "example": "An admissions model was trained mainly on one type of school. Test whether the training, validation and testing data are sufficiently representative of applicants in the intended setting. If sensitive data are proposed for bias detection, first consider whether anonymous, synthetic or other data would work. Article 4a allows special-category data only under strict necessity and all applicable safeguards; this is not permission to collect sensitive applicant information indiscriminately.",
+      "nuance": "Article 4a is a narrow legal route, not a general permission to process sensitive data for AI training. Check its actual conditions and an applicable GDPR Article 6 basis.",
       "terms": {},
       "references": [
         {
           "source": "ai_current",
           "location": "Art. 10; Recitals 67–70"
+        },
+        {
+          "source": "ai_current",
+          "location": "Art. 4a, 10(1), 10(6) (as amended); former Art. 10(5) deleted"
         }
       ],
       "questions": [
@@ -4869,13 +4882,13 @@
         },
         {
           "id": "a11-3",
-          "statement": "Article 10(5) gives unlimited permission to collect sensitive data for bias studies.",
+          "statement": "The amended AI Act Article 4a gives unlimited permission to collect sensitive data for bias detection and correction.",
           "answer": false,
-          "explanation": "Its use is restricted by strict conditions and safeguards.",
+          "explanation": "Article 4a allows exceptional processing only where strictly necessary and all applicable conditions and safeguards are met. It replaced the former Article 10(5).",
           "references": [
             {
               "source": "ai_current",
-              "location": "Art. 10(5)"
+              "location": "Art. 4a(1)–(2), 10(5) (deleted)"
             }
           ]
         },
@@ -4904,7 +4917,7 @@
         "High-risk systems must have capabilities for automatic event recording as appropriate to the purpose, so their operation can be traced and monitored.",
         "A log is not the same as a complete explanation or a full audit. Logs can contain personal data and need their own access and retention controls."
       ],
-      "example": "An exam monitoring tool flags a student incorrectly. The supplier's documentation and relevant logs can help reconstruct what happened.",
+      "example": "An exam monitoring tool wrongly flags a student. The provider's technical documentation can explain the system's intended purpose and limitations; logs can show relevant events during the specific exam. These records may help investigate the error but do not alone prove that the flag was correct or the decision fair. Access and retention must also comply with applicable data protection requirements.",
       "nuance": "Use logs proportionately; an AI Act requirement does not authorize unlimited collection or retention.",
       "terms": {},
       "references": [
@@ -4979,7 +4992,7 @@
         "Instructions address intended purpose, relevant limitations, performance information, appropriate input data, oversight and maintenance as applicable.",
         "For university procurement, ask whether staff can understand what the tool can do, what it cannot do and when not to rely on its results."
       ],
-      "example": "A vendor sells an exam flagging tool but provides no explanation of known failure conditions. Ask for the instructions and relevant limitations before planning use.",
+      "example": "A vendor sells an exam flagging tool but does not explain when the results are unreliable. When applicable, Article 13 requires transparency and instructions enabling deployers to interpret output and use the system appropriately. The university should obtain the necessary information, including relevant limitations, before relying on it. It does not need every line of proprietary source code simply because Article 13 applies.",
       "nuance": "Article 13 is not a universal obligation to disclose source code to every user.",
       "terms": {},
       "references": [
@@ -5050,7 +5063,7 @@
         "People assigned oversight need suitable competence, training, authority and support. They should understand limitations, recognize automation bias and be able to disregard, override or stop outputs as appropriate.",
         "Automation bias is the tendency to trust a machine recommendation too readily. A review step that never changes an incorrect recommendation may be ineffective."
       ],
-      "example": "An examiner has 30 seconds to approve each AI grade and no access to the underlying answer. Consider what information, time and authority would make review real.",
+      "example": "An examiner has 30 seconds to approve an AI grade and no access to the student's answer. That arrangement is unlikely to support effective oversight because the examiner cannot properly evaluate the result. Give reviewers access to relevant evidence, suitable time, competence and authority to override the recommendation. If personal data and a significant decision are involved, assess GDPR Article 22 separately.",
       "nuance": "AI Act oversight and GDPR Article 22 are related but separate legal requirements.",
       "terms": {},
       "references": [
@@ -5125,7 +5138,7 @@
         "Robustness means the system can cope with errors, faults and unexpected conditions. Cybersecurity includes protection against attempts to manipulate the system or its data.",
         "Performance should be evaluated in the real intended context. One impressive average score can hide poor performance for a particular group."
       ],
-      "example": "A speech recognition system works well for standard accents but fails for other accents. Consider appropriate performance measures, failure handling and protection against interference.",
+      "example": "A speech recognition system performs well overall but fails for some accents. Evaluate accuracy in the intended population and environment; an overall average can hide systematic errors. Also check how the system responds to failures or attacks. Where the high-risk rules apply, Articles 9, 10 and 15 address different parts of these concerns.",
       "nuance": "Good cybersecurity does not by itself establish accuracy, fairness or lawfulness.",
       "terms": {},
       "references": [
@@ -5196,7 +5209,7 @@
         "Conformity assessment checks compliance before the relevant market placement or use. The route depends on the system and the applicable rules; not all systems use the same third-party process.",
         "A declaration of conformity, CE marking and registration may be required as specified. These help demonstrate compliance but do not replace the university's own deployer and GDPR duties."
       ],
-      "example": "A supplier says its admissions product is compliant. Ask which classification and assessment route apply and which evidence supports the claim.",
+      "example": "A vendor says its admissions product is compliant. Ask it to establish the classification, applicable conformity-assessment route, required documentation and relevant declaration, marking and registration where applicable. Even with adequate provider evidence, the university must separately address its deployer duties and GDPR. The relevant AI Act obligations have different application dates.",
       "nuance": "Check the amended rules and the relevant application date before treating a requirement as currently due.",
       "terms": {},
       "references": [
@@ -5267,7 +5280,7 @@
         "Where it controls input data, the deployer must ensure they are relevant and sufficiently representative for the intended purpose. Monitor operation and respond to identified risks or serious incidents as required.",
         "Keep logs under the deployer's control for the applicable period. Where relevant, inform affected workers and representatives before workplace use and fulfill other information duties."
       ],
-      "example": "A faculty buys a high-risk admissions tool. Establish who supervises it, checks inputs, monitors incidents and keeps records.",
+      "example": "A faculty buys a high-risk admissions tool. When Article 26 applies, it must organize use according to instructions, assign appropriate oversight, check input data within its control, monitor operation and fulfill relevant logging and reporting obligations. The provider remains responsible for its own obligations. The university cannot outsource all deployer duties simply by buying a compliant product.",
       "nuance": "The provider's compliance does not make the deployer's own duties disappear.",
       "terms": {},
       "references": [
@@ -5334,11 +5347,11 @@
       "level": "Professional study",
       "objective": "Distinguish FRIA from DPIA and identify when each is required.",
       "concepts": [
-        "A fundamental rights impact assessment (FRIA) examines how certain high-risk AI deployments may affect people's fundamental rights. Article 27 applies to specified deployers and systems, not every AI use.",
+        "Article 27 requires a fundamental rights impact assessment (FRIA) before deploying specified high-risk AI systems when the duty applies. It covers Annex III high-risk systems other than point 2 (critical infrastructure) for deployers that are bodies governed by public law or private entities providing public services, and deployers of the creditworthiness and life/health insurance systems listed in Annex III(5)(b) and (c). Verify the university's actual status and intended use.",
         "The assessment describes the relevant use, affected groups, risks and oversight, and measures to take if risks occur. It must be updated where relevant factors change.",
         "A DPIA under GDPR Article 35 examines high risks from personal-data processing. Where a DPIA already addresses some issues, the FRIA complements it. Coordinate the work instead of duplicating it unnecessarily."
       ],
-      "example": "A public-law university plans AI-assisted admissions. Check its status, the system's classification, Article 27 scope and GDPR DPIA requirements.",
+      "example": "A university that qualifies as a body governed by public law plans to use Annex III admissions AI. If the system is high-risk and falls within Article 27's scope, a FRIA is required before deployment when the provision applies. Assess GDPR Article 35 separately. If a DPIA covers some issues, the FRIA can complement it without duplicating that work. Neither assessment is blanket approval to use the system.",
       "nuance": "A completed assessment is not permission to use a prohibited system.",
       "terms": {},
       "references": [
@@ -5409,8 +5422,8 @@
         "Providers of systems generating synthetic audio, images, video or text have machine-readable marking and detection obligations subject to the provision's conditions and exceptions.",
         "Deployers of systems producing deepfakes and certain public-interest text have separate disclosure duties, with specified exceptions. A university should distinguish what the provider implements from what its own staff publish."
       ],
-      "example": "A university publishes an AI-generated video of an event that never happened. Consider the provider's marking obligation and the university's disclosure duty separately.",
-      "nuance": "Article 50 generally applies from August 2026; the amendment gives certain previously marketed systems until 2 December 2026 for Article 50(2) marking.",
+      "example": "A university publishes a realistic AI-generated video of people apparently attending an event that never happened. If the video meets the deepfake definition, Article 50(4) requires the deployer to disclose artificial generation or manipulation, subject to the applicable rules and exceptions. Article 50(2) separately requires the provider of relevant generative systems to enable machine-readable marking and detection. A visible disclosure and a technical marking are different things.",
+      "nuance": "Article 50 generally applies from 2 August 2026. Providers of relevant generative AI systems placed on the market before that date had until 2 December 2026 to comply with Article 50(2) marking and detection. This transition has now ended. It did not postpone all Article 50 duties.",
       "terms": {},
       "references": [
         {
@@ -5484,7 +5497,7 @@
         "Article 53 covers technical documentation, information for downstream system providers, an EU copyright compliance policy and a sufficiently detailed public summary of training content.",
         "Certain open-source models have limited exemptions from specified obligations. The exemptions do not remove all Article 53 duties and are subject to conditions."
       ],
-      "example": "A research group builds a chatbot with a third-party GPAI model. It needs to understand the model's capabilities and limitations and distinguish its own system obligations.",
+      "example": "A research group uses a third-party GPAI model in a new chatbot. Article 53 obligations attach to the model provider; the group does not inherit them merely by using the model. If the university becomes the provider of the resulting chatbot, assess its own system obligations separately, including transparency. Obtain relevant model information to understand capabilities and limitations.",
       "nuance": "The GPAI rules have their own application dates and transitions, distinct from high-risk systems.",
       "terms": {},
       "references": [
@@ -5559,7 +5572,7 @@
         "The law sets a computing threshold that creates a presumption of high-impact capabilities. The threshold is not the only possible route, and the Commission can update the rules.",
         "Article 55 adds duties such as model evaluation, assessment and mitigation of systemic risks, serious incident reporting and appropriate cybersecurity."
       ],
-      "example": "A university uses a powerful third-party model. Check what the supplier provides about its capabilities and limitations, without assuming the university becomes the model provider simply by using it.",
+      "example": "A university uses a powerful third-party GPAI model. Its systemic-risk classification depends on Article 51, not simply on the fact that the model is popular or powerful. If classified, Article 55 imposes additional duties on the model provider. A university using the API is not automatically that provider; assess its separate role for any system it builds or deploys.",
       "nuance": "Systemic-risk GPAI classification is different from classifying an application as high-risk under Annex III.",
       "terms": {},
       "references": [
@@ -5630,7 +5643,7 @@
         "Free and open-source AI systems have a scope exclusion under Article 2(12), but not when they are high-risk, fall under Article 5 or are subject to Article 50. Model-specific rules are separate.",
         "If a research prototype becomes an operational tool, reassess its purpose, classification and responsible actors. A research label or public code repository does not remove all legal obligations."
       ],
-      "example": "A lab publishes open-source software and later puts it into use for student grading. Reassess the research and open-source exclusions against that new purpose.",
+      "example": "A lab develops and publishes AI solely for scientific research, then puts it into use for student grading. The later operational use is not covered merely because the system was originally scientific. The free/open-source system exclusion does not cover high-risk systems or those within Articles 5 or 50. Check the actual intended use, classification, roles and GDPR before deploying it.",
       "nuance": "Open source is a licensing and availability question, not proof of safety or anonymization.",
       "terms": {},
       "references": [
@@ -5701,7 +5714,7 @@
         "Testing outside a sandbox in real-world conditions is subject to specific requirements when the relevant provisions apply. Participants may need information, consent and safeguards under the applicable rules.",
         "A sandbox does not remove GDPR or authorize prohibited uses. Special provisions for further processing personal data in a sandbox have strict conditions."
       ],
-      "example": "A lab wants to test a medical AI prototype in a hospital. Distinguish laboratory testing from testing on real people and investigate applicable approvals and safeguards.",
+      "example": "A lab tests a medical AI prototype in an isolated laboratory, then proposes testing it on real patients. Real-world testing does not fall within the Article 2(8) pre-market exclusion. Identify which real-world testing provisions and product or research laws apply, obtain necessary approvals, and address participant safeguards and GDPR. A regulatory sandbox can help with supervised testing but is not a waiver of those laws.",
       "nuance": "Implementation dates have changed under the 2026 amendment; check current Articles 57–61 and 113 before planning.",
       "terms": {},
       "references": [
@@ -5772,7 +5785,7 @@
         "When a serious incident occurs, the responsible provider has reporting obligations under Article 73. Deployers also have relevant obligations to inform the provider and authorities and respond to identified risks.",
         "An AI incident may also be a personal data breach, but the AI Act and GDPR have distinct definitions and reporting triggers."
       ],
-      "example": "A grading tool suddenly produces systematically incorrect results following an update. Stop or contain the harmful use as appropriate, inform the responsible actors and assess reporting requirements.",
+      "example": "An AI grading tool begins systematically producing wrong results after an update. The deployer should contain the harmful use and alert the appropriate responsible parties. When applicable, Article 26(5) and Article 73 determine who must inform whom and when. If the event also involves accidental or unlawful alteration, disclosure or loss of personal data, assess GDPR breach duties separately. Not every incorrect output is a reportable serious AI incident or personal data breach.",
       "nuance": "Do not assume the GDPR 72-hour rule is the AI Act reporting deadline.",
       "terms": {},
       "references": [
@@ -5843,7 +5856,7 @@
         "Article 85 gives people a route to complain to the relevant market surveillance authority about alleged infringements. Article 86 provides a right to a clear and meaningful explanation in certain high-risk AI decisions with legal or similarly significant effects.",
         "Penalties depend on the violation, applicable rules and responsible actor. Public bodies may be subject to national arrangements. Check the actual rules rather than assuming one fine applies to every AI issue."
       ],
-      "example": "A student believes AI used in an admissions decision caused an unlawful outcome. Identify the academic complaint route, the relevant AI Act rights and any separate GDPR rights.",
+      "example": "A student believes an AI admissions decision is unlawful. Where Article 85 applies, they may complain to the relevant market surveillance authority. Article 86 may give them a right to an explanation if its specific conditions are met. An academic appeal or GDPR access or automated-decision request follows its own legal route. One complaint process does not automatically replace another.",
       "nuance": "National authorities and procedures can develop. Do not equate every AI complaint with a GDPR complaint.",
       "terms": {},
       "references": [
@@ -5912,11 +5925,11 @@
       "concepts": [
         "**Why do we have EHDS?** A doctor uses a patient's health data to provide care. A researcher may later use health data to study a disease. EHDS calls the first primary use and the second secondary use. It sets rules for both, as well as for electronic health record systems.",
         "**EHDS and GDPR work together.** EHDS sets additional rules for health data. It does not replace GDPR. Personal health data still need appropriate safeguards, a lawful purpose and protection of people's rights.",
-        "**When do the rules start?** EHDS entered into force on 26 March 2025. General application starts on 26 March 2027. Most Chapter IV secondary-use rules start on 26 March 2029, with some preparatory rules in 2027 and certain data categories following in 2031. Article 75(5) on third-country participation follows in 2035. Until the relevant rules apply, existing GDPR and national law remain important.",
+        "**When do the rules start?** EUR-Lex records entry into force on 25 March 2025 (the Commission's public timeline describes 26 March 2025). The legally important application dates are clear: general application starts on 26 March 2027, most Chapter IV secondary-use rules on 26 March 2029, and specified categories in Article 51(1)(b), (f), (g), (m) and (p) on 26 March 2031. Article 75(5) follows on 26 March 2035. Preparatory provisions apply in 2027. Until the relevant provisions apply, existing access law remains important.",
         "**What about the Netherlands?** The Dutch government is preparing a Health Data Access Body (HDAB). It will play a role in assessing and arranging access to health data for reuse. Do not assume a planned service is already operational or that the Netherlands has made all its legal implementation choices."
       ],
       "example": "A neuroscience team wants to obtain hospital imaging data in 2026 for a collaborative study. The fact that EHDS is in force does not mean the future Chapter IV permit route is already generally available. The team must examine current lawful access arrangements and prepare for the future framework.",
-      "nuance": "Do not confuse EHDS with Dutch electronic exchange legislation (Wegiz), which addresses a different set of obligations. Nor does EHDS mean that a university may freely browse patient records.",
+      "nuance": "EHDS does not remove existing contractual or administrative secondary-use arrangements (Article 1(8)) or GDPR requirements. Distinguish the future EHDS access route from Dutch medical-data law and Wegiz.",
       "terms": {
         "primair gebruik": "primary use",
         "secundair gebruik": "secondary use",
@@ -6048,9 +6061,9 @@
       "concepts": [
         "Primary use means using electronic health data for healthcare. EHDS gives individuals additional rights to access priority categories of their own electronic health data through health data access services, subject to the applicable rules and timing.",
         "People or their representatives can download an electronic copy of at least the priority categories free of charge. Access services must support the rights established by the regulation. Applicable limitations and national arrangements still matter.",
-        "The priority categories include patient summaries, electronic prescriptions and dispensations, imaging and reports, test results and related reports, and discharge reports. The first three categories follow in 2029 and the other three in 2031 under the staged rules."
+        "The six priority categories in Article 14(1) are (a) patient summaries, (b) electronic prescriptions, (c) electronic dispensations, (d) medical imaging studies and related imaging reports, (e) medical test results and related reports, and (f) discharge reports. Under Article 105, the new primary-use rights for the first three categories apply from 26 March 2029 and the last three from 26 March 2031."
       ],
-      "example": "A patient wants to take an electronic prescription and a patient summary to a doctor in another EU country. Identify the primary-use rights and applicable dates.",
+      "example": "A patient wants to share a patient summary and an electronic prescription with a doctor in another EU country. These are primary-use priority categories covered by the first phase of the new rights from 26 March 2029. Earlier national or existing cross-border services may already offer some functions, but the EHDS timetable does not mean all new rights are operational now.",
       "nuance": "The right concerns electronic health data and does not imply that every paper record is immediately available through an EHDS portal.",
       "terms": {},
       "references": [
@@ -6119,15 +6132,19 @@
       "concepts": [
         "EHDS adds ways for people to manage electronic health information. Depending on the applicable provision, people can add information, request correction, share records, restrict access and obtain information about who accessed their records.",
         "An individual's addition to a record must be distinguishable from information entered by a health professional. A request to correct an error is different from editing a professional's medical entry directly.",
-        "Article 10 allows member states to provide for a primary-use opt-out under its conditions. This is different from the secondary-use opt-out in Article 71. Emergency access and other legal limitations need specific assessment."
+        "Article 10 allows member states to introduce a primary-use opt-out under its conditions. Article 8 is a separate access-restriction right, with a vital-interest access exception under Article 11(5). The secondary-use opt-out is separately established by Article 71."
       ],
-      "example": "A patient sees an incorrect entry and wants to restrict a provider's access to another entry. Examine the relevant rights separately rather than treating them as one deletion request.",
+      "example": "A patient notices an incorrect entry and wants to restrict access to another entry. Article 6 supports a request for rectification, not a unilateral alteration of a clinician's entry. Article 8 establishes the separate access-restriction right, subject to applicable rules, including vital-interest access under Article 11. Neither request automatically deletes the entire medical record. The national implementation and relevant dates matter.",
       "nuance": "National implementation choices and staged application determine how these rights operate in practice.",
       "terms": {},
       "references": [
         {
           "source": "ehds",
           "location": "Art. 5–10"
+        },
+        {
+          "source": "ehds",
+          "location": "Art. 11(5), 71, 105"
         }
       ],
       "questions": [
@@ -6192,7 +6209,7 @@
         "Article 15 establishes a European electronic health record exchange format. MyHealth@EU is the cross-border infrastructure supporting primary use, including exchange of relevant records for care.",
         "MyHealth@EU is not the same as HealthData@EU, which supports secondary use. The infrastructures have distinct purposes and access rules. Priority data categories and implementation dates are phased."
       ],
-      "example": "A Dutch resident receives care in Spain. A doctor needs a patient summary, while a researcher wants population-level statistics. Identify which infrastructure relates to each activity.",
+      "example": "A Dutch resident receives care in Spain. A doctor accessing their patient summary for treatment uses the primary-use framework, supported by MyHealth@EU when the relevant provisions apply. A researcher seeking population statistics instead uses a secondary-use route, potentially HealthData@EU. The two infrastructures do not grant the same access rights.",
       "nuance": "Technical interoperability does not authorize unlimited access; the purpose, rights and applicable access conditions still matter.",
       "terms": {},
       "references": [
@@ -6263,7 +6280,7 @@
         "Common technical requirements support the exchange of records and accountability for access. Manufacturers and other relevant economic operators have obligations under the applicable rules.",
         "A health organization procuring software should identify whether it falls within the EHR system rules, which requirements apply and what evidence the supplier provides. Requirements become applicable in stages."
       ],
-      "example": "A university hospital buys a new EHR system. Check applicable interoperability and logging requirements alongside GDPR security and processor arrangements.",
+      "example": "A university hospital purchases electronic health record software. If the system falls within Chapter III, the manufacturer must address applicable product requirements, including the harmonized interoperability and logging components when required. The hospital must separately assess GDPR responsibilities, access permissions and any processor agreement. Supplier product compliance alone does not settle those obligations.",
       "nuance": "This is an introduction to EHR product obligations, not a technical conformity assessment manual.",
       "terms": {},
       "references": [
@@ -6335,7 +6352,7 @@
         "**Prohibited purposes.** Article 54 prevents using data obtained through EHDS for specified harmful decisions, discriminatory uses, advertising and other prohibited activities. An approved research purpose does not authorize later marketing or insurance selection.",
         "**Explain why the research needs these data.** A team developing AI to detect disease should describe its research goal, expected benefit and which health records it needs. A company can be involved in qualifying research, but this does not allow prohibited uses or remove the permit conditions."
       ],
-      "example": "A university and a company propose to develop an algorithm identifying early signs of neurological disease. Compare this with a company seeking the same dataset to target insurance premiums. The first purpose may qualify subject to requirements; the second raises the explicit prohibited-use rules.",
+      "example": "A university and a company want to develop an algorithm identifying early signs of neurological disease. That may be a permitted health-related scientific research purpose under Article 53(1)(e) if the necessity and access conditions are met. Using the same data to make detrimental insurance decisions or alter premiums falls under the prohibited-purpose rules in Article 54. An approved research permit does not authorize that later use.",
       "nuance": "Health-sector teaching is listed separately from research. The availability of a category under Article 51 does not by itself establish that an applicant needs that category or may use it for any purpose.",
       "terms": {
         "gegevenscategorieën": "data categories",
@@ -6459,7 +6476,7 @@
         "**Who is the GDPR controller?** Article 74 assigns roles for different tasks. The holder is the controller when making requested personal data available to the HDAB. The HDAB is a controller for its legal duties, but acts as a processor on behalf of the health data user (the controller) when providing the relevant secure processing service or approved response.",
         "**Research across borders.** HealthData@EU (Article 75) supports secondary use across participating countries. It does not mean any researcher can access any record. Check who is allowed access, who is responsible for processing, what the permit allows and whether international transfer rules apply."
       ],
-      "example": "A Dutch university wants a cross-country estimate of disease prevalence by age band. It could compare a request for anonymized aggregate results with a permit to analyze coded individual-level data. A justified need for the latter should be established rather than assumed.",
+      "example": "A university wants to estimate disease prevalence by age group across countries. If anonymous statistical answers can answer the question, an Article 69 request may be sufficient. If the researchers genuinely need to analyze individual longitudinal data, consider an Article 67 application and Article 68 permit. Article 66 requires the use of anonymous data if they suffice; pseudonymized data require additional justification. Neither route is unrestricted access.",
       "nuance": "An ethics review and an EHDS permit are distinct. Follow relevant research ethics and institutional requirements as well as the statutory access conditions. National arrangements may develop further before implementation.",
       "terms": {
         "gegevenshouder": "data holder",
@@ -6582,12 +6599,12 @@
       "level": "Professional foundations",
       "objective": "Apply the EHDS-specific safeguards to a university analysis workflow.",
       "concepts": [
-        "**Start with anonymous data.** Article 66 requires access to be limited to what is needed. If anonymous data are enough, they must be provided. If researchers can show that anonymous data cannot answer their question, pseudonymized data may be provided under the rules. The information needed to identify people again stays with the HDAB or a legally recognized trusted third party.",
+        "**Start with anonymous data.** Article 66 requires data to be adequate, relevant and limited to what is needed. The access body must provide anonymous data when sufficient. When the user sufficiently demonstrates that anonymous data cannot achieve the purpose, it must provide pseudonymized data, subject to the other access conditions. Information reversing pseudonymization is available only to the access body or a trusted third party under national law.",
         "**Where do researchers analyze the data?** Article 73 requires a secure processing environment with controlled access. Researchers should not assume they can download the original individual records to their laptop. Only non-personal electronic health data may be released as outputs, subject to checks.",
         "**Do not try to identify participants.** Article 61 prohibits identifying or trying to identify people again. Follow the permit, limit third-party access and meet applicable publication and attribution obligations. Even detailed tables, rare groups and the learned parameters of an AI model can potentially reveal personal information.",
         "**How does GDPR fit in?** Replacing names with codes helps protect people, but it does not automatically make data anonymous. A secure workspace reduces the chance of unauthorized access or disclosure. You still need to establish why the processing is lawful and necessary."
       ],
-      "example": "A team needs repeated measurements to study disease progression. Aggregated statistics are insufficient for the planned method, but pseudonymized longitudinal records might suffice. The team should justify this and analyze data inside the secure environment, then submit non-personal outputs for review.",
+      "example": "A team studies disease progression and needs to link repeated measurements for the same patients. If anonymous data cannot answer the question and this is sufficiently demonstrated, the access body must provide pseudonymized data under the applicable conditions. Researchers analyze within the secure environment, do not receive the re-identification key or attempt re-identification, and submit only non-personal outputs for download review.",
       "nuance": "An AI model is not necessarily safe to export just because it is not a spreadsheet. Evaluate whether outputs or learned parameters could reveal individuals. The applicable secure-environment rules and output review determine what can leave.",
       "terms": {
         "beveiligde verwerkingsomgeving": "secure processing environment",
@@ -6714,7 +6731,7 @@
         "**An opt-out is not the same as consent.** The opt-out is a right under EHDS. GDPR consent involves actively agreeing to processing when consent is the lawful basis. Withdrawing GDPR consent and opting out under EHDS have different rules and effects.",
         "**What does opting out mean for research?** If some people opt out, a study may no longer represent the whole population equally well. Researchers should consider possible bias in their results. That is not a reason to ignore people's choices. Check the actual Dutch rules as they develop."
       ],
-      "example": "A university is planning a longitudinal epidemiology study under the future EHDS regime. A person opts out after a permit is issued. Analyze the timing of the permit, whether future requests are involved and whether any national exception actually applies. Avoid promising that opting out after the fact deletes all data.",
+      "example": "A person opts out after a research permit was issued. Article 71(3) generally protects processing under earlier issued permits or approved requests; the opt-out applies to later ones where the records can be identified. The university should not promise retroactive deletion of all research data. For any proposed national exception, verify the actual national law and Article 71(4) conditions rather than relying on scientific convenience.",
       "nuance": "Article 71(8) also limits the requirement to obtain extra identifying information solely to comply with the opt-out where identification is no longer needed. Distinguish this mechanism from ordinary GDPR rights and existing Dutch medical-data law.",
       "terms": {
         "recht om bezwaar te maken": "right to object",
@@ -6842,10 +6859,10 @@
       "objective": "Understand when an organization must make data available.",
       "concepts": [
         "A health data holder is defined in Article 2. Check the actual role and categories of data, including the conditions and exclusions in Articles 50 and 51. A university can qualify for some datasets but not automatically for all of them.",
-        "Article 60 requires holders to make relevant data available to the access body when requested under the applicable permit or approved request. This is not a duty to publish identifiable records openly.",
+        "Article 60 requires holders to make relevant data available to the access body when requested in accordance with a permit or approved request. This is not a duty to publish identifiable records openly. Article 60(5) separately addresses non-personal electronic health data and trusted open databases.",
         "Holders must provide dataset descriptions for the catalogue and support verification where a data quality and utility label accompanies the dataset. Accurate descriptions help researchers decide whether a dataset meets their needs."
       ],
-      "example": "A university maintains a health research cohort and a separate administrative employee database. Map the data, roles and categories before deciding which may fall within the holder obligations.",
+      "example": "A university maintains a health research cohort and separate routine employee administration records. A research-related health dataset may fall within the definition of health data holder and Article 51 categories, subject to scope and timing. Ordinary HR records do not become covered automatically just because the university holds a health research cohort. Establish the data categories, rights to make them available and relevant exclusions.",
       "nuance": "Check the dates for the relevant categories, including research cohorts that are covered in the later phase.",
       "terms": {},
       "references": [
@@ -6916,17 +6933,21 @@
       "level": "Professional study",
       "objective": "Use catalogues and quality information before requesting records.",
       "concepts": [
-        "A dataset catalogue describes what data exist. It helps applicants find relevant data without first gaining access to individual-level records.",
+        "A dataset catalogue describes what data exist. It helps applicants find relevant data without first gaining access to individual-level records. Commission Implementing Regulation (EU) 2026/2098 sets minimum metadata elements for dataset descriptions; its application is linked to the staged EHDS framework.",
         "A data quality and utility label provides structured information about features of a dataset under Article 78. A useful description can help researchers judge completeness, reliability and suitability.",
         "A catalogue entry does not guarantee that data fit a research question or that access will be approved. Check definitions, missingness, coverage and how the variables were collected."
       ],
-      "example": "A researcher finds a dataset of diabetes records but needs repeated observations over five years. Check whether its coverage and documentation support the proposed analysis before applying.",
+      "example": "A researcher finds a diabetes dataset in a catalogue but needs five years of repeated observations. The catalogue and quality label may describe coverage, missing values and collection methods. If the records cover only two years, they may not fit the research design even if the data have high quality for another purpose. Finding a dataset does not grant access.",
       "nuance": "A quality label is information for assessing suitability, not proof that the data will produce valid results for every study.",
       "terms": {},
       "references": [
         {
           "source": "ehds",
           "location": "Art. 77–78; Recital 58"
+        },
+        {
+          "source": "ehds_metadata",
+          "location": "Metadata elements for dataset descriptions"
         }
       ],
       "questions": [
@@ -6991,11 +7012,11 @@
       "level": "Professional study",
       "objective": "Prepare a specific and proportionate research request.",
       "concepts": [
-        "An access application explains the applicant, the intended purpose, the requested data and the planned processing. Article 67 also requires information on how the processing would comply with the relevant GDPR lawful-basis requirements.",
+        "An access application explains the applicant, intended purpose, requested data and planned processing. For access to pseudonymized personal electronic health data, Article 67(4) additionally requires a description of how the processing complies with applicable EU and national privacy and data protection law, particularly GDPR Article 6(1). Article 69(2)(f) also requires lawful-basis reasoning for a health data request.",
         "Justify why the requested data are needed and why anonymous data would not be sufficient if requesting pseudonymized records. Describe the relevant users, safeguards and requested duration as required.",
         "The HDAB evaluates the request under Article 68. Article 70 provides for common templates. The applicant should not assume that a permit will be issued simply because the project is described as research."
       ],
-      "example": "A research team wants individual longitudinal imaging records. Explain the scientific question, which variables and dates are necessary, why aggregate statistics cannot answer it and how access will be controlled.",
+      "example": "A team seeks pseudonymized longitudinal imaging records. Its application should explain the health-related scientific purpose, requested variables and dates, why anonymous information is insufficient, who needs access, proposed safeguards and the duration. Article 67(4) requires a description of compliance with applicable privacy and data protection law, particularly Article 6(1) GDPR, for such pseudonymized requests. The access body assesses whether the legal permit conditions are met.",
       "nuance": "Check the actual application templates and national process when the permit route becomes applicable.",
       "terms": {},
       "references": [
@@ -7019,13 +7040,13 @@
         },
         {
           "id": "h12-2",
-          "statement": "A researcher can omit the lawful-basis reasoning because the HDAB will decide everything.",
+          "statement": "A researcher applying for pseudonymized health data can omit the lawful-basis reasoning because the access body will decide everything.",
           "answer": false,
-          "explanation": "Article 67 requires relevant information on compliance with Article 6(1) GDPR.",
+          "explanation": "Article 67(4) specifically requires a description of compliance with applicable data protection law, particularly Article 6(1) GDPR.",
           "references": [
             {
               "source": "ehds",
-              "location": "Art. 67"
+              "location": "Art. 67(4)"
             }
           ]
         },
@@ -7063,16 +7084,20 @@
       "objective": "Follow the permitted purpose, access conditions and publication obligations.",
       "concepts": [
         "A data permit specifies the permitted processing, access conditions and duration. The health data user must act within it. A new research purpose or changed access need may require further approval.",
-        "Article 61 prohibits attempts to re-identify individuals and restricts making the data available to others. Users must fulfill relevant obligations relating to publication of results and acknowledgment of the EHDS source.",
-        "A significant finding about an individual's health may trigger the reporting route in Article 61(5). Do not try to identify or contact the individual yourself simply because a finding appears clinically relevant."
+        "Article 61 prohibits re-identification attempts and access by third parties not mentioned in the permit. Users must make results public within 18 months of completing processing or receiving a response, unless the access body grants a justified extension. Results must contain only anonymous data. Users must inform the access body about results and acknowledge the data sources and EHDS framework.",
+        "Article 61(5) requires users to inform the health data access body of any significant finding related to an individual's health. The access body informs the data holder, which handles notification under national law (Article 58(3)). Individuals may request not to be informed. Researchers must not attempt to identify the person themselves."
       ],
-      "example": "A team completes one permitted study and wants another lab to reuse the dataset for a new question. Check the permit and application route rather than forwarding the data.",
+      "example": "A researcher completes one permitted study and another lab requests the underlying dataset for a new question. The user must not forward those data to a third party not listed in the permit. The new lab should pursue the relevant approval route. The original user must also make anonymous results public within the applicable Article 61(4) period and report any significant individual health finding to the access body without trying to identify the person.",
       "nuance": "Output release and publication duties must be planned alongside the secure environment's checks.",
       "terms": {},
       "references": [
         {
           "source": "ehds",
           "location": "Art. 61, 68–69, 73"
+        },
+        {
+          "source": "ehds",
+          "location": "Art. 58(3), 61(4)–(5)"
         }
       ],
       "questions": [
@@ -7102,13 +7127,13 @@
         },
         {
           "id": "h13-3",
-          "statement": "A significant health finding may need to be reported through the designated route.",
+          "statement": "A health data user must report a significant finding related to an individual's health to the health data access body.",
           "answer": true,
-          "explanation": "Article 61(5) provides for this.",
+          "explanation": "Article 61(5) makes this reporting mandatory. Article 58(3) provides the subsequent route through the holder, with the individual's right not to be informed.",
           "references": [
             {
               "source": "ehds",
-              "location": "Art. 61(5)"
+              "location": "Art. 58(3), 61(5)"
             }
           ]
         },
@@ -7137,7 +7162,7 @@
         "The HDAB can impose legal, organizational or technical safeguards, including conditions in a permit or relevant contractual arrangements. Where serious risks cannot be satisfactorily addressed, the applicable legal conditions for refusal need to be considered.",
         "Article 62 permits fees for making data available under its conditions. Researchers should plan for possible access-related costs rather than assuming every use will be free."
       ],
-      "example": "A pharmaceutical research dataset includes confidential technical information. Explore whether restricted outputs or other safeguards could protect it while allowing a permitted scientific use.",
+      "example": "A pharmaceutical dataset includes protected trade secrets. The holder should identify the protected material and justify the need for protection. The access body considers proportionate safeguards under Article 52. If serious risks to protected interests cannot be addressed as required by the provision, the access body must refuse access to the affected data. Paying fees under Article 62 does not override those conditions.",
       "nuance": "Neither the existence of intellectual property nor a willingness to pay automatically decides the access application.",
       "terms": {},
       "references": [
@@ -7212,7 +7237,7 @@
         "Health data access bodies have defined tasks, including evaluating applications and arranging controlled access. The EHDS also has EU-level governance arrangements. GDPR supervisory authorities remain relevant to the personal-data issues within their remit.",
         "For Dutch research, identify whether the institution is a holder, user or both. Follow the national implementation process, check applicable dates and plan how the project will address GDPR and EHDS together. Third-country participation under Article 75(5) follows in 2035."
       ],
-      "example": "A consortium wants to compare health data from several EU countries. Map each access route, responsible actor, data need and secure analysis environment, then check national and EU arrangements.",
+      "example": "A consortium wants to compare health data from several EU countries. Under the future framework, HealthData@EU can support cross-border requests, but the relevant authorized bodies and access conditions still apply. The team must specify the purpose and necessary data, use the appropriate permit or request route, and address GDPR, secure processing and permitted outputs. Third-country participation under Article 75(5) is scheduled for 2035.",
       "nuance": "Existing routes for health research remain relevant before the applicable EHDS rules take effect. Recheck national law and implementation guidance before relying on a new procedure.",
       "terms": {},
       "references": [
