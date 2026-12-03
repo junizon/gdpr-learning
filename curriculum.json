@@ -1,5 +1,5 @@
 {
-  "version": "1.7.1",
+  "version": "1.7.2",
   "reviewed": "2026-11-30",
   "sources": {
     "gdpr": {
@@ -465,7 +465,7 @@
         "**Fairness in practice.** A process can be lawful in the sense of having an Article 6 basis, yet still be unfair if it misleads people, ignores their reasonable expectations or treats them unjustifiably. Examine consequences and alternatives. Incorrect predictions also raise the separate accuracy principle in Article 5(1)(d).",
         "**What should a privacy notice tell people?** Explain why their data are used, the lawful basis, who receives the data, how long they are kept and what rights people have. Article 13 applies when you collect data from the person. Article 14 has its own requirements and deadlines when you obtain data elsewhere. For example, a university receiving records from another institution may need to explain where the information came from. A short summary can help people understand a notice, provided the full required information remains available."
       ],
-      "example": "A university records students' login activity to investigate technical problems. It later wants to use those same logs to predict which students may be struggling and alert teachers. First check whether the new purpose is compatible with technical support under Articles 5(1)(b) and 6(4), where applicable. If compatible, the original lawful basis may still support the processing; otherwise, the university needs a legally valid route for the new use. A general notice about technical support is not permission for monitoring, and students must receive the required information about the new purpose before reuse. Low login activity may be a misleading sign of disengagement because a student may study offline. A voluntary support service may be less intrusive than using predictions to determine grades, but neither approach is automatically lawful or unlawful. Consider the actual need, consequences, alternatives and safeguards. Screen for a DPIA and assess Article 22 if the system makes solely automated decisions with legal or similarly significant effects.",
+      "example": "A university records students' login activity to investigate technical problems. It later wants to use those same logs to predict which students may be struggling and alert teachers. First check whether the new purpose is compatible with technical support under Articles 5(1)(b) and 6(4), where applicable. If compatible, the original lawful basis may still support the processing; if incompatible, a change of notice or another ordinary Article 6 basis does not by itself cure the incompatibility. Fresh valid consent for the new purpose or qualifying law under Article 6(4) would be possible routes, subject to all conditions. A general notice about technical support is not permission for monitoring, and students must receive the required information about the new purpose before reuse, subject to applicable exceptions. Low login activity may be a misleading sign of disengagement because a student may study offline. A voluntary support service may be less intrusive than using predictions to determine grades, but neither approach is automatically lawful or unlawful. Consider the actual need, consequences, alternatives and safeguards. Screen for a DPIA and assess Article 22 if the system makes solely automated decisions with legal or similarly significant effects.",
       "nuance": "A privacy notice is an information duty, not a lawful basis. When a controller plans a new purpose, Articles 13(3) and 14(4) generally require further information before the new processing. Consider their specific exceptions. Updating a notice does not make an otherwise incompatible or unlawful new purpose permissible.",
       "terms": {
         "rechtmatigheid": "lawfulness",
@@ -7312,7 +7312,7 @@
         "**Recruitment and dependency.** A lecturer recruiting their own students or a supervisor recruiting employees must consider voluntariness and possible detriment. Independent recruitment, equivalent alternatives and clear separation of assessment from participation can reduce pressure. Document the legal basis separately from the ethical process.",
         "**Explain what participants are agreeing to.** Tell them what taking part involves, what lawful basis is used for processing, what happens if they stop participating, which records may need to be kept and who can receive them. If relying on GDPR consent, check that people can genuinely refuse. If relying on a Dutch research exception, check its legal conditions. Ethics approval protects participants but does not replace the controller's GDPR duties."
       ],
-      "example": "A cognitive experiment involves students who can choose an alternative course activity. It collects information about diagnosed learning disabilities. The team must separately address participation consent, Article 6, Article 9, Dutch law, access and safeguards. An ethics approval is relevant to research governance but does not establish those legal conditions.",
+      "example": "A cognitive experiment collects diagnosed learning disabilities from students who can choose an equivalent course activity. A genuine choice helps protect voluntary participation, but does not settle the legal basis. If the researchers rely on GDPR consent for health data, they need valid consent under Article 6 and an applicable Article 9 exception, such as explicit consent. If relying instead on Article 9(2)(j) and UAVG Article 24, all conditions of that research route must be met. Ethics approval is not itself a lawful basis. Restrict access and explain what happens if someone stops participating.",
       "nuance": "Recital 33 recognizes that some scientific research purposes cannot be fully identified initially, but it does not authorize unlimited consent.",
       "terms": {
         "toestemming": "consent",
@@ -7456,13 +7456,13 @@
       "concepts": [
         "Under Article 5(1)(b), further use of existing data for scientific research is not considered incompatible with the original purpose when Article 89(1) applies. This rule does not remove other GDPR requirements.",
         "Longer storage for research can be permitted subject to appropriate safeguards; GDPR itself sets no universal ten-year research retention period.",
-        "Article 89 requires safeguards, especially minimization. UAVG Article 44 allows certain rights to be limited in specified research/statistical circumstances.",
+        "Article 89(1) requires appropriate safeguards, particularly minimization. UAVG Article 44 concerns possible restrictions of access, correction and restriction of processing (GDPR Articles 15, 16 and 18) for qualifying scientific research or statistics, not all rights.",
         "**Compatibility is only one part of reuse.** The research rule in Article 5(1)(b) is linked to Article 89. Check whether the original legal basis can support further processing, whether the recipient has its own lawful basis and whether special-category conditions apply. New disclosure is itself a processing operation.",
-        "**Safeguards follow the dataset and purpose.** Consider pseudonymization, separation of keys, restricted access, confidentiality, data-use limitations and publication risk. Where research can be achieved without identifying people, Article 89(1) favors that approach. Open science does not require public release of identifiable records.",
-        "**Rights and retention.** Article 89 permits defined derogations only under conditions and applicable law. UAVG Article 44 concerns specific rights in scientific or statistical contexts; it does not abolish all rights. Distinguish institutional research integrity retention from GDPR rules, and justify identifiable retention separately from retention of anonymous results.",
-        "**Controlled access instead of public release.** If detailed records are needed, consider a restricted workspace, limited access, a data-use agreement and checks on what results can leave the workspace. Prohibit attempts to identify participants where appropriate. These measures help reduce risk but do not by themselves make processing lawful. Check the recipient's role, purpose, legal basis, international transfers and security. If anonymous data can answer the research question, Article 89 favors using them. Open science does not require unrestricted release of personal data."
+        "**Safeguards follow the dataset and purpose.** Consider pseudonymization, separation of keys, restricted access, confidentiality, data-use limitations and publication risk. Where research can be achieved without identifying people, Article 89(1) requires that approach where the purpose can be fulfilled without identification. Open science does not require public release of identifiable records.",
+        "**Rights and retention.** UAVG Article 44 permits qualifying research or statistics institutions or services to set aside Articles 15, 16 and 18 where safeguards ensure data are used exclusively for scientific or statistical purposes. Read this with Article 89(2): derogations must be necessary because exercising the relevant rights would make the specific purpose impossible or seriously impair it. Do not treat this as an automatic restriction for every study. Retention for research integrity also needs its own justification for identifiable data.",
+        "**Controlled access instead of public release.** If detailed records are needed, consider a restricted workspace, limited access, a data-use agreement and checks on what results can leave the workspace. Prohibit attempts to identify participants where appropriate. These measures help reduce risk but do not by themselves make processing lawful. Check the recipient's role, purpose, legal basis, international transfers and security. If anonymous data can answer the research question, Article 89(1) requires using an approach that does not permit identification where it can fulfill the purpose. Open science does not require unrestricted release of personal data."
       ],
-      "example": "An archive contains consent forms, raw audio, coded transcripts and final aggregate statistics. A new research team wants the coded data for secondary analysis. Compare controlled access, anonymous release and unrestricted publication, taking account of the original participant information and the possibility of indirect identification.",
+      "example": "An archive contains consent forms, audio, coded transcripts and anonymous statistics. A new research group wants the coded transcripts. Genuine scientific research with Article 89 safeguards benefits from the compatibility rule, but the original controller must assess the disclosure and the receiving controller its own lawful basis. If anonymized records can answer the question, use those. If identifiable detail is necessary, controlled access may reduce risk; unrestricted publication of coded transcripts is not automatically justified.",
       "nuance": "Open science does not require public release of personal data. Institutional retention rules and funder requirements must be considered separately.",
       "terms": {
         "hergebruik": "reuse",
@@ -7516,7 +7516,7 @@
           "id": "r02-3",
           "statement": "UAVG Article 44 removes all individuals' rights for any research activity.",
           "answer": false,
-          "explanation": "It addresses specific rights and conditions, not a blanket exemption.",
+          "explanation": "UAVG Article 44 concerns Articles 15, 16 and 18 under specific conditions. Read it with GDPR Article 89(2); it does not abolish all rights or automatically exempt all research.",
           "references": [
             {
               "source": "uavg",
@@ -7524,7 +7524,7 @@
             },
             {
               "source": "gdpr",
-              "location": "Art. 89"
+              "location": "Art. 89(2)"
             }
           ]
         },
@@ -7586,9 +7586,9 @@
         },
         {
           "id": "r02-8",
-          "statement": "Article 89(1) favors processing that does not permit identification where the research purpose can be achieved that way.",
+          "statement": "If a scientific research purpose can be achieved by processing that does not permit identification, Article 89(1) requires that approach.",
           "answer": true,
-          "explanation": "The provision requires that approach when feasible for the purpose.",
+          "explanation": "Article 89(1) requires the purpose to be fulfilled without identification where that is possible. Pseudonymization is one possible safeguard where identification is still needed.",
           "references": [
             {
               "source": "gdpr",
@@ -7617,7 +7617,7 @@
         "**AI research collaboration.** Identify whether partners receive raw training data, coded records, model weights, outputs or anonymous statistics. Models and outputs can present disclosure or inference risks. An agreement should accurately reflect roles, data access, transfer routes, security, retention and any intended secondary use.",
         "**Follow the data.** Write down who makes the data available, who receives them, how access works and why the data are needed. An employee of an EU organization working temporarily abroad is not necessarily a separate importer. Giving a separate overseas partner access is different and can trigger Chapter V. Both situations can require security assessment. A European server address does not tell you who can access the records from elsewhere. Check actual organizations, roles and safeguards."
       ],
-      "example": "A Dutch university and a non-EEA partner jointly study identifiable speech recordings. The partner accesses recordings on an EU-hosted server. Consider the separate recipient and remote access, whether an appropriate transfer mechanism is available, and whether a less revealing data representation could meet the research purpose.",
+      "example": "A Dutch university and a separate non-EEA partner jointly study identifiable speech recordings. Giving the partner access to those records can trigger Chapter V even if the server stays in the EU. Map the roles and lawful disclosure, check the applicable transfer mechanism and security, and assess whether less identifying features would meet the scientific need. A consortium signature and an EU server do not settle the transfer.",
       "nuance": "Access from abroad may be relevant even without downloading. A collaboration agreement alone is not a Chapter V transfer mechanism.",
       "terms": {
         "doorgifte": "international transfer",
@@ -7747,7 +7747,7 @@
         "**Follow the data through the study.** Plan collection, storage, analysis, sharing, publication, archiving and disposal. A data management plan (DMP) helps make these decisions visible. Check the university's actual DMP and research integrity requirements.",
         "**Who does what?** The research team supplies the facts and methodology. The process owner coordinates decisions. Privacy and security specialists advise within their responsibilities. A DMP does not replace a required DPIA or agreement."
       ],
-      "example": "A study will record interviews, transcribe them using an external service and publish a dataset. Before recruitment, identify each copy, access route, recipient, retention period and safeguard.",
+      "example": "A team will record interviews, use external transcription and publish data. The DMP should record each processing stage: who holds recordings, what the transcription service does, where transcripts and code keys are stored, who can access them, which materials are retained and what can be published. If the supplier is a processor, Article 28 applies; if high risk is likely, a DPIA is required. The DMP helps document decisions but does not replace these legal requirements.",
       "nuance": "GDPR does not prescribe a document named DMP. Institutional requirements may do so.",
       "terms": {},
       "references": [
@@ -7818,7 +7818,7 @@
         "**Explain the actual study.** Tell participants what taking part involves, what data are collected, what happens if they refuse or stop, and how information is handled. Keep ethical participation consent distinct from the GDPR basis.",
         "**Avoid unnecessary disclosure.** A student list may be needed for invitations but not for analysis. Limit who sees participation decisions; do not make a teacher aware of refusals without a justified need."
       ],
-      "example": "A lecturer offers course credit for a study. Students can earn the same credit through an accessible alternative, and an independent colleague handles recruitment.",
+      "example": "A lecturer offers course credit for a study, but an independent colleague recruits participants and students may earn equivalent credit through an accessible alternative. These measures reduce the risk of pressure. They support, but do not by themselves prove, freely given GDPR consent. Check the actual choice and consequences, and limit disclosure of who refused to those who need that information.",
       "nuance": "Whether consent is freely given depends on the real choices and consequences, not simply the presence of a signature.",
       "terms": {},
       "references": [
@@ -7893,7 +7893,7 @@
         "**Dutch research route.** UAVG Article 24 provides a conditional research or statistics exception. Check all conditions: necessity, public interest, impossibility or disproportionate effort of requesting explicit consent, and safeguards against disproportionate interference with privacy.",
         "**Make the need concrete.** Explain why the health variable matters to the research question. Consider whether coded data or less revealing categories are sufficient. Ethics approval and scientific value alone do not satisfy the legal conditions."
       ],
-      "example": "A team requests medical diagnoses for a study of learning disabilities using existing records. Ask why each variable is needed and whether the applicable Article 9 route is established.",
+      "example": "A team requests existing diagnoses for a study of learning disabilities. If broad disability categories suffice, unrelated diagnoses or complete medical histories are not necessary. If detailed diagnoses really are needed, identify the Article 6 basis and the applicable Article 9 exception. Where the team relies on UAVG Article 24, all its conditions must be established, including why explicit consent cannot reasonably be requested. Ethics approval cannot fill gaps in that reasoning.",
       "nuance": "Do not assume that EHDS access rules are already applicable; distinguish the current access route from the future regime.",
       "terms": {},
       "references": [
@@ -7968,7 +7968,7 @@
         "**Transcription is processing.** Identify who receives recordings, whether a vendor stores them or trains its own model on them, which subprocessors are involved and whether access occurs outside the EEA.",
         "**Plan deletion and publication.** Separate the code key from transcripts, limit access to raw recordings and check when they can be deleted. Review quotes and transcripts for identifying details before sharing."
       ],
-      "example": "A researcher wants to upload interviews about workplace experiences to a free AI transcription website. Check the approved purpose, supplier terms, roles, transfers and security before uploading.",
+      "example": "A researcher proposes uploading identifiable workplace interviews to a free AI transcription website. Do not upload until the service is assessed: who receives the files, whether the supplier acts on instructions or for its own purposes, which transfer and security arrangements apply, and when copies are deleted. Local transcription or an approved processor might meet the same purpose with fewer recipients. The fact that the website is free is irrelevant to lawfulness.",
       "nuance": "Audio is not automatically special-category biometric data; unique-identification processing and other revealed sensitive information need separate assessment.",
       "terms": {},
       "references": [
@@ -8039,7 +8039,7 @@
         "**Check indirect identification.** A rare diagnosis, unusual job title, exact dates or a distinctive quotation can identify someone. Consider what a recipient knows or could reasonably obtain.",
         "**Anonymous release is a separate test.** Before public release, assess whether people can be singled out or records linked. Use grouping, suppression or other appropriate methods while preserving research value."
       ],
-      "example": "A dataset from a small department contains job titles, age bands and detailed interview quotes. Removing names is only the first step; consider who could recognize each participant.",
+      "example": "A small-department dataset contains job titles, age bands and detailed quotations. Even with names replaced, colleagues may recognize individuals. Before public release, reduce or remove identifying details and test realistic linkage or recognition risks. If the data cannot be made genuinely anonymous while preserving necessary detail, consider restricted access with the appropriate lawful basis and safeguards instead of public release.",
       "nuance": "Anonymity depends on realistic identification possibilities, including the context of release. Do not equate encryption or coding with anonymity.",
       "terms": {},
       "references": [
@@ -8107,10 +8107,10 @@
       "objective": "Separate research retention rules from GDPR storage limitation.",
       "concepts": [
         "**Different files, different needs.** Consent records, raw recordings, analysis code and anonymous results serve different purposes. Determine what must be kept, why, for how long and in which approved storage environment.",
-        "**Research retention is not unlimited.** GDPR allows longer storage solely for qualifying research, archiving or statistical purposes with Article 89 safeguards. It does not impose a universal ten-year period. Check institutional and funder rules separately.",
+        "**Research retention is not unlimited.** GDPR allows longer storage solely for qualifying research, public-interest archiving or statistical purposes with Article 89 safeguards. It does not impose a universal ten-year period. Check institutional and funder rules separately.",
         "**Keep access controlled.** Archiving does not mean everyone may continue using records. Plan access reviews, deletion or anonymization after expiry, and how backups are handled."
       ],
-      "example": "A completed project has audio files, coded transcripts and final tables. The applicable university retention requirement may cover some materials but not every temporary copy.",
+      "example": "A completed project has raw audio, coded transcripts and final tables. Check what the institutional retention schedule actually requires. If the scientific record can be preserved with coded transcripts, retaining all original audio indefinitely may not be necessary. Archive materials that are still justified in an appropriate restricted environment, and delete or anonymize other identifiable copies when required. Anonymous results can be retained without the GDPR storage-limitation rule applying to those results.",
       "nuance": "Retain the evidence necessary for research integrity while separately justifying retention of identifiable data.",
       "terms": {},
       "references": [
@@ -8181,7 +8181,7 @@
         "**Controlled access.** When detailed records are necessary for reuse, consider a reviewed application, defined purpose, restricted workspace, limited access and output checks. A data-use agreement can record conditions.",
         "**The recipient matters.** Determine whether the recipient acts as an independent controller, joint controller or processor. Check the basis for disclosure and receipt, security and transfers."
       ],
-      "example": "A journal requests an open dataset. The research team discovers that some quotes reveal participants' identities. Explore redacted or anonymous outputs and a controlled-access route for justified reuse.",
+      "example": "A journal asks for an open dataset, but interview quotes reveal identities. An open-data requirement is not a lawful basis for unrestricted disclosure. Publish genuinely anonymous results where possible, and explore controlled access to necessary detailed data only if the receiving and disclosing parties can meet the applicable legal requirements. Explain any legitimate restrictions to the journal.",
       "nuance": "Open science expectations do not override GDPR. A repository being technically available does not make it appropriate for personal data.",
       "terms": {},
       "references": [
@@ -8252,7 +8252,7 @@
         "**Choose the matching arrangement.** Joint controllers need an Article 26 arrangement. Processors need a binding Article 28 agreement. Independent-controller sharing requires its own lawful basis and safeguards; a DPA is not automatically the right instrument.",
         "**Check what already exists.** A consortium agreement may contain the necessary terms. Compare it with the actual data flow before requesting another agreement. Review changes in partners, access, purposes or retention."
       ],
-      "example": "Two universities jointly design a study, a third independently reuses the data, and a hosting company follows instructions. Determine the roles for each activity rather than assigning one role to every partner.",
+      "example": "Two universities jointly decide a study's purpose and essential collection methods; they are likely joint controllers for that processing. A third university independently sets its own reuse purpose and may be a separate controller. A hosting company working solely on instructions is likely a processor. Article 26, Article 28 and independent-controller sharing require different arrangements. Check the actual facts and whether the existing consortium agreement already covers the relevant responsibilities.",
       "nuance": "The legal and privacy specialists should assess uncertain roles and terms; a coordinator gathers facts and ensures the issue reaches the appropriate decision-maker.",
       "terms": {},
       "references": [
@@ -8323,7 +8323,7 @@
         "**Check the transfer route.** Consider adequacy, Article 46 safeguards such as SCCs, and any required assessment of local law and supplementary measures. Article 49 exceptions are not a routine solution for recurring transfers.",
         "**Plan fieldwork access.** Establish where data are collected, where copies are stored, who can access them, and which local partners or services receive them. Restrict access to what is needed."
       ],
-      "example": "A researcher travels to a non-EEA country while a local partner receives access to identifiable recordings. Analyze the researcher's own access and the partner's access separately.",
+      "example": "A researcher employed by a Dutch controller travels abroad and accesses the controller's data. The employee is not a separate importer simply because they travel, though security risks must be assessed. Giving a separate local partner access to identifiable recordings is different: it can be a Chapter V transfer. Check the recipient, lawful disclosure, adequacy or other transfer safeguards and actual remote access.",
       "nuance": "The existence of a research partnership does not itself establish a Chapter V mechanism.",
       "terms": {},
       "references": [
@@ -8395,10 +8395,10 @@
       "objective": "Assess personal data in AI development and research outputs.",
       "concepts": [
         "**Start with the inputs.** Publicly accessible text, recordings or images may contain personal data. Establish the purpose, basis, information duties and safeguards for training and evaluation.",
-        "**Check the model and outputs.** A trained model is not necessarily anonymous. Test whether reasonable means could extract information about individuals or reveal training data. Consider the risk before releasing model weights or offering public access.",
+        "**Check the model and outputs.** A model trained on personal data is not automatically anonymous. EDPB Opinion 28/2024 explains that both the likelihood of extracting training-related personal data directly from the model and of obtaining them through queries should be insignificant using reasonably likely means. Assess and document this in context before publishing model weights or providing access.",
         "**Separate AI Act scope.** An AI model developed solely for scientific R&D may fall within a research exclusion. Later operational use needs a fresh assessment. GDPR continues to apply to personal data within its scope."
       ],
-      "example": "A language research team trains a model on identifiable speech and plans to publish it. Assess training-data lawfulness, model disclosure risks and the intended later use separately.",
+      "example": "A research team trains a model using identifiable speech and plans to publish it. Assess the lawful basis and other duties for collecting and training on speech. A trained model is not automatically anonymous: assess the risk of direct extraction and obtaining training-related personal data through queries using reasonably likely means. If the model is later deployed in teaching or assessment, reassess AI Act scope and intended purpose. These are three separate assessments.",
       "nuance": "An ethics approval, research exclusion or open-source license does not by itself make a model anonymous or its processing lawful.",
       "terms": {},
       "references": [
@@ -8413,6 +8413,10 @@
         {
           "source": "ai_models",
           "location": "Anonymity, lawfulness and development/deployment"
+        },
+        {
+          "source": "ai_models",
+          "location": "Paras. 34–46, especially para. 43"
         }
       ],
       "questions": [
@@ -8432,11 +8436,11 @@
           "id": "r13-2",
           "statement": "The risk of extracting personal data from a model matters when judging anonymity.",
           "answer": true,
-          "explanation": "The model must be assessed in context.",
+          "explanation": "The EDPB considers both direct extraction and obtaining training-related personal data through queries. Their likelihood must be insignificant using reasonably likely means, assessed case by case.",
           "references": [
             {
               "source": "ai_models",
-              "location": "Section on model anonymity"
+              "location": "Paras. 38–46"
             }
           ]
         },
@@ -8477,7 +8481,7 @@
         "**Explain the data need.** A future applicant should identify a permitted purpose and justify the requested categories. Anonymous data should be used where sufficient; a statistical request may be enough instead of individual records.",
         "**Plan secure analysis.** Consider opt-outs, permit conditions, controller roles, access to a secure environment and non-personal outputs. Check Dutch implementation before using the actual procedure."
       ],
-      "example": "A team wants to study disease progression from hospital records across several EU countries. Decide whether statistical results suffice or whether coded longitudinal records are scientifically necessary.",
+      "example": "A team wants to study disease progression from hospital records in several EU countries. Under the future EHDS regime, if anonymous aggregate results answer the question, consider an Article 69 request rather than access to individual records. If repeated individual observations are scientifically necessary and anonymous data are insufficient, justify pseudonymized access through the permit route. Apply the staged timetable; existing access law and GDPR still matter.",
       "nuance": "EHDS is an additional legal framework, not blanket permission for a university to access any hospital database.",
       "terms": {},
       "references": [
@@ -8552,7 +8556,7 @@
         "**Build the decision record.** Separate participation consent, Article 6 and Article 9, Dutch research conditions, roles, actual supplier use, transfers, retention and publication. Screen for high risk and involve the responsible specialists. Assess the research AI exclusion separately.",
         "**Find proportionate alternatives.** Consider local transcription, restricted access, removal of unnecessary details and anonymous publication. Reuse an accurate existing agreement if it covers the processing. Record unresolved questions and their owners before proceeding."
       ],
-      "example": "The investigator asks whether one signature on a consortium agreement is enough to start. Identify what is established, what is missing and which decision belongs to the controller or its designated specialists.",
+      "example": "One consortium signature is not sufficient. The two universities may be joint controllers for jointly designed collection, but the roles and later reuse must be established. Mental-health interviews need Article 6 and Article 9 reasoning. Verify the transcription service's purpose, processor terms and access, and any separate overseas recipient and transfer route. Screen for high risk and refer the DPIA, security and legal decisions to the responsible roles. Consider local transcription and anonymous outputs. Record unresolved conditions before any processing begins; a coordinator does not personally accept the controller's risks.",
       "nuance": "Your job in a coordination role is not to personally approve every technical or legal risk. Ensure the evidence, escalation and decision are documented.",
       "terms": {},
       "references": [
@@ -8635,7 +8639,7 @@
         "**Retention and rights.** Identify legal requirements, applicable institutional retention rules, appeal procedures and the necessity of retaining particular categories. A student request for erasure or access must be evaluated under GDPR, including relevant exceptions and other individuals' rights.",
         "**A grade appeal is not the same as a GDPR request.** A student may challenge an exam result and also ask for access to their personal data. The examination board handles the academic issue under the applicable rules. The controller must also assess the privacy request. Follow both routes, protect other people's data and check the actual retention rules. Do not dismiss one request just because the other is already being handled."
       ],
-      "example": "A student challenges a grade and requests access to their exam and related records. The university holds their submitted answers, the examiner's notes, other students' results and an internal decision record. Consider which material contains the student's personal data, whether other people's data need protection, and how the academic appeal differs from GDPR rights.",
+      "example": "A student challenges a grade and asks for access to their exam and related records. The academic challenge and GDPR access request are separate. The submitted answers, examiner comments and decision records may contain their personal data; provide meaningful access while protecting others' rights. Do not disclose other students' results unnecessarily. If records must be retained for appeals or a legal duty, that may limit erasure, not necessarily access.",
       "nuance": "Retention periods for exam scripts may depend on institutional schedules and other rules. Do not infer a single period from GDPR or WHW.",
       "terms": {
         "examencommissie": "examination board",
@@ -8773,7 +8777,7 @@
         "**Accommodations.** Health information is subject to Article 9. Staff may need to know the adjustment (such as extra time) rather than the diagnosis. Identify the applicable legal condition, including Dutch provisions when relevant, and avoid unnecessary disclosure.",
         "**What could happen to a student?** A learning analytics tool predicts that a student is disengaged. The prediction might be wrong and influence how teachers treat them. Can students understand or challenge it? Are the data accurate for this purpose? Does the tool use information that indirectly reveals sensitive characteristics? Could a less intrusive support service work? Restrict access to accommodation information. A DPIA helps assess these questions but cannot replace a lawful basis."
       ],
-      "example": "A proctoring tool flags frequent eye movement as potential misconduct. Students with certain disabilities may be disproportionately flagged. Compare automated flagging with an examiner's contextual evaluation and alternative exam arrangements. Distinguish technical performance, necessity, fairness and the legal effect of any final decision.",
+      "example": "A remote proctoring tool flags frequent eye movement as potential misconduct. This may disproportionately affect students with particular disabilities, so detection accuracy alone cannot establish fairness or proportionality. Assess less intrusive exam methods, possible errors, the need for accommodation information, and likely high risk. AI intended to detect prohibited exam behavior is a listed Annex III use; apply Article 6 and the timetable. If flags determine significant decisions without meaningful human involvement, assess GDPR Article 22 separately.",
       "nuance": "Consent may be difficult to establish as freely given when students lack a genuine choice. Assess alternatives rather than assuming consent resolves monitoring risks.",
       "terms": {
         "leeranalyses": "learning analytics",
@@ -8911,7 +8915,7 @@
         "**High-risk classification is different.** Annex III(3) lists specified systems for educational access, learning outcomes, educational level and examination monitoring. Human review may reduce risks without automatically removing the system from Annex III. Check Article 6 and the amended dates.",
         "**What makes human review meaningful?** A reviewer needs enough information and time to check the AI recommendation, spot errors and change the outcome. A signature is not enough if everyone simply accepts the result. Where Article 22 exceptions apply, further safeguards may be needed. Separately, assess whether the AI system is high-risk and when its obligations apply. Plan procurement and oversight with both laws in mind."
       ],
-      "example": "A faculty uses an automated model to recommend admission decisions. Officers see scores but lack time or information to challenge them and almost always accept them. Compare a process where a trained officer independently assesses the evidence and can meaningfully change the recommendation. GDPR and AI Act assessments remain separate.",
+      "example": "A model recommends admission decisions; officers lack the time or information to challenge scores and almost always accept them. The final decision may be effectively automated, so check Article 22 and its conditions. A reviewer who genuinely independently assesses applications and can change the outcome may make a decision non-solely-automated, depending on actual practice. The AI system may nevertheless be high-risk under Annex III: the two tests are different.",
       "nuance": "Human review can matter for Article 22 but does not automatically remove an AI system from Annex III classification.",
       "terms": {
         "geautomatiseerde besluitvorming": "automated decision-making",
@@ -9049,7 +9053,7 @@
         "Give staff access according to their actual responsibilities. An administrator may need enrollment status but not counseling notes.",
         "Review access when staff change roles or leave. Explain processing to students and keep records only as long as needed."
       ],
-      "example": "A new administrator asks for access to all faculty student files because it would be convenient. Compare this with permissions limited to their assigned program.",
+      "example": "A new administrator asks for every faculty student file for convenience. Enrollment status and contact details may be necessary for their program, but access to counseling notes or other programs' records may not be. Give only the permissions needed for the assigned task and review them when roles change. The university's statutory mission does not authorize unlimited access.",
       "nuance": "A university's educational mission is not unlimited authority to collect or share data.",
       "terms": {},
       "references": [
@@ -9128,7 +9132,7 @@
         "Separate evidence of performance or misconduct from unrelated personal circumstances. If sensitive data are necessary, check Article 9 conditions as well.",
         "Use an appropriate secure route and restrict recipients. The board decides the academic matter; privacy specialists advise on processing questions."
       ],
-      "example": "A teacher forwards an entire counseling file as evidence in a suspected cheating case. Ask what information the board actually needs.",
+      "example": "A teacher sends a complete counseling file to an examination board investigating cheating. First establish which facts are relevant to the board's assigned decision. A limited factual summary may suffice. A diagnosis or unrelated private history cannot be shared merely because the board has a statutory role; if health data really are necessary, check an Article 9 exception as well as the lawful basis. Use an appropriate secure route.",
       "nuance": "The existence of a statutory role does not create unlimited access.",
       "terms": {},
       "references": [
@@ -9203,7 +9207,7 @@
         "A student may request access to personal data in an exam script or assessment comments. Protect other people's rights while providing meaningful access.",
         "Use the applicable institutional schedule and consider appeals or legal retention needs. Document when temporary copies can be removed."
       ],
-      "example": "An exam board must preserve a decision, but the platform also holds recordings and multiple working copies. Check necessity for each.",
+      "example": "The examination board must preserve a decision, while the platform holds videos and duplicate working files. The duty to retain the decision does not automatically apply to every recording. Check the schedule and any necessary appeal-related retention, then remove copies that are no longer justified. A student's access request concerns their personal data and is distinct from erasure or an academic appeal.",
       "nuance": "Do not invent a universal exam retention period from GDPR.",
       "terms": {},
       "references": [
@@ -9276,9 +9280,9 @@
       "concepts": [
         "A diagnosis or disability record can reveal health data. Establish a lawful basis and Article 9 condition before processing it.",
         "An examiner often needs to know the approved adjustment, such as extra time, rather than the diagnosis itself. Restrict access to medical evidence.",
-        "Check who assesses accommodation requests and who implements the decision. Avoid including diagnoses in general timetables, emails or spreadsheets."
+        "Check who assesses accommodation requests and who implements the decision. For necessary special support or provisions in connection with health, UAVG Article 30(2)(a) may be relevant to qualifying schools. Verify the institution and specific processing against the provision, as well as the Article 6 basis. Avoid including diagnoses in general timetables, emails or spreadsheets."
       ],
-      "example": "A student is granted extra exam time. The scheduler needs the adjustment; a designated specialist may need the medical evidence.",
+      "example": "A student is approved for extra exam time. The scheduler needs the adjustment, not ordinarily the underlying medical diagnosis. Restrict medical evidence to staff whose actual responsibilities require it, and identify the applicable Article 6 and 9 conditions. UAVG Article 30(2)(a) may be relevant to necessary special support or provisions in connection with health for qualifying schools; check applicability to the particular institution and processing. Even an accommodation instruction can reveal health information.",
       "nuance": "Do not assume that telling someone only the accommodation makes all health information anonymous.",
       "terms": {},
       "references": [
@@ -9288,7 +9292,7 @@
         },
         {
           "source": "uavg",
-          "location": "Art. 30; applicable health-data exceptions"
+          "location": "Art. 30(2)(a) (where applicable)"
         }
       ],
       "questions": [
@@ -9353,7 +9357,7 @@
         "Do not automatically share full notes with lecturers or other services. Identify the recipient's need, the basis for disclosure and any applicable confidentiality duties.",
         "In an urgent situation, escalate through the designated support or emergency route. Vital interests may be relevant under specific conditions; they are not a routine basis for sharing counseling records."
       ],
-      "example": "A lecturer asks a study advisor for detailed information about a student's mental health. Consider whether a limited message about approved support is enough.",
+      "example": "A lecturer requests detailed counseling notes about a student's mental health. A limited message about an agreed support arrangement may meet the teaching purpose without revealing a diagnosis. If disclosure is necessary, establish a lawful basis, an Article 9 exception where relevant and applicable confidentiality requirements. Escalate urgent exceptional cases through the designated support route rather than treating vital interests as a routine basis.",
       "nuance": "Confidentiality rules and GDPR are related but not identical. Seek specialist advice for exceptional disclosures.",
       "terms": {},
       "references": [
@@ -9424,7 +9428,7 @@
         "A prediction may be wrong even if the original logs are accurate. Consider the consequences for students, whether the prediction can be challenged and how teachers use it.",
         "Assess alternatives and likely high risk. If AI is used, examine its intended purpose and the AI Act classification separately."
       ],
-      "example": "A dashboard predicts dropout risk using login frequency. Some students study offline. Consider whether a voluntary support service could meet the goal more fairly.",
+      "example": "A dashboard predicts dropout risk using login frequency, but some students study offline. Low login activity does not establish that a student is disengaged. Repurposing logs for student predictions needs a purpose and lawful-basis assessment, transparency and fairness/accuracy checks. A voluntary support channel might be less intrusive than a system affecting grades. Assess actual necessity, high risk and any Article 22 or AI Act obligations; do not assume either approach is lawful simply because it aims to help.",
       "nuance": "A supportive intervention and an automatic decision excluding a student are different uses.",
       "terms": {},
       "references": [
@@ -9499,7 +9503,7 @@
         "A camera or screen recording may capture a student's home, family or disability-related behavior. Assess collection, access, retention, false flags and alternatives.",
         "A flag should not automatically become a finding of misconduct. Check human review, Article 22 and whether the system falls under the AI Act's listed high-risk use."
       ],
-      "example": "A tool flags students who look away from the screen. A student with a disability is repeatedly flagged. Examine both the tool and the examiner's review process.",
+      "example": "A proctoring system flags a student with a disability who repeatedly looks away. A flag is not proof of misconduct. An examiner should independently review relevant evidence, including alternative explanations, rather than automatically penalize the student. Assess the necessity of monitoring, available alternatives and likely high risk before use; mandatory consent is not automatically freely given. The listed AI Act use and its applicable requirements must be assessed separately.",
       "nuance": "A mandatory consent box does not establish a freely given choice.",
       "terms": {},
       "references": [
@@ -9578,7 +9582,7 @@
         "AI-generated course content needs human review for errors and suitability. AI literacy measures should reflect how staff and students use AI and who may be affected.",
         "Check transparency duties where relevant and explain permitted AI use to students. A local course policy can set expectations but does not replace applicable law."
       ],
-      "example": "A lecturer uses AI to draft practice questions from public materials, then wants to upload identifiable student essays for feedback. Assess these uses separately.",
+      "example": "A lecturer drafts practice questions using only non-personal public information, then proposes uploading identifiable student essays for AI feedback. The first use may have no personal data in the prompt, though the service may process account data. The second involves students' personal data and requires assessment of purpose, lawful basis, approved supplier, actual retention and access. Formative feedback and consequential evaluation may have different AI Act classifications. Human review and AI literacy remain important.",
       "nuance": "Do not assume that all teaching AI is high-risk, or that all teaching AI is exempt.",
       "terms": {},
       "references": [
@@ -9653,7 +9657,7 @@
         "For meaningful human involvement, a reviewer needs information, competence, time and authority to disagree. A nominal approval step may leave a decision effectively automated.",
         "Assess Article 22 separately from the AI Act high-risk rules. Where applicable, plan the DPIA, fundamental rights assessment and oversight with the appropriate specialists."
       ],
-      "example": "An admissions officer sees only an AI score and usually clicks approve. Compare with a trained reviewer who reads the application and can change the outcome.",
+      "example": "An admissions officer sees only an AI score and usually clicks approve. That nominal review may not prevent a solely automated significant decision. Provide meaningful review with relevant evidence, time and authority. If the system is intended to decide admission or evaluate learning outcomes, Annex III may apply independently of human involvement. Screen for a GDPR DPIA and an AI Act FRIA where their separate conditions are met.",
       "nuance": "Human review does not automatically remove an AI system from Annex III classification.",
       "terms": {},
       "references": [
@@ -9732,7 +9736,7 @@
         "Check an existing institutional contract and approved configuration before creating a new arrangement. If the supplier uses data independently, assess that purpose and role separately.",
         "Consider whether a tool is genuinely needed and whether students have reasonable alternatives. Involve procurement, information management, privacy and security according to their roles."
       ],
-      "example": "A teacher asks an entire class to create accounts with a free learning app. The supplier collects analytics and may use data for model training.",
+      "example": "A teacher asks a class to use a free learning app. Before requiring registration, establish the personal data collected, purposes, roles, subprocessors, access and retention, including any training use. Check existing approved contracts and configuration. If the supplier acts on behalf of the university, an Article 28 arrangement is needed; its independent uses need a separate role and lawfulness analysis. Do not require students to use it until the necessary conditions are established.",
       "nuance": "A free or popular tool is not automatically suitable for university processing.",
       "terms": {},
       "references": [
@@ -9807,7 +9811,7 @@
         "Identify each request, preserve relevant evidence, involve the responsible teams and track applicable deadlines. Protect other people's rights when providing copies.",
         "Erasure or correction requests have their own conditions. Do not promise deletion before checking legal obligations and the need to preserve evidence."
       ],
-      "example": "A student disputes a grade and asks for the AI score, examiner notes and recipient information. Treat the academic and privacy issues separately.",
+      "example": "A student disputes a grade and asks for an AI score, examiner notes and recipient identities. Treat the grade dispute under the academic process and the personal-data request under Article 15. Preserve relevant evidence, provide meaningful access subject to applicable limits, and meet the GDPR deadline independently of the academic procedure. Erasure is a separate right with conditions and exceptions.",
       "nuance": "An internal complaint process does not suspend GDPR response deadlines.",
       "terms": {},
       "references": [
@@ -9882,7 +9886,7 @@
         "**Separate the functions.** Determine the purpose, data, legal basis, recipients, actual supplier use, retention and necessary safeguards for each. Check prohibited practices and high-risk classification; consider Article 22 and likely high-risk GDPR processing.",
         "**Assign decisions.** The educational process owner explains the need, procurement and legal examine terms, privacy and security specialists assess their areas, and the controller decides through its governance route. Keep exam-board responsibilities separate."
       ],
-      "example": "A supplier offers all features as one package. Identify which features can be enabled now, which need further assessment and which should be disabled unless justified.",
+      "example": "Separate the platform's features before any approval. Recording lectures requires a specific purpose, lawful basis and assessment of access and retention. Predicting disengagement requires fairness, accuracy and further-use checks where logs are repurposed. Exam flagging and grading may fall under Annex III; check Article 6, the applicable timetable, human oversight and Article 22. Assess actual supplier training and overseas access separately. Disable unassessed features where feasible. The educational process owner justifies the purpose; legal, privacy and security specialists assess their own issues; the controller's authorized decision-maker decides. The examination board retains its own academic duties.",
       "nuance": "Approval of one feature does not automatically approve the entire platform.",
       "terms": {},
       "references": [
@@ -9961,7 +9965,7 @@
         "**Verify changes.** Under general written authorization, the processor informs the controller of intended additions or replacements and allows objections. Determine whether new remote access or onward transfers require additional safeguards. Avoid signing redundant contracts when a valid arrangement already covers the actual processing, but reassess material changes.",
         "**Check that the contract matches the service.** Compare the supplier's written obligations with actual security settings, retention, support access, subprocessors and new features. If the supplier uses data for its own purposes, assess that activity separately. A new AI feature may require changes to the agreement or risk assessment. The goal is a contract that accurately reflects what happens, not another signature for its own sake."
       ],
-      "example": "A university procures cloud transcription. The vendor stores recordings in Europe, uses an overseas support firm and proposes using recordings to train its own model. Analyze hosting, remote support and model training separately. A processor agreement may cover transcription but cannot simply authorize the vendor's independent purpose as instructed processing.",
+      "example": "A university procures cloud transcription. The vendor stores recordings in Europe, uses overseas support and wants to train its own model on the recordings. For instructed transcription it may be a processor; verify Article 28 terms, subprocessors, actual access and transfers. For independently chosen model training it may instead be a controller for that use. Do not assume the transcription DPA authorizes unrelated training. Consider an approved configuration that excludes unnecessary reuse.",
       "nuance": "An EU server location is not proof that all processing, support or transfers stay within the EEA.",
       "terms": {
         "subverwerker": "subprocessor",
@@ -10091,7 +10095,7 @@
         "**AI employment systems.** Annex III(4) covers specified recruitment and worker-management uses, subject to Article 6. Biometric emotion inference at work is generally prohibited subject to the specified medical or safety exceptions. Dutch employment and participation rules can also be relevant; check the applicable process separately.",
         "**Is employee monitoring really needed?** Compare team-level service statistics with continuous tracking of individual workers. Consider less intrusive alternatives, employee expectations, sensitive data, access, retention and possible mistakes. AI used in promotion or performance decisions may raise both GDPR and AI Act questions. Dutch employment and employee participation rules may also apply. A lawful basis for payroll does not automatically cover productivity tracking."
       ],
-      "example": "A department proposes monitoring keystrokes to assess employee productivity and using an AI model to rank staff for promotion. Consider whether less intrusive evidence meets the purpose, the legal basis, fairness, transparency, the need for a DPIA and the AI Act classification. Distinguish the monitoring from ordinary payroll administration.",
+      "example": "A department wants to track individual keystrokes and use AI to rank staff for promotion. Establish why this is necessary and whether less intrusive team-level evidence would achieve the purpose. Payroll lawfulness does not justify unrelated surveillance. Assess transparency, fairness, likely high risk, participation requirements, and Article 6/Annex III for the promotion tool. Consent alone is unlikely to resolve an employment power imbalance.",
       "nuance": "High-risk obligations apply according to the updated calendar, while prohibited practices and GDPR already apply.",
       "terms": {
         "werknemersgegevens": "employee data",
@@ -10241,7 +10245,7 @@
         "**Responsibilities.** A processor informs the controller without undue delay after awareness. A DPO advises and monitors; the controller remains accountable. Internal staff should use the institutional reporting route promptly and not make legal notification decisions on their own outside their assigned responsibilities.",
         "**What to do when a breach happens.** Contain it, preserve the relevant facts and report it promptly through the internal route. Find out whether personal data were involved, what happened and how people might be harmed. The controller assesses whether Articles 33 and 34 require reporting or communication. Article 33(4) allows information to be submitted in stages when necessary. Record what was known, what was done and why. Do not wait for perfect certainty before escalating."
       ],
-      "example": "A staff member emails a spreadsheet with sensitive student accommodation details to an unintended external recipient. Contain the incident, assess whether the recipient accessed or deleted the file, identify affected people and possible consequences, and document the reasoning for notification and communication. A recipient's assurance is relevant but not automatically decisive.",
+      "example": "A staff member sends a spreadsheet containing identifiable health-related student accommodations to an unintended external recipient. This accidental disclosure is a personal data breach. Contain it, report internally, establish what was exposed and whether the recipient accessed it. The controller documents the breach and assesses Article 33 and 34 thresholds. A recipient's assurance that they deleted the file may reduce risk, but it does not automatically remove reporting obligations.",
       "nuance": "Not every security incident is a personal data breach, and not every breach requires notification. Internal reporting deadlines can be stricter.",
       "terms": {
         "datalek": "personal data breach",
@@ -10375,7 +10379,7 @@
         "Give HR staff, managers and administrators only the information needed for their work. Review shared folders, access groups and permissions when someone changes roles or leaves.",
         "Keep records according to the purpose and applicable legal and institutional requirements. Explain relevant processing to staff."
       ],
-      "example": "A line manager requests access to complete HR files for everyone in a department. Identify which fields are actually needed for management tasks.",
+      "example": "A line manager requests all HR records of their department. Information needed for assigned management duties may be available, but full payroll, occupational health or unrelated disciplinary records are not automatically necessary. Restrict access by purpose and role, document the permissions and review them when responsibilities change.",
       "nuance": "Distinguish lawful access from the technical ability to open a file.",
       "terms": {},
       "references": [
@@ -10446,7 +10450,7 @@
         "AI intended to analyze applications, filter candidates or evaluate them appears in Annex III. Assess the actual intended purpose and Article 6 conditions, including timing of applicable obligations.",
         "If a score determines a significant decision without meaningful human involvement, assess Article 22. Check who can challenge or override the recommendation and how applicants are informed."
       ],
-      "example": "A hiring committee uses an AI ranking tool to automatically discard applicants below a threshold. Examine classification, human review and the lawful handling of applicant records.",
+      "example": "An AI recruitment system automatically rejects applicants below a score. Candidate filtering is a listed Annex III employment use. Separately, an automatic rejection may be a solely automated significant decision under GDPR Article 22; check its exceptions and safeguards. Review the data used, fairness, applicant information and meaningful human involvement. A vendor's accuracy claim cannot settle these issues.",
       "nuance": "A supplier's claim that its AI is unbiased is not sufficient evidence for lawful use.",
       "terms": {},
       "references": [
@@ -10521,7 +10525,7 @@
         "The occupational physician or occupational health service handles medical information within its professional responsibilities. The employer may receive appropriate work-related information within the applicable rules, not the full medical file.",
         "Restrict access to absence records, check the external system's role and avoid putting sensitive details in general team calendars or administrative notes."
       ],
-      "example": "An employee tells a manager about a diagnosis. The manager wants to include it in a shared absence spreadsheet. Assess whether the information can lawfully be recorded and who needs access.",
+      "example": "An employee voluntarily tells a manager their diagnosis. That does not automatically permit the employer to enter it into a shared absence spreadsheet. Dutch health-data rules limit employer processing to the necessary permitted information; medical assessment belongs to occupational health professionals. Keep only authorized absence-management details and limit access. Ask the responsible HR/privacy specialists about exceptional circumstances rather than recording the diagnosis by default.",
       "nuance": "Volunteering a diagnosis does not automatically authorize an employer to record it.",
       "terms": {},
       "references": [
@@ -10600,7 +10604,7 @@
         "Explain the purpose, data, access, retention and consequences to employees. Assess proportionality and likely high risk. Check Dutch employee participation requirements through the appropriate governance route.",
         "Certain AI worker-management uses are listed in Annex III. Biometric emotion inference at work is generally prohibited within Article 5(1)(f), except for medical or safety reasons."
       ],
-      "example": "Management proposes a dashboard that ranks employees by keyboard activity. Ask whether team-level service measures could meet the goal and involve the relevant participation body and specialists.",
+      "example": "Management wants a dashboard ranking employees by keystrokes. First ask if less intrusive team-level service indicators can meet the purpose. If individual monitoring is genuinely necessary, establish the lawful basis, proportionality, transparency, safeguards and likely high risk. Check the applicable university participation arrangements, including works council consent where the WOR applies. Staff agreement or an AI classification does not by itself make surveillance lawful.",
       "nuance": "Where the Dutch Works Councils Act applies, Article 27 can require works council consent. Check the university's actual participation arrangements; this does not replace GDPR.",
       "terms": {},
       "references": [
@@ -10683,7 +10687,7 @@
         "Check whether the institution already has an approved service, assessment or agreement that covers this use. Compare its scope with the proposal rather than duplicating documents.",
         "Route open questions to the relevant decision-makers: process owner, information manager, procurement, legal, privacy and IT security. The coordinator records facts and actions but does not inherit their legal or technical decisions."
       ],
-      "example": "A department asks for a DPA for a new survey tool without saying what information it will collect. Start by obtaining the missing processing facts.",
+      "example": "A department asks for a DPA for a survey tool without saying what information it collects. Do not assume a processor relationship exists. Establish data, purpose, roles, access, hosting, support, retention and any supplier reuse, and check approved existing arrangements. If no personal data are processed on behalf of the controller, Article 28 may not apply. If the facts show a processor relationship, ensure the binding terms cover it. Route unresolved questions to their responsible specialists.",
       "nuance": "Not every procurement involves a processor or personal data. Establish the facts first.",
       "terms": {},
       "references": [
@@ -10754,7 +10758,7 @@
         "Review instructions, confidentiality, security, subprocessor authorization, assistance with rights and breaches, audits, and return or deletion. Check how obligations reach subprocessors.",
         "If the contract and service do not match, identify the material gaps and refer them to the responsible legal and privacy specialists. An accurate existing agreement can cover multiple departments if its scope does so."
       ],
-      "example": "A supplier offers a standard DPA for transcription but its service description says recordings may be used for unrelated model improvement. Flag the separate purpose and role issue.",
+      "example": "A transcription vendor supplies a DPA but its service description says recordings may be used for unrelated model improvement. Identify two activities: instructed transcription and independently chosen training. Check whether the DPA accurately covers transcription and assess the training purpose, role and lawful basis separately. Clarify or disable unrelated use if it is not justified. A signature cannot convert independent vendor processing into instructed processing.",
       "nuance": "A DPA is an agreement governing processing on behalf of a controller, not permission for unrelated vendor use.",
       "terms": {},
       "references": [
@@ -10825,7 +10829,7 @@
         "Under general written authorization, the processor must tell the controller about intended changes and give it an opportunity to object. Specific authorization requires the appropriate approval.",
         "Review security and Chapter V where applicable. Inform the person responsible for maintaining the agreement or associated records when changes affect them."
       ],
-      "example": "A vendor adds a support company in a non-EEA country. Its main data center stays in Europe. Establish whether the support company accesses personal data and which safeguards apply.",
+      "example": "A vendor adds overseas support. If the new company processes personal data on the controller's behalf, the applicable Article 28 authorization and corresponding obligations must be addressed. Determine whether it will actually access personal data; if a separate overseas recipient receives access, Chapter V may apply even with EU hosting. Review the affected agreement and transfer and security arrangements and inform the record owner. A new DPA is not automatically required if existing terms cover the change correctly.",
       "nuance": "Do not assume every change requires a new DPA; check notice, existing terms, actual risk and transfer coverage.",
       "terms": {},
       "references": [
@@ -10900,7 +10904,7 @@
         "Check retention settings and what deletion means for active data, logs, backups and subprocessors. End-of-service return or deletion should match the agreement and applicable retention law.",
         "Security specialists assess technical evidence. The process owner establishes the operational need. A certificate or marketing statement can support review but does not replace an assessment of the actual service."
       ],
-      "example": "A cloud supplier promises deletion when an account is closed but keeps backups for a further period. Ask about access restrictions, expiry and how the contract reflects that arrangement.",
+      "example": "A cloud service deletes visible files when accounts close but retains backups for a further period. Ask whether backups are necessary, inaccessible for ordinary use, protected and subject to controlled expiry. Check whether the actual arrangements satisfy the applicable retention and Article 28 return/deletion obligations, including legal exceptions. Security specialists assess technical evidence; an app's delete button is not proof that every copy is gone.",
       "nuance": "Avoid demanding technically impossible immediate deletion from every backup without evaluating the actual risk and obligations.",
       "terms": {},
       "references": [
@@ -10971,7 +10975,7 @@
         "Check whether the AI supplier stores inputs, uses them to train models, allows remote access or provides enterprise settings. Use approved services and limit what is submitted.",
         "Review AI outputs for errors before relying on them. Apply AI literacy measures in context. Where a system supports consequential decisions, assess the specific AI Act and GDPR requirements separately."
       ],
-      "example": "A team wants a chatbot that answers policy questions using internal documents, some of which contain staff details. Consider removing unnecessary personal data before building the knowledge base.",
+      "example": "A team builds a chatbot over internal policy documents containing staff details. First remove personal information that is not needed to answer policy questions. Assess the remaining data, actual model provider access, retention, training use and appropriate supplier arrangements. A password-protected interface only controls one part of access; it does not establish what the underlying service processes. Check transparency and AI literacy and any further legal requirements for consequential decisions.",
       "nuance": "A private or password-protected interface is not proof that the underlying AI provider never receives or retains data.",
       "terms": {},
       "references": [
@@ -11046,7 +11050,7 @@
         "Update only the records affected. A new AI feature may introduce different purposes or recipients and require a DPA amendment, transfer review or DPIA review. A minor interface change may not.",
         "Assign unresolved issues to the right owner and notify the people maintaining affected agreements and documentation. Record the decision, date and reason."
       ],
-      "example": "An existing administrative service introduces AI summarization. Check whether it is enabled, which inputs are sent and whether the old assessment covers it before deciding what needs revision.",
+      "example": "An approved administrative service introduces AI summarization. Establish whether the new feature is enabled, which data go where, who can access them and whether there is new supplier reuse. If no material processing changes, existing records may remain sufficient. If the new function changes purpose, recipients, transfer or risk, update the affected records, agreements and assessments, and inform their owners. Review a DPIA when processing risk changes; cosmetic changes alone do not automatically require a new assessment.",
       "nuance": "Avoid reopening an entire assessment simply because a product name changes; investigate substantive changes.",
       "terms": {},
       "references": [
@@ -11121,7 +11125,7 @@
         "Determine whether personal data were affected and whether confidentiality, integrity or availability was compromised. Assess likely consequences; do not assume there was no breach merely because no misuse is yet known.",
         "The controller decides statutory notifications through its authorized process, with specialist advice. Preserve the relevant facts, document breaches and distinguish the authority's risk threshold from the high-risk threshold for communicating with individuals."
       ],
-      "example": "An employee shares a link containing salary information with the wrong group. Disable unnecessary access, identify the actual viewers and escalate for assessment.",
+      "example": "An employee shares a salary spreadsheet link with the wrong group. Restrict access promptly and report internally; determine whether unauthorized access or disclosure occurred, and preserve relevant facts. If it is a personal data breach, the controller must document it and assess notification risk thresholds. The DPO advises independently; the designated controller decision-maker owns notification decisions. Do not wait for certainty before internal escalation.",
       "nuance": "Internal reporting should be prompt even if the person discovering the incident cannot yet determine whether external notification is required.",
       "terms": {},
       "references": [
@@ -11192,7 +11196,7 @@
         "**Analyze separate activities.** Check purpose, data types, Article 6 and 9 conditions, supplier roles, subprocessors, access and transfers, retention, security and AI classification for each feature. Consider lower-risk alternatives and the likely-high-risk trigger for a DPIA.",
         "**Record responsibilities.** The process owner justifies the use; legal and procurement review agreements; security evaluates controls; privacy specialists advise; the authorized controller decision-maker accepts or rejects the proposed arrangements. Involve the applicable participation body where required. Keep agreement owners informed."
       ],
-      "example": "Management wants to approve the entire tool immediately. Identify a narrowly scoped low-risk use that may proceed if justified and distinguish unresolved features that need specialist assessment.",
+      "example": "Assess the transcription, HR summaries and performance scoring separately. Transcription from non-sensitive meetings using approved settings may be less risky, but needs its own lawful purpose and supplier arrangements if personal data are processed. HR summaries can reveal sensitive data; performance ranking is a listed AI employment use and may raise Article 22 issues. Investigate supplier training, subprocessors, international access, retention and likely high risk. Check participation obligations. Keep unassessed features disabled where possible. Record what can proceed under established conditions, what is unresolved, who decides and which documentation needs updating.",
       "nuance": "A proportionate review should be evidence-based and targeted. Do not assume one feature's approval covers the others.",
       "terms": {},
       "references": [
