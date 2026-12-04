@@ -13,7 +13,7 @@ QUESTIONS = {q['id']:(l,q) for l in LESSONS.values() for q in l['questions']}
 TZ = ZoneInfo('Europe/Amsterdam')
 
 def today(): return datetime.now(TZ).date().isoformat()
-def fresh(): return {'schema':1,'read':[], 'bookmarks':[], 'days':[], 'attempts':{}, 'last':None}
+def fresh(): return {'schema':1,'read':[], 'bookmarks':[], 'days':[], 'attempts':{}, 'last':None, 'holiday_breaks':[]}
 def secret(key, default=None):
     try: return st.secrets.get(key,default)
     except (FileNotFoundError, st.errors.StreamlitSecretNotFoundError): return default
@@ -24,6 +24,8 @@ def clean_progress(p):
     for key in ('read','bookmarks'):
         out[key]=list(dict.fromkeys(x for x in p.get(key,[]) if isinstance(x,str) and x in LESSONS))
     out['days']=sorted(set(date.fromisoformat(x).isoformat() for x in p.get('days',[]) if isinstance(x,str)))
+    # Optional field: old Supabase records and exported backups remain compatible.
+    out['holiday_breaks']=clean_breaks(p.get('holiday_breaks',[]))
     out['last']=p.get('last') if p.get('last') in LESSONS else None
     for k,v in p.get('attempts',{}).items():
         if k not in QUESTIONS or not isinstance(v,dict): continue
@@ -62,11 +64,87 @@ def save(p):
 def study(p):
     if today() not in p['days']: p['days'].append(today())
 
+def clean_breaks(items):
+    if not isinstance(items,list): return []
+    valid=set()
+    for item in items:
+        if not isinstance(item,dict): continue
+        try:
+            start=date.fromisoformat(item['start'])
+            end=date.fromisoformat(item['end'])
+        except (KeyError,TypeError,ValueError):
+            continue
+        if start<=end: valid.add((start.isoformat(),end.isoformat()))
+    return [{'start':a,'end':b} for a,b in sorted(valid)]
+
+def holiday_on(p, day):
+    return any(b['start']<=day<=b['end'] for b in p.get('holiday_breaks',[]))
+
 def streak(p):
-    days=set(p['days']); d=date.fromisoformat(today()); n=0
-    if d.isoformat() not in days: d-=timedelta(days=1)
-    while d.isoformat() in days: n+=1; d-=timedelta(days=1)
+    now=date.fromisoformat(today())
+    days={x for x in p['days'] if x<=now.isoformat()}
+    if not days: return 0
+    first=date.fromisoformat(min(days))
+    d=now; n=0
+    # Today's study is not due until the day ends, even after a break.
+    if d.isoformat() not in days and not holiday_on(p,d.isoformat()):
+        if d<=first: return 0
+        d-=timedelta(days=1)
+    while d>=first:
+        key=d.isoformat()
+        if key in days: n+=1
+        elif not holiday_on(p,key): break
+        if d==first: break
+        d-=timedelta(days=1)
     return n
+
+def holiday_summary(p):
+    now=today()
+    active=[b for b in p.get('holiday_breaks',[]) if b['start']<=now<=b['end']]
+    if active:
+        return 'Holiday break active through '+max(b['end'] for b in active)+'. Your streak is protected.'
+    upcoming=[b for b in p.get('holiday_breaks',[]) if b['start']>now]
+    if upcoming:
+        b=min(upcoming,key=lambda x:x['start'])
+        return "Next holiday break: "+b['start']+" to "+b['end']+"."
+    return None
+
+def holiday_controls(p):
+    st.subheader('Holiday breaks')
+    st.caption('Choose inclusive dates for a holiday or other break. Protected days do not break your streak or count as study days unless you actually study. Your review schedule stays unchanged.')
+    now=date.fromisoformat(today())
+    with st.form('holiday_dates'):
+        start=st.date_input('First day off',value=now,key='holiday_start')
+        end=st.date_input('Last day off (inclusive)',value=now+timedelta(days=7),key='holiday_end')
+        submitted=st.form_submit_button('Save holiday break',use_container_width=True)
+    if submitted:
+        if end<start:
+            st.error('The last day must be on or after the first day.')
+        else:
+            breaks=p.get('holiday_breaks',[])
+            entry={'start':start.isoformat(),'end':end.isoformat()}
+            p['holiday_breaks']=clean_breaks(breaks+[entry])
+            save(p); st.rerun()
+    summary=holiday_summary(p)
+    if summary: st.info(summary)
+    for i,b in enumerate(p.get('holiday_breaks',[])):
+        status='Past' if b['end']<now.isoformat() else ('Upcoming' if b['start']>now.isoformat() else 'Active')
+        st.write(f"**{b['start']} to {b['end']}** · {status}")
+        if status=='Active':
+            if st.button('Resume studying today',key=f'holiday_resume_{i}'):
+                updated=[]
+                for x in p.get('holiday_breaks',[]):
+                    if x['start']<=now.isoformat()<=x['end']:
+                        if x['start']<now.isoformat():
+                            updated.append({'start':x['start'],'end':(now-timedelta(days=1)).isoformat()})
+                    else: updated.append(x)
+                p['holiday_breaks']=clean_breaks(updated)
+                save(p); st.rerun()
+        elif status=='Upcoming':
+            if st.button('Cancel this break',key=f'holiday_cancel_{i}'):
+                p['holiday_breaks']=[x for j,x in enumerate(p['holiday_breaks']) if j!=i]
+                save(p); st.rerun()
+    st.caption('You can also enter past holiday dates if you forgot to plan a break. Days outside saved breaks still need study to maintain the streak.')
 
 def mastered(l,p):
     return all(p['attempts'].get(q['id'],{}).get('last_ok',False) for q in l['questions'])
@@ -236,6 +314,9 @@ if page in ('Learn','Quiz','Legal library'):
     status.caption(f'Reading size: {size} px')
 if page=='Home':
     c1,c2,c3=st.columns(3); c1.metric('Day streak',streak(p)); c2.metric('Lessons read',f"{len(p['read'])}/{len(LESSONS)}"); c3.metric('Quiz passed',f"{sum(mastered(l,p) for l in LESSONS.values())}/{len(LESSONS)}")
+    holiday=holiday_summary(p)
+    if holiday: st.caption(holiday)
+    if st.button('Plan or manage a holiday break',key='home_holiday',use_container_width=True): goto('Progress')
     if p['last'] and st.button('Resume last lesson',use_container_width=True): open_lesson(p['last'])
     st.subheader('Your learning path')
     module_style = {
@@ -359,6 +440,7 @@ elif page=='Progress':
     for m in COURSE['modules']:
         items=[l for l in LESSONS.values() if l['module']==m['id']]; n=sum(mastered(l,p) for l in items)
         st.progress(n/len(items),text=f"{m['title']}: {n}/{len(items)} quizzes currently passed")
+    holiday_controls(p)
     st.subheader('Bookmarks')
     if not p['bookmarks']: st.caption('No bookmarks yet.')
     for lid in p['bookmarks']:
