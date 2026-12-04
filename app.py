@@ -109,6 +109,32 @@ def holiday_summary(p):
         return "Next holiday break: "+b['start']+" to "+b['end']+"."
     return None
 
+def streak_panel(p):
+    now=date.fromisoformat(today())
+    days=set(p['days'])
+    first=min(days,default=now.isoformat())
+    if now.isoformat() in days:
+        status, label, detail='done','Studied today','Your study activity is recorded for today.'
+    elif holiday_on(p,now.isoformat()):
+        status, label, detail='holiday','On holiday today','Your streak is protected. No study required.'
+    else:
+        status, label, detail='pending','Not studied yet today','Read a new lesson or answer a quiz question to log today.'
+    n=streak(p)
+    tiles=[]
+    for offset in range(6,-1,-1):
+        d=now-timedelta(days=offset)
+        key=d.isoformat()
+        if key in days: state,mark,description='done','✓','Studied'
+        elif holiday_on(p,key): state,mark,description='holiday','–','Protected break'
+        elif d==now: state,mark,description='pending','○','Not studied yet'
+        elif key<first: state,mark,description='empty','·','No study recorded'
+        else: state,mark,description='missed','×','Missed'
+        current=' today' if d==now else ''
+        weekday='Today' if d==now else d.strftime('%a')
+        full_date=d.strftime('%d %b %Y')
+        tiles.append(f'<div class="streak-day {state}{current}" title="{full_date}: {description}" aria-label="{full_date}: {description}"><span class="streak-weekday">{weekday}</span><span class="streak-mark" aria-hidden="true">{mark}</span><span class="streak-date">{d.day} {d.strftime("%b")}</span></div>')
+    st.markdown(f'<section class="streak-panel" aria-label="Daily study and streak"><div class="streak-top"><div><div class="streak-number">{n} <span>day streak</span></div><div class="streak-detail">{detail}</div></div><div class="streak-status {status}">{label}</div></div><div class="streak-week">{"".join(tiles)}</div><div class="streak-legend">✓ Studied &nbsp; – Holiday &nbsp; ○ Pending &nbsp; × Missed</div></section>',unsafe_allow_html=True)
+
 def holiday_controls(p):
     st.subheader('Holiday breaks')
     st.caption('Choose inclusive dates for a holiday or other break. Protected days do not break your streak or count as study days unless you actually study. Your review schedule stays unchanged.')
@@ -202,6 +228,31 @@ st.markdown("""
     .block-container { padding: 2.1rem 1rem 2rem; }
     .study-hero { padding: 1.3rem 1.15rem; border-radius: 13px; }
     [data-testid="stMetric"] { padding: .55rem .65rem; }
+}
+
+/* Compact, accessible daily study and streak overview. */
+.streak-panel { border: 1px solid color-mix(in srgb, currentColor 18%, transparent); border-radius: 14px; padding: .8rem 1rem; margin-bottom: .35rem; }
+.streak-top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: .45rem .8rem; }
+.streak-number { font-size: 1.65rem; font-weight: 700; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.streak-number span { font-size: .95rem; font-weight: 600; }
+.streak-detail { font-size: .85rem; line-height: 1.4; margin-top: .2rem; }
+.streak-status { font-weight: 700; font-size: .9rem; padding: .38rem .65rem; border-radius: 8px; line-height: 1.25; }
+.streak-status.done, .streak-day.done .streak-mark { background: #dcece4; color: #205f41; }
+.streak-status.holiday, .streak-day.holiday .streak-mark { background: #e2e8f6; color: #3d508e; }
+.streak-status.pending, .streak-day.pending .streak-mark { background: #faedce; color: #805619; }
+.streak-week { display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); gap: .25rem; margin-top: .7rem; }
+.streak-day { text-align: center; min-width: 0; padding: .2rem .05rem; border: 1px solid transparent; border-radius: 8px; }
+.streak-day.today { border-color: #368b80; font-weight: 700; }
+.streak-weekday, .streak-date { display: block; font-size: .69rem; line-height: 1.35; white-space: nowrap; }
+.streak-mark { display: grid; place-items: center; font-size: 1.15rem; font-weight: 700; width: 1.8rem; height: 1.8rem; border-radius: 50%; margin: .2rem auto; background: color-mix(in srgb, currentColor 8%, transparent); }
+.streak-day.missed .streak-mark { color: #a95249; background: #f7e5e2; }
+.streak-day.empty .streak-mark { opacity: .5; }
+.streak-legend { font-size: .69rem; opacity: .8; text-align: center; margin-top: .45rem; }
+@media (max-width: 640px) {
+    .streak-panel { padding: .65rem .55rem; }
+    .streak-week { gap: .12rem; }
+    .streak-weekday, .streak-date { font-size: .62rem; }
+    .streak-mark { width: 1.5rem; height: 1.5rem; }
 }
 
 /* Readable study typography on desktop and mobile. */
@@ -313,7 +364,8 @@ if page in ('Learn','Quiz','Legal library'):
     plus.button('A+',key='reading_larger',help='Increase reading text size',disabled=size>=32,on_click=adjust_reading_size,args=(2,),use_container_width=True)
     status.caption(f'Reading size: {size} px')
 if page=='Home':
-    c1,c2,c3=st.columns(3); c1.metric('Day streak',streak(p)); c2.metric('Lessons read',f"{len(p['read'])}/{len(LESSONS)}"); c3.metric('Quiz passed',f"{sum(mastered(l,p) for l in LESSONS.values())}/{len(LESSONS)}")
+    streak_panel(p)
+    c1,c2=st.columns(2); c1.metric('Lessons read',f"{len(p['read'])}/{len(LESSONS)}"); c2.metric('Quiz passed',f"{sum(mastered(l,p) for l in LESSONS.values())}/{len(LESSONS)}")
     holiday=holiday_summary(p)
     if holiday: st.caption(holiday)
     if st.button('Plan or manage a holiday break',key='home_holiday',use_container_width=True): goto('Progress')
@@ -436,7 +488,7 @@ elif page=='Revision':
         if st.button('Start',key='rev_'+key,disabled=not ids): launch(ids)
     st.caption('Only questions from lessons you have marked as read are included.')
 elif page=='Progress':
-    st.header('My progress'); st.metric('Current day streak',streak(p)); st.write(f"Study days: {len(p['days'])} · Questions attempted: {len(p['attempts'])} / {len(QUESTIONS)}")
+    st.header('My progress'); streak_panel(p); st.write(f"Study days: {len(p['days'])} · Questions attempted: {len(p['attempts'])} / {len(QUESTIONS)}")
     for m in COURSE['modules']:
         items=[l for l in LESSONS.values() if l['module']==m['id']]; n=sum(mastered(l,p) for l in items)
         st.progress(n/len(items),text=f"{m['title']}: {n}/{len(items)} quizzes currently passed")
